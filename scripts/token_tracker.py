@@ -205,6 +205,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Track Gemini API token usage")
     parser.add_argument("--log-file", default="token_usage.jsonl", help="Log file path")
     parser.add_argument("--summary", action="store_true", help="Print token usage summary")
+    parser.add_argument("--task", help="Log a task manually (format: 'task_name:input:output')")
     
     args = parser.parse_args()
     
@@ -212,7 +213,26 @@ if __name__ == "__main__":
     
     if args.summary:
         tracker.print_summary()
+    elif args.task:
+        # Manual logging format: "task_name:input_tokens:output_tokens"
+        parts = args.task.split(":")
+        if len(parts) != 3:
+            print("❌ Format: task_name:input_tokens:output_tokens")
+        else:
+            record = {
+                "task_name": parts[0],
+                "model": "gemini-2.5-flash",
+                "timestamp": datetime.now().isoformat(),
+                "prompt_tokens": int(parts[1]),
+                "output_tokens": int(parts[2]),
+                "total_tokens": int(parts[1]) + int(parts[2]),
+            }
+            tracker._log_usage(record)
+            print(f"✅ Logged: {parts[0]} ({int(parts[1]) + int(parts[2])} tokens)")
     else:
         # Example usage
         print("Token Tracker initialized")
         print(f"Log file: {tracker.log_file}")
+        print("\nUsage examples:")
+        print("  python token_tracker.py --summary")
+        print("  python token_tracker.py --task 'task_name:input_tokens:output_tokens'")

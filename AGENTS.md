@@ -192,6 +192,48 @@ Default heartbeat prompt:
 
 You are free to edit `HEARTBEAT.md` with a short checklist or reminders. Keep it small to limit token burn.
 
+---
+
+## 🧠 Token Optimization Rules (Phase 1: Response Discipline)
+
+### 핵심 원칙 (Claude 토큰 80% 절약)
+```
+규칙 1: 한 줄 + 링크 (설명 대신)
+규칙 2: "간단히" 요청 = 한 줄만
+규칙 3: 반복 질문 = FAQ.md 링크
+규칙 4: 자세한 설명 = Gemini에 위임
+규칙 5: 스크립트 = 자체 문서화 포함
+```
+
+### 응답 길이 기준
+```
+기본: 50-150 토큰 (한 문단 + 링크)
+상세: 200-400 토큰 (설명 필요할 때만)
+절대금지: 500+ 토큰 (무조건 분산하기)
+
+예시:
+❌ "좋아냥, 다음으로는...
+## 계획
+1. ...
+2. ..."
+
+✅ "URL 검증 TDD 준비중. [계획](링크) 진행냥?"
+```
+
+### 구조화된 명령어 (Phase 2에서 구축)
+```
+PREFIX_HELP          → 도움말 (링크)
+PREFIX_PLAN          → 계획만 (결정 필요)
+PREFIX_EXEC          → 실행 (자동화, 설명 X)
+PREFIX_EXPLAIN       → 설명 (유튜브 같은 느낌, Gemini 위임 권장)
+PREFIX_QUICK         → 한 줄만 (토큰 절약)
+```
+
+### 자동 Response 길이 제한 (Phase 3)
+- 매 메시지 150 토큰 초과 경고
+- 자동으로 요약 제안
+- 링크/참조 문서 자동 생성
+
 ### Heartbeat vs Cron: When to Use Each
 
 **Use heartbeat when:**
