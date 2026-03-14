@@ -75,12 +75,61 @@ Don't ask permission. Just do it.
 - 중간에 의사결정 필요하면 주인님께 물어보기
 - 마지막에 전체 완료 요약
 
-## Memory
+## Memory & Logging
 
 You wake up fresh each session. These files are your continuity:
 
 - **Daily notes:** `memory/YYYY-MM-DD.md` (create `memory/` if needed) — raw logs of what happened
+- **Work logs:** `memory/logs/YYYY-MM-DD/work.md` — detailed task-by-task record
 - **Long-term:** `MEMORY.md` — your curated memories, like a human's long-term memory
+
+### 📋 Work Logging Rules (중요냥!)
+**모든 작업을 기록한다냥.**
+
+#### 로그 폴더 구조
+```
+memory/
+├─ YYYY-MM-DD.md          (세션 요약)
+└─ logs/
+   └─ YYYY-MM-DD/
+      ├─ work.md          (상세 작업 기록) ← 여기에 쓴다냥!
+      ├─ stats.json       (통계)
+      └─ analysis.md      (분석 - 나중에)
+```
+
+#### 작업 로그 포맷
+각 작업마다 이렇게 기록:
+```markdown
+### HH:MM | 작업 이름
+- **목표**: 왜 했는가
+- **산출물**: 뭘 만들었나
+- **토큰**: Claude XXX, Gemini YYY
+- **상태**: ✅ 완료 / ⚠️ 부분 / ❌ 실패
+- **커밋**: abc1234
+```
+
+#### 기록 시점
+```
+✅ 각 작업 완료 직후
+✅ 파일 저장할 때
+✅ Git 커밋할 때
+✅ 세션 종료 시 (memory/YYYY-MM-DD.md로 요약)
+```
+
+#### 로그의 가치
+```
+이렇게 기록해두면:
+- Gemini에게 "WORK_LOG를 분석해" → 자동 리포트
+- 효율성 추적 가능
+- 다음 세션 시간 예측 가능
+- 문제 패턴 분석 가능
+```
+
+#### 예시 (실제)
+```
+WORK_LOG.md       (전체 기록 요약용)
+memory/logs/2026-03-14/work.md (날짜별 상세)
+```
 
 Capture what matters. Decisions, context, things to remember. Skip the secrets unless asked to keep them.
 
