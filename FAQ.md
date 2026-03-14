@@ -181,4 +181,46 @@ A: [NEXT_PLAN.md](NEXT_PLAN.md) 또는 "다음은 뭐냐" 물어보면 답해줄
 
 ---
 
+## 🔍 검색 기능 설정
+
+### API 키 (이미 설정됨)
+
+**Tavily Search API**
+```
+API Key: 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
+
+사용: web_search()로 인터넷 검색 (아직 미통합)
+상태: ✅ 획득됨, 📍 메모리 저장됨
+```
+
+**Brave Search API**
+```
+상태: ❌ 아직 설정 안 됨
+필요: openclaw configure --section web
+```
+
+### 검색 도구 3가지
+
+| 도구 | 용도 | 상태 | 명령어 |
+|------|------|------|--------|
+| **Tavily** | 정확한 검색 + 요약 | ✅ 준비됨 | `web_search()` |
+| **Brave** | 빠른 일반 검색 | ❌ 키 필요 | `web_search()` |
+| **web_fetch** | URL에서 내용 추출 | ✅ 항상 가능 | `web_fetch()` |
+
+### 다음 세션 사용법
+```python
+# 1. Tavily로 검색 (가장 좋음)
+from tavily import Client
+client = Client(api_key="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")
+results = client.search("query")
+
+# 2. 또는 web_fetch로 직접 URL 추출
+web_fetch("https://example.com")
+
+# 3. Brave 검색 (설정 후)
+# openclaw configure --section web
+```
+
+---
+
 **링크로 답변해서 토큰 절약한다냥!** 🐱

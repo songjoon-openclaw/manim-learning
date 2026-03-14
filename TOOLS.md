@@ -44,7 +44,28 @@ Skills are shared. Your setup is yours. Keeping them apart means you can update 
 - If `FontName` lookup fails, use explicit `fontfile=/path/to/NotoSansCJK-Regular.ttc`.
 - Ensure host has Korean fonts installed (e.g., `fonts-noto-cjk`).
 
-## Google Cloud OAuth Setup (Gemini Pro)
+## API Keys & Credentials
+
+### 🔍 검색 API
+
+**Tavily Search API** ✅
+```
+API Key: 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
+용도: 정확한 웹 검색 + 자동 요약
+상태: 보유 중, 메모리에 기록됨
+사용: Python Tavily Client 또는 web_search() 함수
+```
+
+**Brave Search API** ❌
+```
+상태: 아직 미설정
+설정 방법: openclaw configure --section web
+필요: API 키 획득 (brave.com/search/api/)
+```
+
+---
+
+### 🤖 Google Cloud OAuth Setup (Gemini)
 
 **프로젝트 정보:**
 - 프로젝트 ID: `gcallog`
