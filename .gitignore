@@ -1,27 +1,61 @@
-# 대용량 렌더 결과물
-media/
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
 
-# Python 캐시
+# Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
 
-# 환경변수 & 자격증명
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials (NEVER COMMIT)
+credentials.json
+token.pickle
+*.key
+*.pem
 .env
 .env.local
-*.json (credentials)
-application_default_credentials.json
-gcloud-credentials.json
+secret*
 
-# venv
-.venv/
+# Temporary
+temp/
+tmp/
+*.tmp
+*.bak
 
-# 내부 설정
-.openclaw/
+# Media (large files)
+media/videos/*.mp4
+media/videos/*.mkv
+downloads/
+*.zip
 
-# Google Cloud
-google-cloud-sdk/
-~/.config/gcloud/
+# Test coverage
+.coverage
+htmlcov/
 
-# gemini-cli 설정 (민감한 정보 포함)
-~/.gemini/settings.json
+# Node modules (if using Node)
+node_modules/
+package-lock.json
+
+# Google API tokens (SECURITY)
+token.json
+token.pickle
+**/token.*
