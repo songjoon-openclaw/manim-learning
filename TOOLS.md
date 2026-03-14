@@ -44,6 +44,46 @@ Skills are shared. Your setup is yours. Keeping them apart means you can update 
 - If `FontName` lookup fails, use explicit `fontfile=/path/to/NotoSansCJK-Regular.ttc`.
 - Ensure host has Korean fonts installed (e.g., `fonts-noto-cjk`).
 
+## Google Cloud OAuth Setup (Gemini Pro)
+
+**프로젝트 정보:**
+- 프로젝트 ID: `gcallog`
+- 프로젝트 번호: `142264934668`
+- 리전: `us-central1`
+
+**초기 설정:**
+```bash
+# 1. gcloud CLI 설치
+curl https://sdk.cloud.google.com | bash
+
+# 2. OAuth 로그인 (브라우저에서 Google 계정으로 로그인)
+/home/node/google-cloud-sdk/bin/gcloud auth application-default login
+
+# 3. 환경변수 설정 (shell config에 추가)
+export PATH="/home/node/google-cloud-sdk/bin:$PATH"
+export GOOGLE_GENAI_USE_VERTEXAI=true
+export GOOGLE_CLOUD_PROJECT=gcallog
+export GOOGLE_CLOUD_LOCATION=us-central1
+```
+
+**gemini-cli 설정:**
+- 파일: `~/.gemini/settings.json`
+- 내용:
+```json
+{
+  "default": {
+    "auth_method": "vertexai",
+    "project_id": "gcallog",
+    "location": "us-central1"
+  }
+}
+```
+
+**주의사항:**
+- 자격증명 파일(`application_default_credentials.json`)은 **절대 Git에 올리지 말 것**
+- Private 레포에만 민감한 정보 저장
+- OAuth 토큰은 Google Cloud 계정 보안과 직결됨
+
 ## Gemini API Models (2026-03-14 기준)
 
 사용 가능한 모델들과 한도:

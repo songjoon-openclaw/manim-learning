@@ -6,11 +6,22 @@ __pycache__/
 *.pyc
 *.pyo
 
-# 환경변수
+# 환경변수 & 자격증명
 .env
+.env.local
+*.json (credentials)
+application_default_credentials.json
+gcloud-credentials.json
 
 # venv
 .venv/
 
 # 내부 설정
 .openclaw/
+
+# Google Cloud
+google-cloud-sdk/
+~/.config/gcloud/
+
+# gemini-cli 설정 (민감한 정보 포함)
+~/.gemini/settings.json
