@@ -62,10 +62,29 @@ Skills are shared. Your setup is yours. Keeping them apart means you can update 
 - **TPM (Tokens Per Minute)**: 분당 토큰 수 제한
 - API 할당량은 매일 리셋됨 (UTC 기준)
 
+### Fallback 전략 (토큰 부족 시)
+
+**자동 모델 전환 순서냥:**
+```
+1차 시도: gemini-3.1-flash-lite-preview (⭐ 가장 추천)
+   ↓ (토큰 부족 → 429 에러)
+2차 시도: gemini-2.5-flash
+   ↓ (토큰 부족 → 429 에러)
+3차 시도: gemini-2.5-flash-lite
+   ↓ (모두 부족)
+→ 주인님께 "토큰 다 썼냥" 보고
+```
+
+**적용 방법:**
+- Gemini 작업 시작 전 반드시 Flash 모델부터 시도
+- 429 에러 받으면 다음 모델로 자동 전환
+- 모두 실패하면 작업 중단 + 보고
+
 ### 주의사항
 - 주인님이 준 API 키는 이미 대부분 할당량을 소진한 상태냥
 - 할당량이 소진되면 다음 리셋까지 기다려야 함냥
 - 중요한 작업은 할당량 충분한 시간대에 미리 계획할 것냥
+- **Flash 모델 우선** — Pro/Premium은 할당량 없으므로 쓰지 말 것냥
 
 ## Manim Rendering (Korean)
 

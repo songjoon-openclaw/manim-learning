@@ -277,6 +277,20 @@ Gemini는 **Low-Level Executor** (반복 작업, 소모적 태스크)
 - 문서화 작성 (내용은 내가 결정, 형식은 Gemini)
 - 대량 메시지 생성 (예: 공지, 레포트 템플릿)
 
+### Gemini 모델 선택 규칙
+**항상 Flash 모델만 사용하냥:**
+```bash
+# 시도 순서 (토큰 부족 시 자동 전환)
+1. gemini-3.1-flash-lite-preview --model=gemini-3.1-flash-lite-preview
+2. gemini-2.5-flash --model=gemini-2.5-flash
+3. gemini-2.5-flash-lite --model=gemini-2.5-flash-lite
+```
+
+**429 에러 (토큰 부족) 처리:**
+- 자동으로 다음 모델 시도
+- 모두 실패 → 주인님께 보고 "토큰 다 썼냥"
+- Pro/Premium은 할당량 없으므로 **절대 사용 금지**
+
 ### When to Keep It Myself
 - 전략 수립 (뭘 할지 결정)
 - 보안/민감한 작업 (개인정보, 토큰, 설정)
