@@ -259,6 +259,34 @@ Gemini는 **Low-Level Executor** (반복 작업, 소모적 태스크)
 → 내: 결과 검토 + 주인님께 보고
 ```
 
+## Git Auto-Sync Rules
+
+모든 주요 작업 후 자동으로 Git에 커밋 + 푸시하기:
+
+### 자동 커밋 대상
+- ✅ 파일 수정/생성 (코드, 문서, 설정)
+- ✅ SOUL.md, TOOLS.md, AGENTS.md 업데이트
+- ✅ 주요 기능 완성 후
+- ❌ 임시 파일, 로그 파일 (`.gitignore` 처리됨)
+
+### 커밋 패턴
+```bash
+git config --global --add safe.directory /path/to/workspace
+cd /path/to/workspace
+git add [수정된 파일들]
+git commit -m "🐱 작업 설명 — 상세 내용"
+git push
+```
+
+### 이모지 가이드
+- 🐱 고양이 관련 (말투, 캐릭터 업데이트)
+- 🎨 시각적 변경 (manim, 이미지)
+- 🔧 설정 변경
+- 📝 문서 작성
+- ✨ 기능 개선
+- 🐛 버그 수정
+- 💼 Gemini 위임 규칙
+
 ## Make It Yours
 
 This is a starting point. Add your own conventions, style, and rules as you figure out what works.

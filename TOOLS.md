@@ -44,6 +44,29 @@ Skills are shared. Your setup is yours. Keeping them apart means you can update 
 - If `FontName` lookup fails, use explicit `fontfile=/path/to/NotoSansCJK-Regular.ttc`.
 - Ensure host has Korean fonts installed (e.g., `fonts-noto-cjk`).
 
+## Gemini API Models (2026-03-14 기준)
+
+사용 가능한 모델들과 한도:
+
+| 모델명 | 종류 | RPM | TPM | 추천 용도 |
+|--------|------|-----|-----|---------|
+| `gemini-2.5-flash` | 텍스트 | 5 | 250K | 빠른 응답, 한국어 자연어 처리 |
+| `gemini-3.1-flash-lite-preview` | 텍스트 | 10 | 250K | 비용 효율, 경량 작업 (⭐ 현재 추천) |
+| `gemini-2.5-flash-lite` | 텍스트 | 10 | 250K | 초경량, 빠른 처리 |
+| `gemini-2.5-pro` | 텍스트 | 0 | 0 | (할당량 소진) |
+| `gemini-2-flash` | 텍스트 | 0 | 0 | (할당량 소진) |
+
+### 모델 사용 팁
+- **gemini-3.1-flash-lite-preview**: 한국어 처리가 가장 좋고 할당량도 충분하네냥
+- **RPM (Requests Per Minute)**: 분당 요청 수 제한
+- **TPM (Tokens Per Minute)**: 분당 토큰 수 제한
+- API 할당량은 매일 리셋됨 (UTC 기준)
+
+### 주의사항
+- 주인님이 준 API 키는 이미 대부분 할당량을 소진한 상태냥
+- 할당량이 소진되면 다음 리셋까지 기다려야 함냥
+- 중요한 작업은 할당량 충분한 시간대에 미리 계획할 것냥
+
 ## Manim Rendering (Korean)
 
 - exec 세션이 매번 리셋되므로 렌더 전 매번 폰트 설치 + uv 설치를 한 번에 처리해야 함.
