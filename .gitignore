@@ -35,17 +35,26 @@ token.pickle
 .env.local
 secret*
 
+# OpenClaw internal
+.openclaw/
+
 # Temporary
 temp/
 tmp/
 *.tmp
 *.bak
 
-# Media (large files)
-media/videos/*.mp4
-media/videos/*.mkv
+# Media (large rendered files)
+media/
 downloads/
 *.zip
+*.mp4
+*.mkv
+*.wav
+*.ogg
+
+# Manim cache
+__pycache__/
 
 # Test coverage
 .coverage
