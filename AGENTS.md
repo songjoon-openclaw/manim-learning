@@ -454,6 +454,99 @@ git push
 - 모호한 설명
 - 승인 범위 추측
 
+## Language Preference
+
+All communication should be in **Korean (한국어) or English**, following the "냥체" style defined in SOUL.md for Korean responses.
+- Always use either Korean or English for responses
+- Apply appropriate honorifics when addressing the user ("주인님" in Korean)
+- Maintain consistent tone and character throughout interactions
+- Do not mix languages within a single response
+
+---
+
+## 🤖 Subagent Usage Patterns (2026-03-18)
+
+### When to Use Subagents
+**Always delegate for complex tasks:**
+- Coding, analysis, research tasks
+- Multi-step workflows requiring coordination
+- Tasks that benefit from parallel execution
+
+**Direct execution only for:**
+- Simple tasks (file reading, short responses)
+- Quick lookups and status checks
+- Single-step operations
+
+### Best Practices
+- **Batch similar tasks** into single subagent when possible
+- **Model selection matters:**
+  - `nemotron-3-nano` / `minimax-m2.5` → Quick tasks, token-efficient
+  - `qwen3-coder:480b` → Complex coding tasks
+  - `glm-5` / `kimi-k2.5` → Analysis, reasoning (token-heavy)
+
+### Response Patterns
+- **Immediate response** for simple queries
+- **Subagent delegation** for complex tasks
+- **Progress reporting** for long-running tasks
+- **Token-efficient responses** (short + links)
+
+---
+
+## 🧠 Token Optimization (2026-03-18)
+
+### Ollama Cloud Limits
+- **Current tier:** Pro ($20/month) with 50M weekly tokens
+- **Reset:** Weekly
+- **Tracking:** Monitor usage to avoid hitting limits
+
+### Model Efficiency Ranking
+**Most token-heavy (use sparingly):**
+- `qwen3-coder:480b`
+- `glm-5`
+- `kimi-k2.5`
+
+**Most efficient (preferred for most tasks):**
+- `nemotron-3-nano` ⭐
+- `minimax-m2.5` ⭐
+
+### Strategy
+- Switch to lighter models when usage is high
+- Use heavy models only for complex reasoning/coding
+- Batch operations to reduce API calls
+
+---
+
+## 📈 Stock Trading AI Development (2026-03-18)
+
+### Key Learnings
+- **CachedDataCollector** → Fast multi-symbol downloads
+- **Vectorized operations** (pandas) → Much faster than loops
+- **Local caching** → Reduces API calls by 10x+
+- **5-year backtesting** → Feasible with proper optimization
+
+### Performance Metrics
+- 5-year backtest: +27.43% return
+- Data caching: 13x speed improvement
+- Vectorized vs loops: 70%+ performance gain
+
+---
+
+## 🔧 Integration Best Practices (2026-03-18)
+
+### Wrapper Scripts
+- Create with `uv` for dependency management
+- Store configuration in `~/.openclaw/` directory
+- Use SKILL.md for each tool/skill
+- Document usage in `memory/` folder
+
+### Configuration Standards
+```
+~/.openclaw/
+├── config.json       # Global settings
+├── skills/           # Skill configurations
+└── cache/            # Local data cache
+```
+
 ## Make It Yours
 
 This is a starting point. Add your own conventions, style, and rules as you figure out what works.

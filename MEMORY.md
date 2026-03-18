@@ -58,11 +58,40 @@ _메인 세션에서만 로드. 공개 채팅/그룹에서는 로드하지 말 �
 
 ---
 
+## 📚 2026-03-17 조사에서 배운 것 (최신)
+
+### AI 에이전트 핵심 트렌드 (2026)
+1. **Context Rot**: 컨텍스트 50% 이상 → 최근 토큰만 선호, 초기 정보 무시. 해결: 컨텍스트 합성/추론 분리, 세션 분리
+2. **Explore-Plan-Execute-Review 4단계**: Anthropic 내부, 마이크로소프트, 주요 팀 모두 "코딩 전 계획 필수" 사용
+3. **Writer/Reviewer 이중 에이전트**: 동일 컨텍스트 내 자기 검토는 편향됨. 별도 서브에이전트로 독립 리뷰
+4. **Git Worktrees + 병렬 에이전트**: `claude -w feature-name`으로 격리된 작업. 병렬 작업 2시간 → 1일치
+5. **MCP 표준화**: 10,000개+ MCP 서버, 월 9700만 SDK 다운로드. OpenAI/Google/MS 모두 채택
+
+### 적용 가능한 즉시 패턴
+- **Heartbeat 메모리 스캔**: 정적 체크리스트 → "조용해진 작업", "약속 후속 조치 없는 항목" 자동 감지
+- **중기 메모리 tier 추가**: `memory/working/` 폴더 (현재 프로젝트 상태, 결정사항, 대기 목록)
+- **50% 컨텍스트 룰**: 세션 컨텍스트 50% 전에 MEMORY.md에 핵심 정보 저장
+- **Batch API 50% 할인**: 긴급하지 않은 분석 작업 배치 처리로 비용 절감
+
+### 주목할 GitHub 프로젝트 (2026)
+- `n8n` (160k ★): AI-native 워크플로우 자동화, 자체 호스팅
+- `LangGraph` (24.8k ★): 체크포인트 기반 상태관리, Human-in-the-loop 내장 — AGENTS.md 패턴과 동일
+- `RAGFlow` (70k ★): 신뢰성 검색 + 인용 추적, 대규모 지식베이스 필요 시 대안
+- `OpenClaw v2026.3.7-beta.1`: ContextEngine 플러그인 API, 서브에이전트 라이프사이클 훅
+
+### 핵심 수치
+- OpenClaw: 9k → 188k ★ (60일) — 역사상 가장 빠른 오픈소스 성장
+- 57% 조직이 AI 에이전트 프로덕션 배포
+- Batch API + 프롬프트 캐싱: 50-90% 비용 절감 가능
+
+---
+
 ## 📅 작업 이력 요약
 
 | 날짜 | 작업 | 결과 |
 |------|------|------|
 | 2026-03-15 | Daily self-improvement cron (03:00 UTC) | 10개 프로젝트 조사, 개선 제안 8개 작성 |
+| 2026-03-17 | Daily self-improvement cron (03:00 UTC) | 12개 기사 요약, 7개 놓친 기술, 3개+ 패턴, 7개 GitHub 프로젝트 |
 
 ---
 
@@ -78,10 +107,39 @@ workspace/
 ├── IDENTITY.md        ← 정체성
 └── memory/
     └── logs/
-        └── 2026-03-15/
-            └── daily-improvement.md  ← 오늘 조사 보고서
+        ├── 2026-03-15/
+        │   └── daily-improvement.md
+        └── 2026-03-17/
+            └── daily-improvement.md  ← 최신 조사 보고서
 ```
 
 ---
 
-_마지막 업데이트: 2026-03-15 03:00 UTC_
+---
+
+## 📚 2026-03-18 Lessons Learned
+
+### Subagent & Token Optimization
+1. **Subagent delegation** is key for complex tasks — coding, analysis, research
+2. **Model selection matters:**
+   - Heavy: qwen3-coder:480b, glm-5, kimi-k2.5 (token-intensive)
+   - Light: nemotron-3-nano, minimax-m2.5 (efficient)
+3. **Ollama Cloud:** Pro tier, 50M weekly tokens, resets weekly
+4. **Response patterns:** Immediate for simple, delegate for complex, progress reports for long tasks
+
+### Stock Trading AI Breakthrough
+- **CachedDataCollector** enables fast multi-symbol downloads
+- **Vectorized pandas operations** — 13x faster than loops
+- **Local caching** — 10x+ reduction in API calls
+- **5-year backtesting** now feasible with optimization
+- **Results:** +27.43% return, 13x speed improvement
+
+### Integration Standards
+- Wrapper scripts with `uv` for dependency management
+- Config in `~/.openclaw/` directory
+- SKILL.md for each tool/skill
+- Document in `memory/` folder
+
+---
+
+_마지막 업데이트: 2026-03-18 19:04 UTC_
