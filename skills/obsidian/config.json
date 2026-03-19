@@ -1,0 +1,11 @@
+{
+  "vault_path": "/home/node/ObsidianVault",
+  "api_host": "http://localhost",
+  "api_port": 27123,
+  "api_token": "",
+  "use_api": false,
+  "default_folder": "",
+  "date_format": "%Y-%m-%d",
+  "daily_notes_folder": "Daily Notes",
+  "daily_notes_format": "%Y-%m-%d"
+}
