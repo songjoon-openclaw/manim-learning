@@ -1,0 +1,26 @@
+{
+  "lastHeartbeat": "2026-03-19T01:30:00Z",
+  "checks": {
+    "memoryRotation": true,
+    "tokenStatus": "ok",
+    "calendarScanned": true,
+    "diskHealth": "ok",
+    "gitSynced": true
+  },
+  "ollama": {
+    "tier": "Pro",
+    "weeklyLimit": 50000000,
+    "usedThisWeek": 0,
+    "resetDay": "Sunday"
+  },
+  "gemini": {
+    "model": "gemini-2.5-flash",
+    "fallbackChain": ["gemini-2.5-flash-lite", "gemini-2.0-flash-lite"]
+  },
+  "priorities": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+  }
+}
