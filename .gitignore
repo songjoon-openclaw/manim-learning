@@ -26,13 +26,11 @@ build/
 .DS_Store
 Thumbs.db
 
-# Credentials (NEVER COMMIT)
+# Credentials (private repo — .env OK to commit)
 credentials.json
 token.pickle
 *.key
 *.pem
-.env
-.env.local
 secret*
 
 # OpenClaw internal
