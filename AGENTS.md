@@ -123,12 +123,35 @@ Don't ask permission. Just do it.
 
 ## Subagent Usage
 
-**위임 대상:** 코딩, 분석, 리서치, 멀티스텝 작업
+**Ollama Cloud = 토큰 무제한** → 좋은 모델 아끼지 말고 쓴다냥!
 
-**모델 선택:**
-- 효율: `nemotron-3-nano`, `minimax-m2.5` ⭐
-- 코딩: `qwen3-coder:480b`
-- 추론: `deepseek-r1:32b`, `kimi-k2.5`
+**기본 전략:**
+- 서브에이전트 기본 모델: `kimi` (강력한 멀티모달 에이전트)
+- 동시 실행: 최대 **32개** (병렬 작업 적극 활용)
+- Claude(anthropic)만 아끼면 됨 — Ollama는 마음껏 쓴다냥
+
+**작업별 모델 선택 (`model="alias"`):**
+
+| alias | 모델 | 용도 |
+|-------|------|------|
+| `kimi` | kimi-k2.5:cloud | 기본값 ⭐ 에이전트/비전/범용 |
+| `r1` | deepseek-r1:32b | 추론/수학/분석 |
+| `r1-max` | deepseek-r1:671b | 최고 난이도 추론 |
+| `coder` | qwen3-coder:32b | 코딩 |
+| `coder-max` | qwen3-coder:480b | 복잡한 코딩 |
+| `qwen3` | qwen3:32b | 추론+도구 |
+| `glm` | glm-5 | 깊은 추론 |
+| `minimax` | minimax-m2.5 | 빠른 단순 작업 |
+| `sonnet` | claude-sonnet-4-6 | 꼭 필요할 때만 (유료) |
+
+**병렬 활용 패턴:**
+```
+# 여러 서브에이전트 동시에 스폰해서 병렬 처리
+sessions_spawn(task="분석A", model="r1")
+sessions_spawn(task="분석B", model="r1")
+sessions_spawn(task="코딩C", model="coder")
+# → 동시에 실행됨냥!
+```
 
 ---
 
@@ -147,8 +170,11 @@ git push
 
 ## Ollama Cloud
 
-- **Tier:** Pro, 주간 50M 토큰
-- **모델 fallback:** `nemotron-3-nano` → `minimax-m2.5` → 보고
+- **토큰: 거의 무제한** — 아끼지 말고 좋은 모델 쓴다냥 🔥
+- **절약 대상:** `anthropic` 모델만 (sonnet/haiku/opus)
+- **전략:** Ollama로 최대한 처리 → 꼭 필요할 때만 Claude
+- **모델 fallback:** `kimi` → `r1` → `minimax`
+- **전체 alias:** `openclaw models list`
 
 ---
 

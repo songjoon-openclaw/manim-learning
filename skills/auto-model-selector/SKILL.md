@@ -1,5 +1,6 @@
 ---
 name: auto-model-selector
+status: DEPRECATED — replaced by openclaw.json agents.defaults.models allowlist (2026-03-22)
 根据用户问题的复杂度自动选择合适的AI模型进行处理。使用本地模型处理简单任务，云端模型处理复杂任务。
 metadata: {"clawdbot":{"emoji":"🤖","os":["linux","darwin","win32"]}}
 ---
