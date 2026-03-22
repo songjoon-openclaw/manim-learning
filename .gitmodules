@@ -1,0 +1,3 @@
+[submodule "manimator"]
+	path = manimator
+	url = https://github.com/HyperCluster-Tech/manimator.git

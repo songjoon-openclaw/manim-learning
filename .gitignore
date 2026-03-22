@@ -33,7 +33,7 @@ token.pickle
 *.pem
 secret*
 
-# OpenClaw internal
+# OpenClaw internal (workspace-state only, rest is tracked)
 .openclaw/
 
 # Temporary
