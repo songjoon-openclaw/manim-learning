@@ -30,5 +30,53 @@
     "model_priority": "max",
     "description": "阿里云最新编码模型，适合复杂编程任务",
     "cost_weight": 1.0
+  },
+  "ollama-cloud/llama3.1:8b": {
+    "enable": true,
+    "type": "cloud",
+    "name": "Llama 3.1 8B (Meta 최신)",
+    "model_priority": "preferred",
+    "description": "Meta 최신 모델, 도구 사용 가능, 효율적",
+    "cost_weight": 0.3
+  },
+  "ollama-cloud/llama3.1:70b": {
+    "enable": true,
+    "type": "cloud",
+    "name": "Llama 3.1 70B (고성능)",
+    "model_priority": "high",
+    "description": "Meta 대형 모델, 복잡한 추론 지원",
+    "cost_weight": 0.8
+  },
+  "ollama-cloud/gemma3:12b": {
+    "enable": true,
+    "type": "cloud",
+    "name": "Gemma 3 12B (Google 멀티모달)",
+    "model_priority": "preferred",
+    "description": "Google 최신, 이미지+텍스트, 단일 GPU 최적",
+    "cost_weight": 0.4
+  },
+  "ollama-cloud/deepseek-r1:8b": {
+    "enable": true,
+    "type": "cloud",
+    "name": "DeepSeek R1 8B (추론 모델)",
+    "model_priority": "preferred",
+    "description": "DeepSeek 추론 모델, o3 수준 성능",
+    "cost_weight": 0.4
+  },
+  "ollama-cloud/deepseek-r1:32b": {
+    "enable": true,
+    "type": "cloud",
+    "name": "DeepSeek R1 32B (고성능 추론)",
+    "model_priority": "high",
+    "description": "DeepSeek 대형 추론 모델, 복잡한 문제 해결",
+    "cost_weight": 0.8
+  },
+  "ollama-cloud/mistral:7b": {
+    "enable": true,
+    "type": "cloud",
+    "name": "Mistral 7B (검증된 성능)",
+    "model_priority": "normal",
+    "description": "Mistral AI, 균형 잡힌 성능",
+    "cost_weight": 0.3
   }
 }
