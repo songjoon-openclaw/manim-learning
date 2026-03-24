@@ -142,4 +142,39 @@ workspace/
 
 ---
 
-_마지막 업데이트: 2026-03-18 19:04 UTC_
+---
+
+## 🚀 2026-03-24 OpenClaw 진화 로드맵 (Heartbeat #1)
+
+### 발견된 핵심 기술 5가지
+
+| 기술 | 제공사 | 적용 가능성 | 우선순위 |
+|------|--------|------------|---------|
+| **MCP** | Anthropic/Linux Foundation | Tool 생태계 표준화 | ⭐⭐⭐⭐⭐ P0 |
+| **A2A** | Google/Linux Foundation | 멀티에이전트 통신 | ⭐⭐⭐⭐ P1 |
+| **Grammar Output** | OpenAI | Structured outputs | ⭐⭐⭐ P2 |
+| **Durable Execution** | LangGraph | 장기 작업 persistence | ⭐⭐⭐⭐ P1 |
+| **Multi-agent Router** | AutoGen/LangGraph | 오케스트레이션 | ⭐⭐⭐⭐⭐ P0 |
+
+### 단기 행동 아이템 (이번 주)
+1. **MCP 통합 조사** - Python SDK로 프로토타입 (2-3시간)
+2. **Subagent Router 개선** - dispatcher 로직 고도화 (2-3시간)
+3. **Grammar 기반 Output** - Lark CFG 실험 (1-2시간)
+
+### 중기 목표 (이번 달)
+- MCP 생태계 연동 (filesystem, git, web fetch)
+- A2A 프로토콜 설계 문서
+- Advanced Tool Search 구현
+- Agent Memory 자동 증류
+
+### 장기 목표 (분기)
+- A2A 멀티에이전트 네트워크 PoC
+- Durable Execution (24시간+ 작업 복구)
+- Workflow Engine (DAG 기반)
+
+### 상세 보고서
+📄 `memory/heartbeat/2026-03-24-evolution.md`
+
+---
+
+_마지막 업데이트: 2026-03-24 09:45 UTC_
