@@ -1,0 +1,8 @@
+{
+  "service": "Ollama Cloud",
+  "key_name": "OLLAMA_API_KEY",
+  "key_prefix": "17526c",
+  "has_key": true,
+  "last_updated": "2026-03-20",
+  "notes": "Pro tier (50M tokens/week)."
+}

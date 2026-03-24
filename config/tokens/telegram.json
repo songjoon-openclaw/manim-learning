@@ -1,0 +1,8 @@
+{
+  "service": "Telegram Bot",
+  "key_name": "TELEGRAM_BOT_TOKEN",
+  "key_prefix": "8702",
+  "has_key": true,
+  "last_updated": "2026-03-23",
+  "notes": "Bot: 고양이"
+}

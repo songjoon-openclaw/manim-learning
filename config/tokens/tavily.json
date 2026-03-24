@@ -1,0 +1,8 @@
+{
+  "service": "Tavily Search API",
+  "key_name": "TAVILY_API_KEY",
+  "key_prefix": "tvly-dev-",
+  "has_key": true,
+  "last_updated": "2026-03-18",
+  "notes": "보유 중. web_search 도구에 사용."
+}

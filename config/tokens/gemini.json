@@ -1,0 +1,8 @@
+{
+  "service": "Google Cloud Vertex AI (Gemini)",
+  "key_name": "GOOGLE_API_KEY",
+  "key_prefix": "AIzaSy",
+  "has_key": true,
+  "last_updated": "2026-03-22",
+  "notes": "Vertex AI용. gcallog 프로젝트."
+}

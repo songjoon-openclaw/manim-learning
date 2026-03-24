@@ -1,0 +1,8 @@
+{
+  "service": "Discord Bot",
+  "key_name": "DISCORD_TOKEN",
+  "key_prefix": "MTQ4",
+  "has_key": true,
+  "last_updated": "2026-03-18",
+  "notes": "Bot: @고양이"
+}

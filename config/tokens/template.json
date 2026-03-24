@@ -1,0 +1,9 @@
+{
+  "service": "Example Service",
+  "key_name": "EXAMPLE_API_KEY",
+  "key_prefix": "ex-",
+  "has_key": false,
+  "last_updated": null,
+  "notes": "Add notes here",
+  "documentation_url": "https://example.com/docs"
+}
