@@ -56,6 +56,14 @@ API Key: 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
 사용: Python Tavily Client 또는 web_search() 함수
 ```
 
+**Tavily Search API** ✅ (primary for web search)
+```
+API Key: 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
+용도: 웹 검색 ( Gemini quota 초과 시 백업 )
+상태: 2026-03-24 기준 정상 작동 확인
+사용: Python Tavily Client 또는 web_search() 함수
+```
+
 **Brave Search API** ❌
 ```
 상태: 아직 미설정
