@@ -1,68 +1,77 @@
-# Virtual Environment
-.venv/
-venv/
-env/
-ENV/
+# === Sensitive Files ===
+# API Keys, Tokens, Credentials
+*.pem
+*.key
+.env
+.env.local
+.env.*.local
+secrets.json
+config.json.backup
 
-# Python
+# === OpenClaw Specific ===
+# DO NOT commit actual config files - only backup templates
+~/.openclaw/openclaw.json
+~/.openclaw/agents/main/agent/models.json
+.openclaw.json
+models.json
+
+# Google Cloud credentials
+gcloud-credentials.json
+application_default_credentials.json
+
+# Tavily/Browserless/Search APIs
+tavily-key.txt
+brave-api-key.txt
+
+# === Python ===
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
-*.egg
-*.egg-info/
-dist/
+.Python
 build/
-*.log
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# IDE
+# === Virtual Environments ===
+venv/
+.venv/
+env/
+ENV/
+
+# === UV ===
+.uv/
+
+# === IDEs ===
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
 
-# OS
+# === OS ===
 .DS_Store
 Thumbs.db
 
-# Credentials (private repo — .env OK to commit)
-credentials.json
-token.pickle
-*.key
-*.pem
-secret*
+# === Logs ===
+*.log
+logs/
 
-# OpenClaw internal (workspace-state only, rest is tracked)
-.openclaw/
+# === Cache ===
+.cache/
+__traces/
 
-# Temporary
-temp/
-tmp/
-*.tmp
-*.bak
-
-# Media (large rendered files)
-media/
-downloads/
-*.zip
-*.mp4
-*.mkv
-*.wav
-*.ogg
-
-# Manim cache
-__pycache__/
-
-# Test coverage
-.coverage
-htmlcov/
-
-# Node modules (if using Node)
-node_modules/
-package-lock.json
-
-# Google API tokens (SECURITY)
-token.json
-token.pickle
-**/token.*
+# === OpenClaw runtime ===
+openclaw.pid

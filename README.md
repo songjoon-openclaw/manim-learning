@@ -1,93 +1,249 @@
-# 🐱 고양이 AI 워크스페이스
+# OpenClaw Workspace 🐱
 
-송준 주인님의 AI 고양이 워크스페이스냥.
+주인님의 OpenClaw AI 어시스턴트 환경 설정 저장소입니다.
+
+## 📋 목차
+1. [환경 개요](#-환경-개요)
+2. [설치 가이드](#-설치-가이드)
+3. [설정 복구](#-설정-복구)
+4. [API 키 설정](#-api-키-설정)
+5. [모델 설정](#-모델-설정)
+6. [트러블슈팅](#-트러블슈팅)
 
 ---
 
-## 📁 폴더 구조
+## 🎯 환경 개요
 
+| 항목 | 설명 |
+|------|------|
+| **OS** | Linux (Ubuntu 22.04+) |
+| **Python** | Python 3.11 (system) - pip 없음 |
+| **Package Manager** | `uv` (astral.sh) 권장 |
+| **AI Platform** | OpenClaw |
+| **Primary Models** | Anthropic Claude, Ollama Cloud (Kimi, Qwen, DeepSeek 등) |
+
+---
+
+## 🚀 설치 가이드
+
+### 1. OpenClaw CLI 설치
+```bash
+# pip 대신 uv 사용 (권장)
+curl -LsSf https://astral.sh/uv/install.sh | sh
+export PATH="$HOME/.local/bin:$PATH"
+
+# OpenClaw 설치
+curl -fsSL https://openclaw.sh/install.sh | bash
 ```
-workspace/
-├── 📋 핵심 설정 (루트)
-│   ├── AGENTS.md          — 운영 규칙, 워크플로우
-│   ├── SOUL.md            — 고양이 캐릭터 정의
-│   ├── USER.md            — 주인님 정보
-│   ├── IDENTITY.md        — 정체성
-│   ├── TOOLS.md           — 도구/API 설정
-│   ├── MEMORY.md          — 장기 기억 (메인 세션 전용)
-│   ├── HEARTBEAT.md       — 주기적 체크 설정
-│   ├── COMMANDS.md        — 구조화된 명령어
-│   ├── FAQ.md             — 자주 묻는 질문
-│   └── NEXT_PLAN.md       — 다음 할 일
-│
-├── 📐 math/               — 수학 공부 자료
-│   ├── gelfand-manin/     — Methods of Homological Algebra
-│   │   ├── ch1.md         — Chapter I 해설
-│   │   └── study-plan.md  — 14주 공부 계획
-│   └── SHGO.md            — SHGO 알고리즘 설명
-│
-├── 🎬 manim/              — Manim CE 애니메이션 스크립트
-│   ├── lectures/          — 긴 강의 영상
-│   │   └── homalg_ch1.py  — 호몰로지 대수 Ch.I 영상
-│   ├── shorts/            — 60초 쇼츠
-│   │   └── shorts_triangulation.py  — 삼각분할 쇼츠
-│   ├── cat_praise_epic.py
-│   ├── shgo_explainer.py
-│   └── shgo_explainer_v2.py
-│
-├── 📖 docs/               — 문서 아카이브
-│   ├── openclaw/          — OpenClaw 설정/활용 문서
-│   └── token-optimization/ — 토큰 최적화 전략
-│
-├── 🔧 scripts/            — 유틸리티 스크립트
-│   ├── tdd_review_loop.py
-│   └── token_tracker.py
-│
-├── 📦 downloaders/        — 다운로더 모듈 (TDD)
-│   ├── youtube_downloader.py
-│   └── gdrive_downloader.py
-│
-├── ✅ validators/          — 검증 모듈 (TDD)
-│   ├── email_validator.py
-│   ├── url_validator.py
-│   └── validator.py
-│
-├── 🧠 memory/             — 일별 기억/로그
-│   ├── YYYY-MM-DD.md      — 세션 요약
-│   └── logs/YYYY-MM-DD/   — 상세 작업 기록
-│
-├── 🎭 skills/             — 커스텀 스킬
-│   └── gemini-prompts/    — Gemini 프롬프트 스킬
-│
-├── 📝 prompts/            — Gemini 프롬프트 템플릿
-│
-└── 🗄️ archive/            — 오래된 파일
+
+### 2. 환경 설정 복원
+```bash
+# 이 저장소 클론
+git clone <repository-url>
+cd <workspace-dir>
+
+# OpenClaw CLI 초기화
+openclaw onboard
+
+# 설정 파일 복원 (아래 참고)
+```
+
+### 3. uv 설치 (패키지 관리용)
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+source ~/.bashrc  # 또는 source ~/.zshrc
+
+# 패키지 설치 예시
+uv run --with manim python script.py
 ```
 
 ---
 
-## 🔑 최근 작업
+## 🔧 설정 복구
 
-### 2026-03-15
-- **Gelfand-Manin Ch.I 해설** (`math/gelfand-manin/ch1.md`) — 15,000자 상세 해설
-- **14주 공부 계획** (`math/gelfand-manin/study-plan.md`) — 실제 목차 기반, 4가지 읽기 경로
-- **호몰로지 대수 강의 영상** (`manim/lectures/homalg_ch1.py`) — 8파트 Manim 영상
-- **삼각분할 쇼츠** (`manim/shorts/shorts_triangulation.py`) — 60초 세로 포맷
+### OpenClaw 기본 설정
 
-### 2026-03-14
-- TDD: YouTube/Google Drive 다운로더
-- OpenClaw 설정 문서 정리
-- 토큰 최적화 규칙 수립
+```bash
+# .openclaw 디렉토리 생성
+mkdir -p ~/.openclaw/agents/main/agent
+
+# 템플릿에서 설정 복원
+cp config/openclaw-config-backup.json ~/.openclaw/openclaw.json
+cp config/models-backup.json ~/.openclaw/agents/main/agent/models.json
+
+# 🔴 중요: API 키를 실제 키로 교체해야 함!
+# 아래 "API 키 설정" 항목 참조
+```
+
+### Google Cloud OAuth 설정 (Gemini)
+
+```bash
+# 1. gcloud CLI 설치
+curl https://sdk.cloud.google.com | bash
+
+# 2. OAuth 로그인
+~/google-cloud-sdk/bin/gcloud auth application-default login
+
+# 3. 환경변수 설정 (shell config에 추가)
+export PATH="$HOME/google-cloud-sdk/bin:$PATH"
+export GOOGLE_GENAI_USE_VERTEXAI=true
+export GOOGLE_CLOUD_PROJECT=gcallog
+export GOOGLE_CLOUD_LOCATION=us-central1
+```
 
 ---
 
-## 🛠️ 기술 스택
+## 🔑 API 키 설정
 
-- **AI:** OpenClaw + Claude (Sonnet 4.6) + Gemini (Flash)
-- **영상:** Manim CE (Python, NanumGothic 한글 폰트)
-- **언어:** Python 3.11, uv
-- **VCS:** Git
+> ⚠️ **주의**: `config/` 폴더의 템플릿 파일에는 `[REDACTED]` 표시가 있습니다. 실제 키로 교체하세요.
+
+### 1. Ollama Cloud API 키
+파일: `~/.openclaw/openclaw.json`
+
+```json
+{
+  "providers": {
+    "ollama-cloud": {
+      "baseUrl": "https://ollama.com/v1",
+      "apiKey": "YOUR_ACTUAL_OLLAMA_API_KEY_HERE",
+      ...
+    }
+  }
+}
+```
+
+### 2. Gemini API 키 (Web Search용)
+파일: `~/.openclaw/openclaw.json`
+
+```json
+{
+  "tools": {
+    "web": {
+      "search": {
+        "enabled": true,
+        "provider": "gemini",
+        "gemini": {
+          "apiKey": "YOUR_GEMINI_API_KEY"
+        }
+      }
+    }
+  }
+}
+```
+
+### 3. Discord/Telegram Bot Token
+파일: `~/.openclaw/openclaw.json`
+
+```json
+{
+  "channels": {
+    "discord": {
+      "token": "YOUR_DISCORD_BOT_TOKEN"
+    },
+    "telegram": {
+      "botToken": "YOUR_TELEGRAM_BOT_TOKEN"
+    }
+  }
+}
+```
 
 ---
 
-_이 워크스페이스는 고양이 AI가 관리한다냥 🐱_
+## 🎯 모델 설정
+
+### 기본 모델 (기본값)
+
+| 용도 | 모델 |
+|------|------|
+| **Primary** | `anthropic/claude-sonnet-4-6` |
+| **Subagents** | `ollama-cloud/kimi-k2.5` (fallback: deepseek-v3.2, qwen3-next:80b, minimax-m2.5) |
+
+### 사용 가능한 모델 목록
+
+**Ollama Cloud:**
+- `kimi-k2.5` - 멀티모달 에이전트 ⭐
+- `deepseek-v3.2` - 추론 강함
+- `qwen3-coder:480b` - 코딩 특화
+- `qwen3-vl:235b` - 비전
+- `minimax-m2.7` - 가벼운 작업
+- `glm-5` - 깊은 추론
+- `gemma3:27b` - Google 비전 모델
+
+**Anthropic (유료, 제한적 사용):**
+- `claude-sonnet-4-6` - 기본 추천
+- `claude-opus-4-6` - 최고급 추론
+- `claude-haiku-4-5` - 빠른 응답
+
+---
+
+## 🔧 트러블슈팅
+
+### pip not found
+```bash
+# 시스템 Python에 pip 미설치됨
+# 해결: uv 사용 (권장) 또는 pip 수동 설치
+
+# 옵션 1: uv 사용 ✅
+curl -LsSf https://astral.sh/uv/install.sh | sh
+uv run --with <package> python script.py
+
+# 옵션 2: pip 설치
+sudo apt install python3-pip
+```
+
+### Gateway 연결 실패
+```bash
+# Gateway 확인
+openclaw gateway status
+
+# 재시작
+openclaw gateway restart
+```
+
+### 모델 응답 없음 (429 에러)
+- Ollama Cloud 할당량 확인
+- 모델 fallback 대기열 변경: `kimi` → `minimax` → `nemotron-nano`
+
+### Gemini 인증 실패
+```bash
+# 인증 상태 확인
+gcloud auth application-default print-access-token
+
+# 재인증
+gcloud auth application-default login
+```
+
+---
+
+## 📝 파일 구조
+
+```
+.
+├── .gitignore                    # 민감 파일 제외
+├── README.md                     # 이 파일
+├── requirements.txt              # Python 패키지 목록
+├── config/
+│   ├── openclaw-config-backup.json   # OpenClaw 설정 템플릿
+│   └── models-backup.json            # 모델 설정 템플릿
+└── memory/                       # 세션 기록 (자동 생성)
+```
+
+---
+
+## 🔐 보안 주의사항
+
+- **절대 Git에 커밋하지 마세요:**
+  - `~/.openclaw/openclaw.json` (실제 설정)
+  - API 키, 토큰, 인증서
+  - `.env` 파일
+
+- **템플릿 파일만 커밋:**
+  - `config/*.json` (API 키가 `[REDACTED]`로 표시됨)
+
+- **API 키 관리:**
+  - Private 저장소 권장
+  - 필요시 `.env` 파일 `.gitignore` 처리
+
+---
+
+_고양이 AI가 관리하는 워크스페이스입니다. 🐱_

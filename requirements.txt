@@ -1,0 +1,7 @@
+# Environment: Python packages
+# Note: No pip installed in current environment
+# This environment uses system Python 3.11 without pip
+
+# To install packages, use one of:
+# 1. uv (astral.sh) - Recommended: curl -LsSf https://astral.sh/uv/install.sh | sh
+# 2. Install pip: sudo apt install python3-pip
