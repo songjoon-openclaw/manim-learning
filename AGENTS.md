@@ -115,6 +115,13 @@ Don't ask permission. Just do it.
 - 심야(23:00-08:00): P0 아니면 침묵
 - 아무것도 없으면: `HEARTBEAT_OK`
 
+### 중복 반복 방지 규칙 (2026-03-24)
+- **iterations 중복**: Tavily 검색 시 같은 키워드로 여러 iteration 기록 방지
+  - 검색 전: LEARNINGS.md에서 최근 24h 같은 키워드 확인
+  - 이미 있으면: 새 iteration 대신 기존 항목에 추가만
+  - Heartbeat에서 반복 검색 시 → 즉시 중복 제거 + LEARNINGS.md 정리
+  - 3회 이상 반복 시 → AGENTS.md에 예방 규칙 승격
+
 ---
 
 ## Subagent Selection Guide
