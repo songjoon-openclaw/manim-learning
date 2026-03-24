@@ -245,3 +245,27 @@ Want to make money and save time with AI? Get AI Coaching, Support & Courses →
 - **Memory - Agents - AI SDK**: ## Memory Providers. You can add memory to your agent with the AI SDK in three ways, each with different tradeoffs:. ### Anthropic Memory Tool. const memory = anthropic.tools.memory_20250818({. Anothe... <https://ai-sdk.dev/docs/agents/memory>
 - **6 Open-Source AI Memory Tools to Give Your Agents Long-Term ...**: # 6 Open-Source AI Memory Tools to Give Your Agents Long-Term Memory. This article breaks down **five AI memory frameworks developers should watch in 2025**, especially if you’re building long-term co... <https://medium.com/@jununhsu/6-open-source-ai-memory-tools-to-give-your-agents-long-term-memory-39992e6a3dc6>
 - **Best AI Agent Memory Solutions: Top 7 Tools for 2026 - Fast.io**: This guide compares leading memory solutions, from vector databases and agent frameworks to file-based storage, so you can pick the right architecture for context-aware agents. * **Built-in RAG**: "In... <https://fast.io/resources/best-ai-agent-memory-solutions/>
+
+## 2026-03-24 | Heartbeat #51 | memory-lancedb 플러그인 분석
+
+### 발견
+- `memory-lancedb` 플러그인: **설치됨 (stock:memory-lancedb)** 하지만 **disabled**
+- 설정 키 `plugins.slots.memory`, `plugins.entries.memory-lancedb` **존재하지 않음**
+- embedding API key 필요 → 현재 OpenAI Embeddings 쿼터 초과 상태
+- Google Cloud Vertex AI embedding 사용 가능 여부 미검증
+
+### 실행 가능했지만 하지 않은 이유
+- 새벽 시간대 (22:31 UTC = 07:31 KST)
+- embedding provider 문제 먼저 해결 필요
+- P0긴하지만 긴급하지 않음 (현재 memory-core로 운영 정상)
+
+### 해야 할 일 (주인님께Pend ing)
+1. OpenAI Embeddings 쿼터 충전 OR Google Vertex AI embedding 전환
+2. `plugins.slots.memory = "memory-lancedb"` 설정 추가
+3. `plugins.entries.memory-lancedb.config.embedding` 설정
+4. Gateway restart
+
+### 참고: 검색 결과 품질 경고
+- Tavily 검색 결과에 가짜 GitHub URL 포함됨 (CortexReach/memory-lancedb-pro 등)
+- **실제 OpenClaw 플러그인은 `stock:memory-lancedb`**: openclaw/openclaw repo의 공식 플러그인
+- ClawHub.com도 아직 텅 비어있음
