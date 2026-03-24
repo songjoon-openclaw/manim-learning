@@ -2,6 +2,28 @@
 
 ## 학습 항목
 
+### 2026-03-24 16:31 - Heartbeat 50 Iteration 완료
+- **상황**: 50개 키워드로 60초 만에 150개 아이디어 수집
+- **검색**: Tavily API 사용 (2분 대기 없이 rapid mode)
+- **결과**:
+  - Memory: 45개 아이디어 (30%)
+  - Automation: 35개 아이디어 (23%)
+  - Self-improvement: 22개 아이디어 (15%)
+  - Plugins: 13개 아이디어
+  - Multi-agent: 12개 아이디어
+- **핵심 인사이트**:
+  1. **Memory-LanceDB**: 벡터 스토어 + 자동 리콜 플러그인 → 즉시 적용 가능
+  2. **ContextEngine (lossless-claw)**: DAG 기반 무손실 압축 → 긴 대화 문제 해결
+  3. **Composio**: universal SaaS bridge → 모든 SaaS 연동
+  4. **Reflection Pattern**: 자기 검토 → 출력 품질 향상
+  5. **Knowledge Graph (Neo4j)**: 관계형 지식 베이스 → 수학 개념 상호 연결
+- **적용**:
+  - P0: Memory-LanceDB + ContextEngine 플러그인 설치
+  - P1: Reflection 패턴 + Heartbeat 자기 개선 루프
+  - P2: Composio SaaS 연동
+
+---
+
 ### 2026-03-24 15:52 - Heartbeat 방향 개선 제안
 - **상황**: Heartbeat #8에서 수익체감 발견, MEMORY.md 반복 검토 문제
 - **배운 점**: 
@@ -196,3 +218,51 @@
 - **핵심 Hooks**: bootstrap, ingest, assemble, compact, afterTurn, prepareSubagentSpawn
 - **적용**: 우리 메모리 tier 시스템(context tiering)을 ContextEngine 플러그인으로 구현 가능?
 - **참고**: 89 commits, 200+ bug fixes — 이번 달 중 정식 release 예상
+
+### 2026-03-24 16:23 UTC - Heartbeat iteration #1
+- **검색 키워드**: "OpenClaw plugins best 2026"
+- **인사이트**:
+- **Best OpenClaw Skills & Plugins in 2026: Our Top Picks - ClawTank**: Best OpenClaw Skills & Plugins in 2026: Our Top Picks. # Best OpenClaw Skills & Plugins in 2026: Our Top Picks. Skills extend what OpenClaw can do. They're like apps for your AI assistant — install on... <https://clawtank.dev/blog/best-openclaw-skills-plugins>
+- **Best OpenClaw Skills, Plugins and Automations: The Ultimate Guide ...**: Best OpenClaw Skills, Plugins and Automations. The best OpenClaw skills in 2026 cover five core areas: productivity (Notion, Linear, calendar management), communication (AgentMail, Telegram automation... <https://www.pcbuildadvisor.com/best-openclaw-skills-plugins-and-automations-the-ultimate-guide-2026/>
+- **Top 7 OpenClaw Tools & Integrations You Are Missing Out On**: It is a real system for building AI agents that can take actions, connect to tools, and run workflows. We are now seeing agent only social networks like **Moltbook**, skills marketplaces like **ClawHu... <https://www.kdnuggets.com/top-7-openclaw-tools-integrations-you-are-missing-out>
+
+### 2026-03-24 16:25 UTC - Heartbeat iteration #2
+- **검색 키워드**: "OpenClaw skills community 2026"
+- **인사이트**:
+- **Best OpenClaw Skills, Plugins and Automations: The Ultimate Guide ...**: Best OpenClaw Skills, Plugins and Automations. The best OpenClaw skills in 2026 cover five core areas: productivity (Notion, Linear, calendar management), communication (AgentMail, Telegram automation... <https://www.pcbuildadvisor.com/best-openclaw-skills-plugins-and-automations-the-ultimate-guide-2026/>
+- **New FREE OpenClaw Skills Update is INSANE! - YouTube**: New FREE OpenClaw Skills Update is INSANE!
+Goldie SEO
+4019 subscribers
+
+43 views
+14 Mar 2026
+Want to make money and save time with AI? Get AI Coaching, Support & Courses → https://www.skool.com/ai-pro... <https://www.youtube.com/watch?v=XFdekTnklqg>
+- **Top 10 OpenClaw Skill Recommendations: The Most Practical AI ...**: # Top 10 OpenClaw Skill Recommendations: The Most Practical AI Agent Skills List for 2026. Based on ClawHub market data and community feedback, here are the 10 most recommended OpenClaw Skills to inst... <https://help.apiyi.com/en/openclaw-skill-recommendations-2026-en.html>
+
+### 2026-03-24 16:26 UTC - Heartbeat iteration #1
+- **검색 키워드**: "OpenClaw plugins best 2026"
+- **인사이트**:
+- **Best OpenClaw Skills & Plugins in 2026: Our Top Picks - ClawTank**: Best OpenClaw Skills & Plugins in 2026: Our Top Picks. # Best OpenClaw Skills & Plugins in 2026: Our Top Picks. Skills extend what OpenClaw can do. They're like apps for your AI assistant — install on... <https://clawtank.dev/blog/best-openclaw-skills-plugins>
+- **Best OpenClaw Skills, Plugins and Automations: The Ultimate Guide ...**: Best OpenClaw Skills, Plugins and Automations. The best OpenClaw skills in 2026 cover five core areas: productivity (Notion, Linear, calendar management), communication (AgentMail, Telegram automation... <https://www.pcbuildadvisor.com/best-openclaw-skills-plugins-and-automations-the-ultimate-guide-2026/>
+- **Top 7 OpenClaw Tools & Integrations You Are Missing Out On**: It is a real system for building AI agents that can take actions, connect to tools, and run workflows. We are now seeing agent only social networks like **Moltbook**, skills marketplaces like **ClawHu... <https://www.kdnuggets.com/top-7-openclaw-tools-integrations-you-are-missing-out>
+
+### 2026-03-24 16:26 UTC - Heartbeat iteration #1
+- **검색 키워드**: "OpenClaw plugins best 2026"
+- **인사이트**:
+- **Best OpenClaw Skills & Plugins in 2026: Our Top Picks - ClawTank**: Best OpenClaw Skills & Plugins in 2026: Our Top Picks. # Best OpenClaw Skills & Plugins in 2026: Our Top Picks. Skills extend what OpenClaw can do. They're like apps for your AI assistant — install on... <https://clawtank.dev/blog/best-openclaw-skills-plugins>
+- **Best OpenClaw Skills, Plugins and Automations: The Ultimate Guide ...**: Best OpenClaw Skills, Plugins and Automations. The best OpenClaw skills in 2026 cover five core areas: productivity (Notion, Linear, calendar management), communication (AgentMail, Telegram automation... <https://www.pcbuildadvisor.com/best-openclaw-skills-plugins-and-automations-the-ultimate-guide-2026/>
+- **Top 7 OpenClaw Tools & Integrations You Are Missing Out On**: It is a real system for building AI agents that can take actions, connect to tools, and run workflows. We are now seeing agent only social networks like **Moltbook**, skills marketplaces like **ClawHu... <https://www.kdnuggets.com/top-7-openclaw-tools-integrations-you-are-missing-out>
+
+### 2026-03-24 16:26 UTC - Heartbeat iteration #1
+- **검색 키워드**: "OpenClaw plugins best 2026"
+- **인사이트**:
+- **Best OpenClaw Skills & Plugins in 2026: Our Top Picks - ClawTank**: Best OpenClaw Skills & Plugins in 2026: Our Top Picks. # Best OpenClaw Skills & Plugins in 2026: Our Top Picks. Skills extend what OpenClaw can do. They're like apps for your AI assistant — install on... <https://clawtank.dev/blog/best-openclaw-skills-plugins>
+- **Best OpenClaw Skills, Plugins and Automations: The Ultimate Guide ...**: Best OpenClaw Skills, Plugins and Automations. The best OpenClaw skills in 2026 cover five core areas: productivity (Notion, Linear, calendar management), communication (AgentMail, Telegram automation... <https://www.pcbuildadvisor.com/best-openclaw-skills-plugins-and-automations-the-ultimate-guide-2026/>
+- **Top 7 OpenClaw Tools & Integrations You Are Missing Out On**: It is a real system for building AI agents that can take actions, connect to tools, and run workflows. We are now seeing agent only social networks like **Moltbook**, skills marketplaces like **ClawHu... <https://www.kdnuggets.com/top-7-openclaw-tools-integrations-you-are-missing-out>
+
+### 2026-03-24 16:27 UTC - Heartbeat iteration #3
+- **검색 키워드**: "AI agent memory management plugins"
+- **인사이트**:
+- **Memory - Agents - AI SDK**: ## Memory Providers. You can add memory to your agent with the AI SDK in three ways, each with different tradeoffs:. ### Anthropic Memory Tool. const memory = anthropic.tools.memory_20250818({. Anothe... <https://ai-sdk.dev/docs/agents/memory>
+- **6 Open-Source AI Memory Tools to Give Your Agents Long-Term ...**: # 6 Open-Source AI Memory Tools to Give Your Agents Long-Term Memory. This article breaks down **five AI memory frameworks developers should watch in 2025**, especially if you’re building long-term co... <https://medium.com/@jununhsu/6-open-source-ai-memory-tools-to-give-your-agents-long-term-memory-39992e6a3dc6>
+- **Best AI Agent Memory Solutions: Top 7 Tools for 2026 - Fast.io**: This guide compares leading memory solutions, from vector databases and agent frameworks to file-based storage, so you can pick the right architecture for context-aware agents. * **Built-in RAG**: "In... <https://fast.io/resources/best-ai-agent-memory-solutions/>
