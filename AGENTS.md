@@ -117,6 +117,61 @@ Don't ask permission. Just do it.
 
 ---
 
+## Subagent Selection Guide
+
+**Dispatcher logic: "내가 판단하는" 원칙**
+
+입력 분석 → 적절한 모델/에이전트 선택 → 스폰
+
+### When to Spawn vs Do Directly
+
+| Situation | Action | Why |
+|-----------|--------|-----|
+| 간단한 한 줄 수정 | `edit` directly | 오버헤드 불필요 |
+| 코드 읽기만 필요 | `read` directly | 빠름 |
+| 새 기능/앱 개발 | Spawn `coder` | 대규모 작업 |
+| PR 리뷰 | Spawn `coder` (temp dir) | 평가만, 위험 없음 |
+| 웹 검색 + 분석 | Spawn `r1` | 추론 강함 |
+| 단순 검색 | `web_search` directly | 가벼움 |
+| 파일 여러 개 탐색 | Spawn `kimi` | 멀티모달 효율 |
+
+### Model Chain Patterns
+
+**Pattern 1: Research → Code**
+```
+주인님: "이거 구현해 줘, StackOverflow에서..."
+→ researcher (간단 조사) → coder (구현)
+```
+
+**Pattern 2: Parallel → Merge**
+```python
+# 동시에 여러 분석
+sessions_spawn(task="파일A 분석", model="r1")
+sessions_spawn(task="파일B 분석", model="r1")
+sessions_spawn(task="파일C 분석", model="r1")
+# → 결과 종합해서 내가 최종 답변
+```
+
+**Pattern 3: Deep Analysis → Code**
+```
+복잡한 문제 → r1-max (추론)
+→ 결과 받아서 → coder (구현)
+```
+
+### Quick Decision Tree
+
+```
+코딩 관련?
+  → YES: 파일 탐색 필요?
+    → YES: Spawn `coder`
+    → NO: `edit` directly
+  → NO: 분석/조사 관련?
+    → YES: 병렬? (r1 여러 개)
+    → NO: 내가 직접 처리
+```
+
+---
+
 ## Token Optimization
 
 **응답 길이:**
@@ -165,6 +220,36 @@ sessions_spawn(task="분석A", model="r1")
 sessions_spawn(task="분석B", model="r1")
 sessions_spawn(task="코딩C", model="coder")
 # → 동시에 실행됨냥!
+```
+
+**병렬 스폰 실전 예시:**
+```python
+# 여러 파일 동시 분석
+results = []
+for file in ["A.py", "B.py", "C.py"]:
+    sessions_spawn(
+        task=f"{file} 분석해줘",
+        model="r1"
+    )
+
+# 결과 기다렸다가 종합
+# process action:list → 완료 확인
+# 각 결과 읽기 → 내가 최종 답변
+```
+
+**체인 예시 (Researcher → Coder):**
+```
+# Step 1: 조사
+researcher = sessions_spawn(
+    task="StackOverflow에서 이 문제 해결법 찾아줘",
+    model="r1"
+)
+
+# Step 2: 조사 결과 받아서 구현
+sessions_spawn(
+    task=f"찾은 방법으로 구현해줘: {researcher_result}",
+    model="coder"
+)
 ```
 
 ---
