@@ -1,6 +1,6 @@
 # Active Projects
 
-*Last Updated: 2026-03-22*
+*Last Updated: 2026-03-24*
 
 ## 1. Stock Trading AI
 
@@ -25,6 +25,20 @@
 
 - **Directory**: `memory/`
 - **Status**: Active maintenance
+- **Priority**: Medium
+
+## 5. Subagent Dispatcher Pattern
+
+- **Directory**: `skills/agents/`
+- **Status**: Active development
+- **Notes**: 에이전트 디스패처 패턴 구현, 병렬 서브에이전트 스폰
+- **Priority**: High
+
+## 6. AGENTS.md Subagent Selection Guide
+
+- **File**: `AGENTS.md`
+- **Status**: Updated (2026-03-24)
+- **Notes**: 서브에이전트 선택 가이드, 모델 체인 패턴 문서화
 - **Priority**: Medium
 
 ---
