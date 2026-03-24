@@ -1,29 +1,23 @@
 # Heartbeat State
 
 ## 마지막 실행
-- **시각**: 2026-03-24 19:41 UTC (Evening Check #3)
-- **유형**: Quick patrol heartbeat
-- **총 소요 시간**: ~45초
+- **시각**: 2026-03-24 20:01 UTC (Evening Check #4)
+- **유형**: Full heartbeat
+- **총 소요 시간**: ~30초
 
 ## 완료된 작업
 - ✅ heartbeat-state.md 읽기 — 이전 상태 확인 완료
-- ✅ LEARNINGS.md 확인 — 2026-03-24 iterations 중복 발견
-  - iteration #1이 3번 반복 기록됨 (16:23, 16:26 + 같은 키워드 #1)
-  - 2개 iteration 제거 → 7줄 절약
-- ✅ AGENTS.md 승격 — 중복 반복 방지 규칙 추가
-- ✅ Git 상태 — manimator submodule만 untracked
-- ✅ heartbeat-state.md 업데이트
-
-## 발견된 패턴 (AGENTS.md 승격 완료)
-- **iterations 중복**: Tavily 검색 시 같은 키워드로 3번 반복 기록
-- **Recurrence**: 3회 → AGENTS.md에 규칙으로 승격 완료
-- **예방 규칙**: Heartbeat 시 반복 검색 확인 → 중복 즉시 제거
+- ✅ disk/git 체크 — 64% 사용, manimator만 untracked
+- ✅ manimator submodule 정리
+  - submodule deinit + rm 완료
+  - 일반 디렉토리로 전환 ( GH PAT 없어서 submodule 의미 없음)
+  - commit: `d3849ab 🔧 manimator submodule 제거 — 일반 디렉토리로 전환`
+- ✅ ERRORS.md 확인 — 1개 에러 기록 있음 (Gemini quota, 03-24 16:21)
+- ✅ corrections.md 확인 — 현재 빈 템플릿 (교정 없음)
 
 ## 다음 Heartbeat 때 할 것
-- manimator submodule 정리 (keep/delete 판단)
-- ERRORS.md 확인 (현재 빈 템플릿)
-- corrections.md 확인 (현재 교정 없음)
+- 없음 (이번 iteration 작업 완료)
 
 ---
 
-_최종 업데이트: 2026-03-24 19:31 UTC_
+_최종 업데이트: 2026-03-24 20:01 UTC_
