@@ -1,0 +1,36 @@
+# Heartbeat Schedule Configuration
+# Heartbeat 주기 설정
+
+schedule:
+  # 주기: hourly, daily, weekly
+  frequency: "hourly"
+  
+  # 실행 시간 (UTC)
+  # hourly: every hour at minute 0
+  # daily: 00:00 UTC
+  time: "00:00"
+  
+  # 활성화 여부
+  enabled: true
+  
+  # 다음 Heartbeat 시간
+  next_run: null
+  
+# 작업 항목
+tasks:
+  - name: "OpenClaw 진화 프로젝트 조사"
+    description: "웹 검색으로 OpenClaw 개선 아이디어 찾기"
+    priority: "high"
+    
+  - name: "MEMORY.md 증류"
+    description: "daily 파일에서 important 내용 추출"
+    priority: "medium"
+    
+  - name: "Git 동기화"
+    description: "워크스페이스 변경사항 커밋"
+    priority: "low"
+
+# 로깅
+logging:
+  output_dir: "memory/heartbeat/"
+  retention_days: 30

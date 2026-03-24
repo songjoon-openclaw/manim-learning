@@ -1,9 +1,30 @@
-# HEARTBEAT.md - Daily Automated Checklist 🐱
+# HEARTBEAT.md - Hourly Automated Checklist 🐱
 
-# Last updated: 2026-03-19
-# Purpose: Actionable daily maintenance, not just passive checks
+# Last updated: 2026-03-24
+# Schedule: **EVERY HOUR** (UTC)
+# Purpose: Actionable maintenance + OpenClaw Evolution
 
-## 🔄 Daily Memory Maintenance
+---
+
+## 🚀 Hourly OpenClaw Evolution
+
+### Every Hour (00-23)
+1. **Web Search for Evolution**
+   - OpenClaw ecosystem trends
+   - AI Agent tech (MCP, A2A, etc.)
+   - Memory/context management
+   - Multi-agent patterns
+   
+2. **Update `memory/heartbeat/YYYY-MM-DD-HHMM-evolution.md`**
+   - Found ideas → execution plan
+   - Prioritize by impact/feasibility
+   
+3. **Git Commit**
+   - Changes → `🐱 Heartbeat YYYY-MM-DD HH:MM`
+
+---
+
+## 🔄 Daily Memory Maintenance (Once per day at 08:00)
 
 1. **Memory Rotation Check**
    - Read today's memory file: `memory/YYYY-MM-DD.md`
@@ -55,9 +76,9 @@
    - If >85% → Cleanup old cache, media, temp files
    - Target paths: `media/`, `cache/`, temp files
 
-2. **Git Sync Status**
+2. **Git Sync Status (Hourly)**
    - Check uncommitted changes
-   - Auto-commit pattern: '🐱 heartbeat sync YYYY-MM-DD HH:MM'
+   - Auto-commit pattern: '🐱 Heartbeat sync HH:MM'
    - Push if ahead of remote
 
 3. **File Integrity**

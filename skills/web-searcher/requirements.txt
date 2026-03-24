@@ -1,0 +1,26 @@
+# Web Searcher Dependencies
+
+## 필수 패키지
+
+# Python 표준 라이브러리만 사용 (내장형)
+# - dataclasses
+# - concurrent.futures
+# - json
+# - argparse
+
+## 선택적 패키지
+
+# Tavily 검색 사용 시
+tavily-python>=0.5.0
+
+# 요약 및 NLP 기능 강화
+# beautifulsoup4>=4.12.0
+# requests>=2.31.0
+
+## 개발용 (선택)
+# pytest>=7.0.0
+# black>=23.0.0
+# mypy>=1.0.0
+
+# 주의: 이 스킬은 주로 OpenClaw의 web_search 도구를 사용하므로
+# 외부 의존성이 최소화됨
