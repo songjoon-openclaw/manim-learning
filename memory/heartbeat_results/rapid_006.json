@@ -1,0 +1,50 @@
+{
+  "iteration": 6,
+  "keyword": "AI agent plugin ecosystem 2026",
+  "timestamp": "16:30:13",
+  "result": {
+    "query": "AI agent plugin ecosystem 2026",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://genta.dev/resources/best-ai-agent-frameworks-2026",
+        "title": "Top 10 AI Agent Frameworks & Tools In 2026 to Build ... - AI Solutions",
+        "content": "> **Key Takeaway (TL;DR):** For a modern **ai agent framework** in 2026, start with **LangGraph** for controllable, stateful orchestration, **OpenAI Responses API + Agents SDK** if you’re building on OpenAI’s native tools (web search, file search, computer use), and **LlamaIndex** when your agent is **data/knowledge-centric (RAG & document workflows)**. For multi-agent teamwork try **CrewAI** or **AutoGen**; for minimalism use **smolagents**; if you need **typed, schema-safe tools** pick **PydanticAI**; and choose **Agno** for a **high-performance multi-agent runtime**. *   **LangGraph** — Our default for **stateful, controllable orchestration** and multi-agent graphs; it’s the **recommended path** for new agents in LangChain’s docs. [LangChain agents page](https://python.langchain.com/api_reference/core/agents.html) · [LangGraph docs](https://langchain-ai.github.io/langgraph/). [OpenAI announcement](https://openai.com/index/new-tools-for-building-agents/) · [Responses API](https://platform.openai.com/docs/api-reference/responses). [Docs](https://developers.llamaindex.ai/) · [ADW](https://www.llamaindex.ai/blog/introducing-agentic-document-workflows). [Docs](https://ai.pydantic.dev/agents/). [Source](https://python.langchain.com/api_reference/core/agents.html) · [Docs](https://langchain-ai.github.io/langgraph/) · [Overview](https://www.langchain.com/langgraph). [Multi-agent how-to](https://langchain-ai.github.io/langgraph/how-tos/multi_agent/). [Agent tutorial](https://python.langchain.com/docs/tutorials/agents/) · [Why LangGraph](https://langchain-ai.github.io/langgraph/concepts/why-langgraph/). [Docs](https://python.langchain.com/docs/tutorials/agents/). [Announcement](https://openai.com/index/new-tools-for-building-agents/) · [Responses API](https://platform.openai.com/docs/api-reference/responses) · [Agents SDK](https://platform.openai.com/docs/guides/agents-sdk) · [The Verge coverage](https://www.theverge.com/news/627556/openai-ai-agents-responses-api-agents-sdk) · [Reuters](https://www.reuters.com/technology/artificial-intelligence/openai-launches-new-developer-tools-chinese-ai-startups-gain-ground-2025-03-11/). [Docs](https://developers.llamaindex.ai/) · [Agentic Document Workflows](https://www.llamaindex.ai/blog/introducing-agentic-document-workflows) · [Tutorial](https://www.llamaindex.ai/blog/automate-workflows-with-document-agents-a-complete-tutorial-to-building-context-aware-AI). [OpenAI announcement](https://openai.com/index/new-tools-for-building-agents/). [CrewAI](https://docs.crewai.com/concepts/agents) · [AutoGen](https://microsoft.github.io/autogen/stable//index.html). [Docs](https://ai.pydantic.dev/agents/). [View all](https://genta.dev/resources/best-ai-agent-frameworks-2026). [Let's Connect](https://genta.dev/resources/best-ai-agent-frameworks-2026). [Home](https://genta.dev/resources/best-ai-agent-frameworks-2026). [About](https://genta.dev/resources/best-ai-agent-frameworks-2026). [Blog](https://genta.dev/resources/best-ai-agent-frameworks-2026). [Contact](https://genta.dev/resources/best-ai-agent-frameworks-2026).",
+        "score": 0.77055156,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.stackone.com/blog/ai-agent-tools-landscape-2026",
+        "title": "The AI Agent Tools Landscape: 120+ Tools Across 11 Categories ...",
+        "content": "This post maps the entire agentic AI landscape as of early 2026: **120+ tools across 11 categories**, from code-first frameworks to enterprise platforms to foundation models powering everything. The democratization of **AI agent builder** tools is accelerating — faster than predicted. * **Flowise** (30k+ stars) — Drag-and-drop AI agents built on LangChain. * **Airia** — Enterprise AI orchestration with no-code agent builder; model-agnostic with built-in AI governance. * **MindStudio** — No-code AI agent platform; build and deploy custom AI apps without code. * **Composio** (27k stars) — Open-source tool integration layer for AI agents; app connectors with auth management; growing community. Browser use and web scraping tools enable AI agents to navigate, interact with, and extract data from the web — automating browser-based workflows and gathering real-time information. This **agentic AI coding tools** category is most visible — and numbers are staggering. Foundation models are the large language models powering AI agents — providing the reasoning, planning, and tool-use capabilities enabling autonomous action.",
+        "score": 0.7657514,
+        "raw_content": null
+      },
+      {
+        "url": "https://halk.io/blog/pt/best-ai-agent-platforms-2026",
+        "title": "Best AI Agent Platforms in 2026: Complete Guide | Halk Blog",
+        "content": "In 2026, there are dozens of platforms claiming to be the best AI agent solution — from no-code builders for small businesses to enterprise-grade orchestration frameworks for engineering teams. Halk is a SaaS platform built specifically for creating, deploying, and evolving AI agents for businesses of any size — from solo entrepreneurs to large enterprises. Copilot Studio is Microsoft's platform for building custom AI agents (called \"copilots\") that integrate deeply with Microsoft 365, Teams, SharePoint, Dynamics, and Azure services. Halk — a SaaS platform built specifically for creating, operating, and evolving AI agents for businesses — was designed with this operational challenge as the primary constraint. What this means in practice: a business with no AI engineering team can deploy a production-grade customer service agent, a sales qualification agent, and an internal knowledge base agent — and run all three reliably — without writing a single line of code.",
+        "score": 0.73138535,
+        "raw_content": null
+      },
+      {
+        "url": "https://builder.aws.com/content/3AzsgG6TreTO3uLRqpWNxfEyUhe/picking-an-ai-agent-framework-in-2026",
+        "title": "Picking an AI Agent Framework in 2026 | AWS Builder Center",
+        "content": "Picking an AI Agent Framework in 2026. # Picking an AI Agent Framework in 2026. | Strands Agents | 5.3K | 10 mo | +618 | Model-driven, AWS-native |. `from import import @function_tool def roll_dicesides: int int str\"\"\"Roll a dice with the given number of sides.\"\"\" returnf\"You rolled a {random.randint(1, sides)}\"{random.randint(1, sides)} 1 \"Dice Agent\"\"You help roll dice when asked.\"\"Roll a 20-sided dice for me\" print`. `from import import\"openai:gpt-4o\"\"You help roll dice when asked.\"@agent.tool_plain def roll_dicesides: int int str\"\"\"Roll a dice with the given number of sides.\"\"\" returnf\"You rolled a {random.randint(1, sides)}\"{random.randint(1, sides)} 1\"Roll a 20-sided dice for me\" print`. **The good:** Minimal boilerplate, broad provider support (12+ providers), first-class MCP integration, three distinct multi-agent patterns (Graph, Swarm, Workflow), A2A protocol support. **Use it if:** You want model-driven agents with minimal scaffolding. The frameworks that will survive are the ones providing genuine value beyond what you'd write yourself: durable execution, managed deployment, observability, multi-agent coordination, structured outputs.",
+        "score": 0.7154444,
+        "raw_content": null
+      },
+      {
+        "url": "https://dev.to/composiodev/top-ai-integration-platforms-for-2026-32pm",
+        "title": "Top AI Integration Platforms for 2026 - DEV Community",
+        "content": "## What Makes a Great AI Agent Integration Platform in 2026? Not every integration platform works well for agents. Platforms designed with agents in mind, especially around MCP and dynamic execution, handle LLM-driven workflows far better than older automation tools. Composio is a developer-first platform that connects AI agents with 500+ apps, APIs, and workflows. It is built for teams who want their agents to move beyond demos and actually work across real tools. Rube is a universal MCP server that lets agents connect to tools through a single setup and work across clients like Cursor, Claude Desktop, and other MCP-enabled apps, without heavy custom wiring. It supports both pre-built tools and custom tools, works with most agent frameworks, and includes features like logs, error handling, and flexible deployment options such as cloud, VPC, or on-prem. In addition, it provides a workflow builder for automations, a Connect Portal for user onboarding, and ActionKit, a single API for real-time actions, including AI-driven commands and agent tool calls.",
+        "score": 0.7132923,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.76,
+    "request_id": "fe876e98-bd51-48c8-b9dc-401c09a9e0cd"
+  }
+}

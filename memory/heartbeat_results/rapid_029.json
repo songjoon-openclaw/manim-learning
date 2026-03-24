@@ -1,0 +1,50 @@
+{
+  "iteration": 29,
+  "keyword": "AI agent reflection patterns",
+  "timestamp": "16:30:40",
+  "result": {
+    "query": "AI agent reflection patterns",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://qat.com/reflection-pattern-ai/",
+        "title": "The Reflection Pattern: Why Self-Reviewing AI Improves Quality",
+        "content": "The reflection pattern enables an AI agent to evaluate its own output and revise it before presenting a final result. This is accomplished",
+        "score": 0.9999838,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=yBMHUkmGevY",
+        "title": "Reflection Agent From Scratch | AI Agentic Patterns - YouTube",
+        "content": "The Basics of Reflection Pattern: Building AI Systems That Think | Episode 1 Discover how to implement the Reflection Pattern - the",
+        "score": 0.99998116,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.analyticsvidhya.com/blog/2024/10/agentic-ai-reflection-pattern/",
+        "title": "What is Agentic AI Reflection Pattern? - Analytics Vidhya",
+        "content": "The Reflection Pattern is a powerful approach in AI, particularly for large language models (LLMs), where an iterative process of generation and self-assessment improves the output quality. The Reflection Pattern is an agentic AI design pattern applied to AI models, where the model generates an initial response to a prompt, evaluates this output for quality and correctness, and then refines the content based on its own feedback. Just like our course developer refining lessons to improve learning outcomes, the Reflection Pattern enables AI systems to improve the quality of their generated content continuously. One prominent example of this is Self-Retrieval-Augmented Generation (Self-RAG), a method where AI retrieves, generates, and critiques its outputs through self-reflection. The Reflection Pattern can be applied in various scenarios where iterative improvement of AI-generated content is beneficial. Ans. The Reflection Pattern is an iterative design process in AI where the model generates content, critiques its output, and refines the response based on its self-assessment.",
+        "score": 0.9999398,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.deeplearning.ai/the-batch/agentic-design-patterns-part-2-reflection/",
+        "title": "Agentic Design Patterns Part 2: Reflection - DeepLearning.AI",
+        "content": "Last week, I described four design patterns for AI agentic workflows that I believe will drive significant progress this year: Reflection, Tool Use, Planning and Multi-agent collaboration. You may have had the experience of prompting ChatGPT/Claude/Gemini, receiving unsatisfactory output, delivering critical feedback to help the LLM improve its response, and then getting a better response. This self-reflection process allows the LLM to spot gaps and improve its output on a variety of tasks including producing code, writing text, and answering questions. And we can go beyond self-reflection by giving the LLM tools that help evaluate its output; for example, running its code through a few unit tests to check whether it generates correct results on test cases or searching the web to double-check text output. Reflection is a relatively basic type of agentic workflow, but I've been delighted by how much it improved my applications’ results in a few cases. Read \"Agentic Design Patterns Part 1: Four AI agent strategies that improve GPT-4 and GPT-3.5 performance\".",
+        "score": 0.9999118,
+        "raw_content": null
+      },
+      {
+        "url": "https://medium.com/@vishwajeetv2003/the-reflection-pattern-how-self-critique-makes-ai-smarter-035df3b36aae",
+        "title": "The Reflection Pattern: How Self-Critique Makes AI Smarter - Medium",
+        "content": "A powerful approach that enables AI systems to evaluate and improve their own outputs through an iterative process of self-critique.",
+        "score": 0.99990976,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.87,
+    "request_id": "6dc21530-35b2-43e2-ad58-ffa6bdcf2de2"
+  }
+}

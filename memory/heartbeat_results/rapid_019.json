@@ -1,0 +1,50 @@
+{
+  "iteration": 19,
+  "keyword": "AI agent training from interactions",
+  "timestamp": "16:30:28",
+  "result": {
+    "query": "AI agent training from interactions",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.fuelix.ai/post/agent-trainer-ai-contact-center-training",
+        "title": "Accelerating contact center training with AI: Introducing Agent Trainer",
+        "content": "# Accelerating contact center training with AI: Introducing Agent Trainer. Agent Trainer uses AI to create realistic customer interaction simulations, accelerating contact center agent proficiency by up to 50% while ensuring consistent quality and providing data-driven insights. Enter Fuel iX Agent Trainer, a groundbreaking solution that is accelerating agent proficiency and quality with realistic voice and chat AI simulation, transforming the way contact centers prepare their agents for success. Fuel iX is excited to announce the general availability of Agent Trainer, a tool that leverages AI to create a more efficient, effective and engaging training experience for both agents and managers. 1. **Accelerated time to proficiency:** By providing realistic simulations of customer interactions, Agent Trainer helps customer service agents reach their proficiency milestones up to 50% faster. Fuel iX Agent Trainer Manage Scenarios dashboard for customer service training. Best of all, Agent Trainer amplifies the effectiveness of traditional training methods, creating a powerful multiplier effect that accelerates proficiency while ensuring consistent quality across the entire team.",
+        "score": 0.8016413,
+        "raw_content": null
+      },
+      {
+        "url": "https://agentacademy.ai/resources/about-human-agent-interaction/",
+        "title": "Human-Agent Interaction - User-Initiated and Agent-Initiated",
+        "content": "There are many scenarios where AI agents and human users can collaborate. However, building a robust automation solution that limits these interactions – while preserving human control over critical decisions – makes the AI agent more efficient. User-Initiated Interactions: Triggering and instructing the AI Agent**. In this scenario, the user takes the initiative and instructs the AI agent to perform a specific task. This interaction model is straightforward: the user issues a command, and the AI agent executes it. Whilst working on their tasks, AI agents might encounter situations where they require human input or validation. It’s very important that AI agents are proactively informing users about task outcomes and providing comprehensive reports. Beyond simply reporting on their tasks, AI agents can also analyze how the overall execution of a business process or a task has been going, and provide insights on how to improve further. With the AI Agents’ data-driven insights, humans can make informed decisions and identify areas for improvement. Data Security with AI Agents.",
+        "score": 0.7140107,
+        "raw_content": null
+      },
+      {
+        "url": "https://toloka.ai/blog/comprehensive-guide-to-ai-agents-training/",
+        "title": "Comprehensive guide to AI agents training",
+        "content": "These agents are not just hard-coded tools; they learn to handle a wide range of complex tasks through a process known as AI training. In this article, we’ll explain how this training works, explore the learning methods involved, examine the challenges AI agents can tackle, and highlight how these digital learners are transforming industries. The quality of data is of utmost importance for training AI agents. In recent years, researchers and engineers have made real progress in finding ways to speed up the training of AI agents, reduce resource use, and improve learning outcomes by introducing methods that make training faster, more innovative, and more sustainable. Building strong feedback loops into the training process is key to ensuring that the AI agent’s performance improves over time. To ensure that agents' behavior aligns with human values and AI systems perform optimally, performance monitoring and benchmarking detect issues and maintain the system's reliability over time.",
+        "score": 0.66045773,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.ibm.com/think/topics/ai-agent-learning",
+        "title": "What is AI Agent Learning? | IBM",
+        "content": "# What is AI agent learning? ## How do AI agents learn and adapt over time? AI agent learning refers to the process by which an artificial intelligence (AI) agent improves its performance over time by interacting with its environment, processing data and optimizing its decision-making. Not all AI agent types can learn. Other AI agents work with predefined rules or models, while learning agents continuously update their behavior based on feedback from the environment. ## Types of AI agent learning. AI agents using reinforcement learning operate through a trial-and-error process, where they take actions within an environment, observe the outcomes and adjust their strategies accordingly. In a supply chain management system that needs to predict product demand and optimize inventory levels across multiple warehouses and stores, an AI agent could use unsupervised learning techniques, such as clustering or anomaly detection to analyze large volumes of historical sales data, without the need for explicit labels or predefined categories. Supervised learning is considered human-in-the-loop (HITL) learning because AI agents integrate human feedback to refine their models, improve decision-making and adapt to new situations.",
+        "score": 0.6347929,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.retellai.com/glossary/ai-agent-training",
+        "title": "AI Agent Training - Retell AI",
+        "content": "Learn what Webhooks are, how they connect your AI voice agents to real-time actions, and why they’re essential for automating workflows across systems. Learn what Training Data is, how it powers AI voice agents, and why high-quality conversational data is critical for improving accuracy, tone, and outcomes. Learn what Speech Analytics is, how it extracts value from voice conversations, and why it’s essential for improving AI agent performance and customer experience at scale. Learn what Natural Language Processing (NLP) is, how it powers AI voice agents, and why it’s key to building human-like conversations that scale. Learn what Multi-Turn Conversation is, how it makes AI voice agents feel human, and why maintaining context across exchanges is essential for real-world automation. Learn what Dialogue Management is, how it powers coherent AI conversations, and why it’s essential for building voice agents that sound truly human. Learn how fine-tuning customizes AI models using real business data that improves accuracy, tone, and performance for voice agent conversations.",
+        "score": 0.54303354,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.73,
+    "request_id": "b7d993f8-e310-4251-8f56-5bc55ca87de1"
+  }
+}

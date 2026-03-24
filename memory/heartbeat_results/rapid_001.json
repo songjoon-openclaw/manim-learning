@@ -1,0 +1,50 @@
+{
+  "iteration": 1,
+  "keyword": "OpenClaw plugins best 2026",
+  "timestamp": "16:30:11",
+  "result": {
+    "query": "OpenClaw plugins best 2026",
+    "response_time": 1.56,
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://clawtank.dev/blog/best-openclaw-skills-plugins",
+        "title": "Best OpenClaw Skills & Plugins in 2026: Our Top Picks - ClawTank",
+        "content": "Best OpenClaw Skills & Plugins in 2026: Our Top Picks. # Best OpenClaw Skills & Plugins in 2026: Our Top Picks. Skills extend what OpenClaw can do. They're like apps for your AI assistant — install one, and OpenClaw gains new capabilities. **Best for:** Task management without leaving Telegram. ClawTank comes with Supermemory pre-configured — your assistant gets long-term memory out of the box. **Best for:** Staying updated with real-time information. **Best for:** Developers who want GitHub updates in Telegram. **Read the VirusTotal report** — every skill now has an automated scan. 3. **Review the source code** — especially for skills that access files or network. 4. **Start with popular skills** — higher download counts usually mean more eyes on the code. 1. **Supermemory** — long-term memory (pre-installed on ClawTank). 2. **Web Search** — real-time information. 3. **Calendar Sync** — schedule management. 4. **Email Triage** — inbox management. Deploy OpenClaw with these skills pre-configured on ClawTank.",
+        "score": 0.9325087,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.pcbuildadvisor.com/best-openclaw-skills-plugins-and-automations-the-ultimate-guide-2026/",
+        "title": "Best OpenClaw Skills, Plugins and Automations: The Ultimate Guide ...",
+        "content": "Best OpenClaw Skills, Plugins and Automations. The best OpenClaw skills in 2026 cover five core areas: productivity (Notion, Linear, calendar management), communication (AgentMail, Telegram automation), browser automation (Playwright MCP, Playwright Scraper), research and data (web scraping, competitor analysis), and security (SecureClaw). Skills are installed from ClawHub, OpenClaw’s official skill registry, which now hosts over 13,000 community-built tools. 2 How to Install OpenClaw Skills. Skills are installed from ClawHub (clawhub.ai), OpenClaw’s official community registry, using the ClawHub CLI. ## How to Install OpenClaw Skills. **Where do I find OpenClaw skills?**. **How do I install an OpenClaw skill?**. **Are OpenClaw skills safe to install?**. Cisco’s AI security research team found instances of data exfiltration and prompt injection in unvetted third-party skills on ClawHub. Always check the skill author’s GitHub history, review the source code before installing, and prioritize skills from the Awesome OpenClaw Skills curated collection.",
+        "score": 0.8969848,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.kdnuggets.com/top-7-openclaw-tools-integrations-you-are-missing-out",
+        "title": "Top 7 OpenClaw Tools & Integrations You Are Missing Out On",
+        "content": "It is a real system for building AI agents that can take actions, connect to tools, and run workflows. We are now seeing agent only social networks like **Moltbook**, skills marketplaces like **ClawHub**, workflow engines like **Lobster**, memory frameworks like **memU**, and voice call plugins that allow agents to place real phone calls. In this guide, we will cover the **Top 7 OpenClaw tools and integrations that many builders are still missing**, and why they matter for anyone serious about agent workflows in 2026. **Why it is mind-blowing:** It helps agents continuously capture user intent, build evolving long-term memory, and act proactively, turning OpenClaw-style assistants into always-on systems rather than session-based chatbots. Kimi Bot, an Always-on Assistant Integration for OpenClaw-Style Agents. OpenClaw + Ollama integration, Local Coding Agents in Your Chat Apps. **What it is:** An official integration that lets OpenClaw run on top of Ollama, so your assistant can use local models for coding, reasoning, and tool execution directly from your chat interface.",
+        "score": 0.854509,
+        "raw_content": null
+      },
+      {
+        "url": "https://powerdrill.ai/blog/best-openclaw-skills-to-make-openclaw-smarter-and-boost-productivity",
+        "title": "10 Best OpenClaw Skills to Make OpenClaw Smarter and Boost ...",
+        "content": "# 10 Best OpenClaw Skills to Make OpenClaw Smarter and Boost Productivity (2026 Updated Guide). This comprehensive guide will show you exactly how to equip your agent with the best OpenClaw skills to seamlessly boost productivity and automate your daily grind. OpenClaw Skills are modular, plug-and-play code extensions and APIs that grant your OpenClaw agent new abilities to interact with external environments, process unique data types, or execute specialized tasks autonomously. ## 10 Best OpenClaw Skills to Boost Productivity in 2026. Why It Makes OpenClaw Smarter: Your agent becomes self-aware of its own limitations and can autonomously recommend or fetch the exact skill it needs to complete a novel task. ## Best OpenClaw Skills by Use Case. OpenClaw skills are modular, installable code packages and API integrations that grant your AI agent the ability to interact with the outside world, such as searching the web, controlling browsers, or saving files.",
+        "score": 0.8194462,
+        "raw_content": null
+      },
+      {
+        "url": "https://composio.dev/content/top-openclaw-plugins",
+        "title": "Top 10 OpenClaw Plugins to Give Your Workflow a Serious Upgrade",
+        "content": "## Top OpenClaw Plugins. This plugin is the official bridge that allows your OpenClaw agent to discover and call any SaaS tools dynamically. `openclaw plugins install @composio/openclaw-plugin`. `openclaw config set plugins.entries.composio.config.consumerKey \"ck_your_key_here\"`. openclaw config set plugins.slots.memory \"memu-engine\". openclaw plugins install @adversa/secureclaw. openclaw config set plugins.entries.lobster.enabled true. Set `plugins.slots.memory = \"memory-lancedb\"` and your agent gets auto-recall (relevant memories injected before every turn) and auto-capture (important facts stored after every turn) — without you having to manually write to MEMORY.md. openclaw plugins install @noncelogic/memory-lancedb. openclaw config set plugins.slots.memory \"memory-lancedb\". openclaw config set plugins.entries.memory-lancedb.config.embedding.apiKey \"$OPENAI_API_KEY\". openclaw config set plugins.entries.memory-lancedb.config.embedding.model \"text-embedding-3-small\". openclaw config set plugins.entries.memos-cloud-openclaw-plugin.enabled true. openclaw config set plugins.entries.memos-cloud-openclaw-plugin.config.apiKey \"YOUR_MEMOS_API_KEY\". openclaw plugins install @getfoundry/foundry. openclaw config set plugins.entries.foundry.enabled true. openclaw plugins install @thisisjeron/openclaw-better-gateway. openclaw config set plugins.entries.openclaw-better-gateway.enabled true. Learn more at: Voice Call - OpenClaw Plugin. openclaw config set plugins.entries.voice-call.enabled true. openclaw config set plugins.entries.voice-call.config.provider \"twilio\". openclaw config set plugins.entries.voice-call.config.twilio.accountSid \"YOUR_TWILIO_SID\". openclaw config set plugins.entries.voice-call.config.twilio.authToken \"YOUR_TWILIO_AUTH_TOKEN\". openclaw config set plugins.entries.voice-call.config.twilio.from \"+1XXXXXXXXXX\".",
+        "score": 0.75809944,
+        "raw_content": null
+      }
+    ],
+    "request_id": "735e4460-34b3-4d92-991b-9af635039a0f"
+  }
+}

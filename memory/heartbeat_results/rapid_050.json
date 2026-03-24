@@ -1,0 +1,50 @@
+{
+  "iteration": 50,
+  "keyword": "OpenClaw enterprise features",
+  "timestamp": "16:31:09",
+  "result": {
+    "query": "OpenClaw enterprise features",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://emergent.sh/learn/what-is-openclaw",
+        "title": "What is OpenClaw? Features, Use Cases, Benefits & Limitations ...",
+        "content": "OpenClaw, powered by OpenClaw, is an open-source personal AI assistant designed to run locally on a user’s machine while interacting with tools, files, and communication channels on their behalf. Unlike hosted assistants, OpenClaw is built to be private and extensible, allowing it to run using local or external models while keeping user data under their control. Because it executes locally, OpenClaw can interact directly with system-level resources while keeping configuration and data flow under user control. This local execution model enables tighter control over data access, credentials, and integrations, allowing users to operate an AI system that interacts with personal files, scripts, and environments without fully external orchestration. | Runs locally, giving users direct control over execution and data access | Requires CLI setup and technical configuration |. OpenClaw can be configured to act as a persistent operational assistant across messaging channels like Slack, Telegram, or Discord, allowing users to trigger tasks remotely without direct machine interaction.",
+        "score": 0.9999789,
+        "raw_content": null
+      },
+      {
+        "url": "https://voxturrlabs.com/blog/openclaw-enterprise-setup-guide/",
+        "title": "OpenClaw Enterprise Setup Guide | Secure Corporate Deployment",
+        "content": "A Step by Step Guide to Securely Deploy, Harden, and Scale OpenClaw AI Agents in Enterprise Environments. When you run OpenClaw in your company, you're giving an AI assistant the ability to execute shell commands, access files, connect to Google Workspace or Microsoft 365, call internal APIs, and automate complex workflows. For this tutorial, we'll use Claude Sonnet 4.5 because it offers the best balance of capability, cost, and security for enterprise deployments. Your OpenClaw agent is now accessible through Telegram. ## Configuring skills for your OpenClaw agent. After connecting to Telegram, OpenClaw will ask about \"skills.\" Think of skills as apps for your AI agent—they give it specific capabilities like checking email, managing calendars, or creating documents. Clawery: Managed agentic service that rebuilds OpenClaw's architecture with enterprise security from the ground up:. At Voxturrlabs, we help enterprises design, deploy, and scale AI agents with security architecture, infrastructure hardening, and governance frameworks built in from day one.",
+        "score": 0.99988675,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.lyzr.ai/blog/open-claw-for-enterprise/",
+        "title": "Why OpenClaw Is the #1 Enterprise Wake-Up Call of 2026 ... - Lyzr",
+        "content": "# Why OpenClaw Is the #1 Enterprise Wake-Up Call of 2026 (and What It Means for Your Identity Security). This blog looks at what OpenClaw signals for enterprises, and why autonomous agents are pushing identity and security models into unfamiliar territory. One Agent, 3 Capabilities Enterprises Can’t Ignore. OpenClaw is an open-source autonomous agent framework designed to plan tasks, take actions, and work across systems, not just generate text. | Enterprise assumption | Autonomous agent reality |. Next, we’ll look at three identity security pressure points enterprises must address before autonomous agents move beyond experimentation. The issues exposed by OpenClaw are not a reason enterprises are stepping back from autonomous agents. They’re the reason enterprises are becoming more deliberate about *how* agents are built, deployed, and governed. Lyzr addresses what’s required when agents operate in enterprise environments. OpenClaw has made autonomous agents real for enterprises, systems that don’t just respond, but act across environments.",
+        "score": 0.9998727,
+        "raw_content": null
+      },
+      {
+        "url": "https://ragflow.io/blog/ragflow-x-openclaw-the-enterprise-aware-claw",
+        "title": "RAGFlow x OpenClaw - The Enterprise-aware Claw",
+        "content": "As a leading enterprise RAG engine, RAGFlow specialises in deep document understanding and precise information retrieval, transforming scattered proprietary knowledge into agent-ready datasets. Now that RAGFlow has completed its foundational Skill integration with OpenClaw, any RAGFlow user can easily connect their dataset to the OpenClaw ecosystem. The currently released version of the RAGFlow skill is a foundational release, focusing on integrating core dataset capabilities. Once this skill is connected, RAGFlow's core services can be invoked directly through OpenClaw. Search RAGFlow dataset content directly during conversations with the OpenClaw bot on Feishu:. The value of the RAGFlow skill lies in ensuring that this private knowledge can be called upon by the OpenClaw framework with precision and efficiency—giving agents the ability to ground their responses in solid information and operate with genuine business insights. Once the above configuration is complete, RAGFlow's dataset management and retrieval capabilities can be called directly within the OpenClaw framework. OpenClaw handles the execution layer and user interaction, while RAGFlow provides a continuously evolving knowledge foundation.",
+        "score": 0.99986756,
+        "raw_content": null
+      },
+      {
+        "url": "https://intuitmachine.medium.com/openclaw-is-a-consumer-story-the-enterprise-version-will-be-a-trillion-dollar-reckoning-adafd9a0a87b",
+        "title": "OpenClaw Is a Consumer Story. The Enterprise Version Will Be a ...",
+        "content": "You’ve probably heard of **OpenClaw** — the open-source tool that let people connect AI agents to WhatsApp, Google, and dozens of other consumer platforms by hacking around their access barriers. **Every silo vendor is building what I call a Bowling Shoe Agent — an AI that only sees THEIR data, running inside THEIR platform, optimized for THEIR engagement metrics.**. And it’s why “integration at the glass” — browser automation, RPA, AI-powered screen agents — exists in enterprise-land. **New integration startups building “context engineering as a service” — pure-play cross-silo synthesis with no legacy silo to protect.**. Enterprises themselves — internal AI teams building proprietary synthesis because they own the data and understand the context. **Capability atrophy** — if humans never manually navigate the silos, they lose the ability to notice when the AI gets it wrong. **Vendor gaming** — if a vendor’s Bowling Shoe Agent does your synthesis, they can foreground their own platform’s data, downplay competitor integrations, and create artificial urgency for upsells.",
+        "score": 0.9998568,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.89,
+    "request_id": "4614a4a6-3aeb-40c3-b18b-0ea2b18e03a8"
+  }
+}

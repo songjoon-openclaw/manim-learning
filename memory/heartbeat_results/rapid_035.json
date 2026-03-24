@@ -1,0 +1,50 @@
+{
+  "iteration": 35,
+  "keyword": "AI agent metacognitive learning",
+  "timestamp": "16:30:47",
+  "result": {
+    "query": "AI agent metacognitive learning",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "http://mau.diva-portal.org/smash/record.jsf?pid=diva2:1961541",
+        "title": "an Artificial Intelligence (AI) Agent to Foster Metacognitive Strategies",
+        "content": "It represents an example of a way in which AI agents can create personalized learning experiences that support metacognitive processes.",
+        "score": 0.8745175,
+        "raw_content": null
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/educatordeveloperblog/ai-agents-metacognition-for-self-aware-intelligence---part-9/4402253",
+        "title": "AI Agents: Metacognition for Self-Aware Intelligence - Part 9",
+        "content": "# AI Agents: Metacognition for Self-Aware Intelligence - Part 9. This blog series, based on Microsoft's AI Agents for Beginners repository, continues with an exciting topic: **Metacognition in AI Agents**. Now, we'll explore how to equip AI agents with the ability to \"think about thinking,\" enabling them to evaluate, adapt, and improve their own cognitive processes. This self-awareness allows AI agents to make better decisions, adapt to new situations, and improve performance over time. ### Why is Metacognition Important for AI Agents? ### Key Components of an AI Agent with Metacognition. An AI agent incorporating metacognition builds upon these basic components:. ### Metacognition in Action: A Travel Agent Example. Planning is a key aspect of AI agent behavior, involving outlining the steps required to achieve a goal while considering the current state, resources, and potential obstacles. To demonstrate metacognition, let's create a simple agent that reflects on its decision-making process. Metacognition is a powerful tool for enhancing AI agents, making them more intelligent, adaptable, and efficient.",
+        "score": 0.85967577,
+        "raw_content": null
+      },
+      {
+        "url": "https://medium.com/@raktims2210/meta-cognitive-ai-the-hidden-layer-of-self-aware-intelligence-powering-the-next-generation-of-ce7d19789724",
+        "title": "Meta-Cognitive AI: The Hidden Layer of Self-Aware Intelligence ...",
+        "content": "# Meta-Cognitive AI: The Hidden Layer of Self-Aware Intelligence Powering the Next Generation of Reasoning Agents. **From Bengaluru to Berlin, a new wave of meta-cognitive layers is making AI not just intelligent — but introspective, auditable, and trustworthy.**. Meta-cognitive layers act as “thinking governors” inside agentic systems — monitoring uncertainty, reflecting on reasoning, and adjusting strategy before errors occur. That quiet inner voice that monitors and corrects your own thinking is exactly what meta-cognitive layers aim to provide for AI agents. In AI, meta-cognition is an agent’s ability to:. Without meta-cognitive layers, agentic AI remains like a brilliant but immature intern:. Agentic AI without meta-cognitive layers is an unfinished architecture. If you design your next AI platform with meta-cognition at its core — monitoring, evaluating, and shaping every reasoning step — you will not just deploy smarter agents. ## **FAQ: Meta-Cognitive Layers for Agentic Reasoning**. Do I need meta-cognitive layers if my AI is only used for low-risk tasks?***.",
+        "score": 0.7734393,
+        "raw_content": null
+      },
+      {
+        "url": "https://microsoft.github.io/ai-agents-for-beginners/09-metacognition/",
+        "title": "Metacognition in AI Agents - Microsoft Open Source",
+        "content": "Here’s an example of how a travel agent might use a Large Language Model (LLM) for re-ranking and scoring travel destinations based on user preferences in Python:. A travel agent wants to recommend the best travel destinations to a client based on their preferences. **Getting Recommendations (`get_recommendations` method)**: This method generates a prompt for the Azure OpenAI service based on the user’s preferences and makes an HTTP POST request to the Azure OpenAI API to get re-ranked and scored destinations. **Example Usage**: The travel agent collects user preferences (e.g., interest in sightseeing and diverse culture) and uses the Azure OpenAI service to get re-ranked and scored recommendations for travel destinations. In this example, we’ll design a code generating agent, Travel Agent, to assist users in planning their travel by generating and executing code. By leveraging SQL as part of the Retrieval-Augmented Generation (RAG) technique, AI agents like Travel Agent can dynamically retrieve and utilize relevant data to provide accurate and personalized recommendations.",
+        "score": 0.75355774,
+        "raw_content": null
+      },
+      {
+        "url": "https://rewire.it/blog/building-metacognitive-ai-agents-complete-guide/",
+        "title": "Building Metacognitive AI Agents: A Complete Guide from Theory to ...",
+        "content": "The definitive guide to building AI agents that monitor their own thinking through dual-loop architecture, Reflexion patterns,",
+        "score": 0.67911536,
+        "raw_content": null
+      }
+    ],
+    "response_time": 1.04,
+    "request_id": "544af5d1-7ec5-4530-9727-baad3d62ffb3"
+  }
+}

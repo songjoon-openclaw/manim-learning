@@ -1,0 +1,50 @@
+{
+  "iteration": 32,
+  "keyword": "Agent memory prioritization",
+  "timestamp": "16:30:44",
+  "result": {
+    "query": "Agent memory prioritization",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1msy97w/how_do_you_handle_longterm_memory_personalization/",
+        "title": "How do you handle long-term memory + personalization in AI agents?",
+        "content": "So in Voyage, memory isn't just recall — it's prioritization + routing. I think that's what really makes an agent feel like it “knows” the user.",
+        "score": 0.99991715,
+        "raw_content": null
+      },
+      {
+        "url": "https://medium.com/@nirdiamant21/memory-optimization-strategies-in-ai-agents-1f75f8180d54",
+        "title": "Memory Optimization Strategies in AI Agents | by Nirdiamant - Medium",
+        "content": "The agent maintains a small “active” memory (like RAM) for immediate processing, while storing the bulk of its memories in external storage (",
+        "score": 0.9995956,
+        "raw_content": null
+      },
+      {
+        "url": "https://bdtechtalks.substack.com/p/a-deep-dive-in-ai-agent-memory-and",
+        "title": "A deep dive in AI agent memory (and beyond) - TechTalks",
+        "content": "# A deep dive in AI agent memory (and beyond). ### From procedural knowledge to self-organizing networks, here's how AI agents are using memory to adapt to their environments. One of the key reasons behind this unreliability is the challenges of managing the memory of AI agents. New agent-oriented frameworks are pioneering these advanced memory architectures, moving beyond simple recall to enable dynamic, evolving, and context-aware agents. ## The memory bottleneck of AI agents. Large language models (LLMs), the backbone of AI agents, continue to support larger context windows, enabling them to fit and retrieve information from full books and knowledge corpora. But the challenge of agentic memory goes far beyond the limits of a model's context window. One approach focuses on procedural memory, or the \"how-to\" knowledge an agent gains from experience. Each time an agent interacts with its environment, A-MEM generates a structured memory note that captures information and metadata like time and keywords.",
+        "score": 0.99958915,
+        "raw_content": null
+      },
+      {
+        "url": "https://47billion.com/blog/ai-agent-memory-types-implementation-best-practices/",
+        "title": "AI Agent Memory Explained: Types, Implementation & Best Practices",
+        "content": "### AI Agent Memory: Types, Implementation, Challenges & Best Practices 2026 RAG System in Production: Why It Fails and How to Fix It. AI agent memory architecture showing short-term memory, long-term memory, vector databases, graph memory, and Mem0 framework. In 2026, production-grade **agent memory** turns one-shot chatbots into persistent, personalized, self-improving systems capable of long-horizon reasoning, personalization, and multi-session continuity. This guide dives deep into **AI agent memory** — from short-term vs long-term memory in AI agents to advanced implementations like Mem0, graph memory, and Agentic Context Engineering. Their AI-agentic framework combines Mem0-style memory layers with enterprise-grade security, multi-agent orchestration, and domain-specific customization – proven in **AI solutions for healthcare** platforms such as personalized patient journeys and in **AI solutions for financial services** including smart lending agents and automated decision systems. At **47Billion**, we help organizations design and deploy enterprise-grade AI agents with advanced memory systems, multi-agent workflows, and domain-specific intelligence.",
+        "score": 0.9995627,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.oreilly.com/radar/why-multi-agent-systems-need-memory-engineering/",
+        "title": "Why Multi-Agent Systems Need Memory Engineering - O'Reilly",
+        "content": "# Why Multi-Agent Systems Need Memory Engineering. The gap reflects coordination overhead: agents reretrieving information other agents already fetched, reexplaining context that should exist as shared state, and revalidating assumptions that could be read from common memory. ### The five pillars of multi-agent memory. Agent memory systems need retrieval strategies that account for memory type, recency, task context, and agent role simultaneously. Agent memory queries rarely fit a single retrieval mode: A typical query needs memories semantically similar to the current task *and* created within the last hour *and* tagged with a specific workflow ID *and* not marked as superseded. MongoDB provides primitives; teams compose them into the memory systems their agents require. Multi-agent systems fail for structural reasons: context degrades across agents, errors propagate through shared interactions, costs multiply with redundant operations, and state diverges when nothing enforces consistency. Memory engineering provides that infrastructure through a coherent taxonomy of memory types, persistence with explicit lifecycle rules, retrieval tuned to agent access patterns, coordination that defines clear sharing boundaries, and consistency that maintains shared truth under concurrent updates.",
+        "score": 0.9992563,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.72,
+    "request_id": "c952c880-66f7-40f2-bed0-edea09eaf9e0"
+  }
+}

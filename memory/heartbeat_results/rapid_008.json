@@ -1,0 +1,50 @@
+{
+  "iteration": 8,
+  "keyword": "OpenAI agents SDK best practices",
+  "timestamp": "16:30:15",
+  "result": {
+    "query": "OpenAI agents SDK best practices",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://blog.agen.cy/p/openai-agents-sdk-a-comprehensive",
+        "title": "OpenAI Agents SDK: A Comprehensive Guide to Building Agentic AI ...",
+        "content": "> Guardrails can include \"tripwires\" that, when triggered, immediately halt the agent's execution and raise an exception, allowing developers to handle problematic inputs or outputs appropriately. The SDK includes built-in tracing capabilities that let developers visualize and debug their agentic flows. Tracing records all events that occur during an agent run, including LLM generations, tool calls, handoffs, guardrails, and even custom events. The SDK includes a built-in agent loop that handles calling tools, sending results to the LLM, and looping until the LLM is done. By default, the SDK traces the entire agent run, including agent operations, LLM generations, function tool calls, guardrails, and handoffs. By providing built-in support for agents, handoffs, guardrails, and tracing, the SDK addresses many of the common challenges in building agentic AI applications. Whether you're building a customer support system, a content generation platform, or a code analysis tool, the Agents SDK provides the building blocks you need to create powerful, flexible, and reliable AI applications.",
+        "score": 0.9999652,
+        "raw_content": null
+      },
+      {
+        "url": "https://lekha-bhan88.medium.com/openais-agent-best-practices-the-blueprint-we-ve-all-been-waiting-for-c86bc1f805e1",
+        "title": "OpenAI's Agent Best Practices: The Blueprint We've All Been ...",
+        "content": "They've released a new OpenAI Agents SDK that feels simple, modular, and pragmatic. No heavyweight orchestrators, no opinionated abstractions —",
+        "score": 0.9999485,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LuarehusOWU",
+        "title": "OpenAI Agents SDK Handoffs | Deep Dive Tutorial - YouTube",
+        "content": "In OpenAI's Agents SDK, we can build multi-agent workflows in two ways. The first is agents-as-tools, which follow an orchestrator-subagent",
+        "score": 0.99992216,
+        "raw_content": null
+      },
+      {
+        "url": "https://developers.openai.com/learn/agents/",
+        "title": "Agents - OpenAI Developers",
+        "content": "### Agents. #### Building agents guide. # Agents. #### Agents SDK — TypeScript. Step-by-step guide to quickly build agents with the OpenAI Agents SDK. guideBuild hour — agentic tool calling. #### Build hour — agentic tool calling. Build hour giving an overview of agentic tool calling. Build hour giving an overview of built-in tools available in the Responses API. Official guide to building agents using the OpenAI platform. Guide on delegating tasks through tools in realtime agents. #### Responses API — tools and features. Overview video of available tools and capabilities in the Responses API. Starter application demonstrating OpenAI Responses API with tools. Guide to monitoring and debugging agents with tracing. #### Voice agents guide. Guide to building voice agents using speech-to-speech API. cookbookMulti-Tool Orchestration with RAG approach using OpenAI's Responses API. #### Multi-Tool Orchestration with RAG approach using OpenAI's Responses API. Cookbook to route queries across tools with RAG using the Responses API. Cookbook to search PDFs with the Responses API file search tool.",
+        "score": 0.99989283,
+        "raw_content": null
+      },
+      {
+        "url": "https://lobehub.com/skills/neversight-skills_feed-openai-agents-sdk-guidelines",
+        "title": "openai-agents-sdk-guidelines | Skill... - LobeHub",
+        "content": "Comprehensive implementation guide for the OpenAI Agents Python SDK, designed for AI agents and LLMs. Contains 30+ rules across 8 categories,",
+        "score": 0.99987566,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.64,
+    "request_id": "8d93a4e2-b602-4b57-aca3-b1c6b46dc65f"
+  }
+}

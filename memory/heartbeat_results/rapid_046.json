@@ -1,0 +1,50 @@
+{
+  "iteration": 46,
+  "keyword": "OpenClaw multi-node deployment",
+  "timestamp": "16:31:04",
+  "result": {
+    "query": "OpenClaw multi-node deployment",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.tencentcloud.com/techpedia/139926",
+        "title": "OpenClaw Multi-Server Distributed Deployment Architecture",
+        "content": "Technology Encyclopedia Home >OpenClaw Multi-Server Distributed Deployment Architecture. # OpenClaw Multi-Server Distributed Deployment Architecture. You can get OpenClaw running quickly, but making it reliable under real traffic is where most teams lose time. The goal here is to turn **OpenClaw Multi-Server Distributed Deployment Architecture** into a repeatable playbook: stable runtime, sane defaults, and guardrails that prevent surprises. * **Agent layer**: routing, tool calls, memory, and policy decisions. * **Ops layer**: deployment, upgrades, observability, backups, and incident response. * Centralized logs and a basic dashboard (p50/p95 latency, error rate, tool-call failures). When you are ready to ship this beyond a local test, Lighthouse is the cleanest way to keep the environment repeatable and easy to maintain for an always-on OpenClaw agent. * **How do I keep costs predictable?** Cap token budgets, cache repeat answers, and route cheap models for trivial intents. Once the basics are stable, optimize in this order: reduce needless tool calls, cap context growth, and keep slow paths off the hot loop.",
+        "score": 0.73023266,
+        "raw_content": null
+      },
+      {
+        "url": "https://medium.com/h7w/openclaw-multi-agent-deployment-from-single-agent-to-team-architecture-the-complete-path-353906414fca",
+        "title": "OpenClaw Multi-Agent Deployment: From Single Agent to ...",
+        "content": "# OpenClaw Multi-Agent Deployment: From Single Agent to Team Architecture — The Complete Path | by JIN | T3CH | Mar, 2026 | Medium. ## T3CH. https://zbrain.ai/how-zbrain-multi-agent-systems-work/. # OpenClaw Multi-Agent Deployment: From Single Agent to Team Architecture — The Complete Path. ## AI Agent. You’ve been running OpenClaw for a few weeks. The single-agent setup works fine for basic tasks. Your writing agent starts mixing technical documentation context with casual chat history. Your development agent surfaces personal reminders during code reviews. System prompts balloon to 40,000 tokens because one agent is trying to be everything at once. This isn’t about academic multi-agent frameworks where agents delegate through natural language. We’re talking about a practical production pattern: multiple isolated agents, each with distinct memory, workspace, and responsibility, all running on your infrastructure. As of March 2026, OpenClaw’s latest release (2026.2.17) introduced deterministic sub-agent spawning and structured inter-agent communication. The community has deployed everything from personal three-agent setups to enterprise multi-tenant architectures. ## Published in T3CH.",
+        "score": 0.72325134,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.ramnode.com/guides/openclaw",
+        "title": "Deploying OpenClaw - AI Personal Assistant",
+        "content": "### Install OpenClaw. ### Configure OpenClaw. mkdir -p ~/.config/systemd/user/ cat > ~/.config/systemd/user/openclaw-gateway.service << 'EOF' [Unit] Description=OpenClaw Gateway Daemon After=network-online.target Wants=network-online.target [Service] Type=simple ExecStart=/usr/bin/openclaw gateway --port 18789 Restart=always RestartSec=10 Environment=NODE_ENV=production [Install] WantedBy=default.target EOF. openclaw agent --message \"Hello from RamNode!\" --thinking high. **Security Warning:** OpenClaw operates as an autonomous agent with access to shell commands, file systems, and connected services. npm install -g openclaw@latest openclaw doctor systemctl --user restart openclaw-gateway. | API key errors | Re-run `openclaw onboard` to reconfigure your LLM provider credentials. # Start / stop / restart: systemctl --user start openclaw-gateway systemctl --user stop openclaw-gateway systemctl --user restart openclaw-gateway # View logs: journalctl --user -u openclaw-gateway -f # Health check: openclaw doctor # Send a test message: openclaw agent --message \"Test\" --thinking high # Update: npm install -g openclaw@latest # Verbose gateway mode: openclaw gateway --port 18789 --verbose. Your OpenClaw instance is now running on RamNode's infrastructure, providing you with a self-hosted, always-on AI assistant accessible from any of your configured messaging platforms.",
+        "score": 0.71995544,
+        "raw_content": null
+      },
+      {
+        "url": "https://lumadock.com/tutorials/openclaw-high-availability-clustering",
+        "title": "Running OpenClaw at scale: Docker, Kubernetes and HA ...",
+        "content": "# Running OpenClaw at scale: Docker, Kubernetes and HA setup. But production workloads hit the ceiling faster than you'd expect: one gateway handling concurrent sessions, heavy cron loads, large memory indexing, and multiple channel adapters at the same time eventually runs into CPU, RAM, or reliability limits. This article covers the second option: containerizing OpenClaw with Docker, deploying it to Kubernetes for true high availability, and managing the stateful storage that makes multi-instance setups actually work. It builds on what's covered in hosting OpenClaw securely on a VPS and the systemd service setup, so the assumption is you already have a working single-instance deployment and you're looking to go further. For channel setup tasks that require a TTY (WhatsApp QR scanning, Telegram login), use `docker compose run -it --rm openclaw-cli channels login`. The management pattern here is to use a separate `openclaw-cli` job or pod for credential operations, writing results to the shared config volume where all gateway pods can read them. ### Can I run multiple OpenClaw gateways without Kubernetes?",
+        "score": 0.6628188,
+        "raw_content": null
+      },
+      {
+        "url": "https://github.com/centminmod/explain-openclaw",
+        "title": "centminmod/explain-openclaw: Multi-AI documentation for ...",
+        "content": "This folder is a **living knowledge base** for the OpenClaw framework — actively maintained documentation that has grown from an initial multi-model AI analysis into a broad reference covering security audits, deployment operations, threat intelligence, and beginner-friendly explanations. | **Deployment** | **Mac mini** (local-first), **Isolated VPS** (remote + hardened), **Cloudflare Moltworker** (serverless), **Docker Model Runner** (local AI, zero API cost) |. | Media file fetches | `User-Agent` | `OpenClaw-Gateway/1.0` | Yes — explicitly names OpenClaw |. | GitHub API (signal-cli install) | `User-Agent` | `openclaw` | Yes — explicitly names OpenClaw |. The full analysis includes source code references, Cloudflare WAF rules (with regex examples for Business/Enterprise), and a guide for placing Cloudflare as a reverse proxy in front of your Gateway with inbound header protection: Detecting OpenClaw Requests. > **See:** Cline CLI Supply Chain Attack (\"Clinejection\") — Compromised Cline CLI v2.3.0 installed OpenClaw via postinstall hook; first real-world prompt injection → supply chain compromise (Feb 2026, GHSA-9ppg-jx86-fqw7). Multi-AI documentation for OpenClaw: architecture, security audits, deployment guide.",
+        "score": 0.57064295,
+        "raw_content": null
+      }
+    ],
+    "response_time": 1.36,
+    "request_id": "dbe2c618-2012-4560-a103-6116d23d06c5"
+  }
+}

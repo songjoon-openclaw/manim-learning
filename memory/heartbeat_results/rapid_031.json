@@ -1,0 +1,50 @@
+{
+  "iteration": 31,
+  "keyword": "AI agent continuous improvement",
+  "timestamp": "16:30:43",
+  "result": {
+    "query": "AI agent continuous improvement",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.apprentice.io/ai-agents/continuous-improvement-agent",
+        "title": "Continuous Improvement Agent - Apprentice.io",
+        "content": "AI that observes, learns, and suggests better ways. Analyzes run data across batches. Identifies bottlenecks, delays, and deviations using structured and",
+        "score": 0.99997926,
+        "raw_content": null
+      },
+      {
+        "url": "https://beam.ai/agentic-insights/self-learning-ai-agents-transforming-automation-with-continuous-improvement",
+        "title": "Self-Learning AI Agents - Beam AI",
+        "content": "# Self-learning AI agents: Transforming automation with continuous improvement. Abstract blue and violet light gradients – representing fluid, continuous optimization through self-learning AI agents. But what if your AI agents could get smarter every day, learning from every interaction and continuously optimizing their performance? The organizations leading this change aren’t just automating tasks, they’re creating **self-learning AI agents** that can change and get better on their own. Just like people learn from experience and improve over time, these AI agents learn from every action they take and get smarter without needing humans to fix them all the time. Self-learning AI agents keep watching what’s happening, learn from the results, and change how they work based on what’s effective. By anchoring learning within established SOPs, Beam agents avoid the \"alignment problem\" that plagues many AI systems. Detailed process chart featuring performance monitoring and feedback cycles – visualizing the self-learning structure of an AI agent from Beam. Self-learning AI agents aren’t just a small upgrade—they’re changing how work gets done.",
+        "score": 0.9998902,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.akira.ai/ai-agents/process-improvement-ai-agent",
+        "title": "Process Improvement Specialist AI Agent - Akira AI",
+        "content": "The Process Improvement Specialist AI Agent is a cutting-edge solution designed to optimize business processes, enhance operational efficiency, and drive",
+        "score": 0.9998591,
+        "raw_content": null
+      },
+      {
+        "url": "https://mbrenndoerfer.com/writing/continuous-feedback-and-improvement-ai-agents",
+        "title": "Continuous Feedback and Improvement: Building Better AI Agents ...",
+        "content": "## Using Claude Sonnet 4.5 for its superior agent reasoning capabilities## Using Claude Sonnet 4.5 for its superior agent reasoning capabilities from anthropic import Anthropic from  anthropic import  Anthropic import json import  json from datetime import datetime from  datetime import  datetime client = Anthropic(api_key=os.getenv(\"ANTHROPIC_API_KEY\")) client = Anthropic(api_key =os.getenv(\"ANTHROPIC_API_KEY\")) def log_interaction(user_query, agent_response, success, feedback=None): def  log_interaction(user_query, agent_response, success, feedback = None): \"\"\"Log each interaction for later review.\"\"\" \"\"\"Log each interaction for later review.\"\"\" log_entry = { log_entry = { \"timestamp\": datetime.now().isoformat(),  \"timestamp\": datetime.now().isoformat(), \"query\": user_query,  \"query\": user_query, \"response\": agent_response,  \"response\": agent_response, \"success\": success,  \"success\": success, \"feedback\": feedback  \"feedback\": feedback } }    # In practice, you'd write this to a database or file # In practice, you'd write this to a database or file with open(\"agent_feedback.jsonl\", \"a\") as f:  with  open(\"agent_feedback.jsonl\", \"a\") as f: f.write(json.dumps(log_entry) + \"\\n\") f.write(json.dumps(log_entry) +  \" \\n \") ## Example usage ## Example usageuser_query = \"What's the weather like for my trip next week?\" user_query =  \"What's the weather like for my trip next week?\"response = \"The weather forecast for next week shows sunny skies with temperatures around 75°F.\" response = \"The weather forecast for next week shows sunny skies with temperatures around 75°F.\" ## User indicates this was unhelpful ## User indicates this was unhelpfullog_interaction(user_query, response, success=False, feedback=\"Wrong dates - didn't check my calendar\")log_interaction(user_query, response, success = False, feedback =\"Wrong dates - didn't check my calendar\"). Learn how to define clear, measurable success criteria for AI agents including correctness, reliability, efficiency, safety, and user experience metrics to guide evaluation and improvement.",
+        "score": 0.9998568,
+        "raw_content": null
+      },
+      {
+        "url": "https://github.blog/ai-and-ml/generative-ai/continuous-ai-in-practice-what-developers-can-automate-today-with-agentic-ci/",
+        "title": "Continuous AI in practice: What developers can automate today with ...",
+        "content": "# Continuous AI in practice: What developers can automate today with agentic CI. Think of Continuous AI as background agents that operate in your repository for tasks that require reasoning. “Any task that requires judgment goes beyond heuristics,” says Idan Gazit, head of GitHub Next, which works on research and development initiatives. This is why GitHub Next has been exploring a new pattern: Continuous AI, or background agents that operate in your repository the way CI jobs do, but only for tasks that require reasoning instead of rules. | **Continuous AI = natural-language rules + agentic reasoning, executed continuously inside your repository.** |. “Custom agents for offline tasks, that’s what Continuous AI is,” Idan says. If CI automated rule-based work over the past decade, Continuous AI may do the same for select categories of judgment-based work, when applied deliberately and safely. An inside look at repository-native orchestration with GitHub Copilot and the design patterns behind multi-agent workflows that stay inspectable, predictable, and collaborative.",
+        "score": 0.9995695,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.9,
+    "request_id": "c3952978-3441-4a26-830e-32996a287f67"
+  }
+}

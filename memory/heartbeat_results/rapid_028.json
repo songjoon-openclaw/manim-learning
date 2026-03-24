@@ -1,0 +1,50 @@
+{
+  "iteration": 28,
+  "keyword": "Agent skill acquisition automation",
+  "timestamp": "16:30:39",
+  "result": {
+    "query": "Agent skill acquisition automation",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.youtube.com/watch?v=NU6wRAT9VQ0",
+        "title": "A Primer on Using Agent Skills - YouTube",
+        "content": "... agents load precise knowledge only when needed. Anthropic's Claude Code taxonomy groups skills into data fetching, business automation, code",
+        "score": 0.9998746,
+        "raw_content": null
+      },
+      {
+        "url": "https://arxiv.org/html/2603.11808v2",
+        "title": "A Framework for Multi-Agent Procedural Knowledge Extraction - arXiv",
+        "content": "# Automating Skill Acquisition through Large-Scale Mining of Open-Source Agentic Repositories: A Framework for Multi-Agent Procedural Knowledge Extraction. This report investigates a systematic framework for automated acquisition of high-quality agent skills through mining of open-source repositories on platforms such as GitHub. We focus on the extraction of visualization and educational capabilities from state-of-the-art systems including TheoremExplainAgent and Code2Video, both utilizing the Manim mathematical animation engine. These repositories often contain sophisticated, domain-specific logic for complex tasks—including mathematical theorem visualization, educational content synthesis, and multimodal explanation generation—that can be systematically refactored into standardized, reusable agentic skills [6, 7]. This report has demonstrated that systematic extraction of procedural knowledge from GitHub’s open-source agentic repositories enables scalable acquisition of high-quality agent skills. By implementing structured frameworks encompassing repository analysis, semantic identification through dense retrieval, and standardized translation to the SKILL.md format, the AI community can construct modular systems combining the general reasoning capabilities of large language models with specialized domain expertise.",
+        "score": 0.99979013,
+        "raw_content": null
+      },
+      {
+        "url": "https://agentskills.so/",
+        "title": "AgentSkills | Explore Agent Skills to empower Your AI Agents",
+        "content": "Give agents new capabilities with Agent Skills: creating presentations, building MCP servers, analyzing datasets, and more. A simple, open format for giving agents new capabilities and expertise - agents load skills on demand based on the task they're working on. ### Why Agent Skills? Agent Skills enable domain expertise, new capabilities, repeatable workflows, and interoperability. Package specialized knowledge, give agents new abilities like creating presentations or analyzing datasets, turn multi-step tasks into auditable workflows, and reuse the same skill across skills-compatible agent products. Agent Skills are supported by leading AI development tools including Claude, Claude Code, Cursor, VS Code, and GitHub. The format was originally developed by Anthropic and released as an open standard - view the specification and examples on GitHub. ### How do I create and use Agent Skills? Agent Skills use the SKILL.md format specification. Agent Skills can automate document processing, data analysis, code generation, report creation, file manipulation, API integrations, and more.",
+        "score": 0.99967504,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1p84h9e/how_did_you_make_agent_and_skill_autoinvocation/",
+        "title": "How did you make agent and skill auto-invocation deterministic?",
+        "content": "**Start Fresh Conversations**: Claude performs better with shorter, focused contexts. **Use Skills**: Skills can help by moving repeatable instructions out of the main prompt, reducing context size. \"Skills move repeatable instructions out of the prompt.\". Breaking problems into smaller, manageable steps can improve performance. ### Effective Use of Skills. **Custom Skills**: Create custom skills for specific tasks to reduce the need for lengthy prompts. **Subagents**: Use subagents to execute multi-step plans efficiently. \"If you have a multi step plan, you can use subagents to execute it.\". **Use Coding Standards**: Ensure Claude follows your coding standards by providing them in a root MD file. **Prompt Optimization**: Learn to write effective prompts by asking Claude to help you craft them. \"I found my output to be far better if I chat with Claude.AI and ask it to write the prompts for Claude Code.\". By following these best practices, you can make the most out of ClaudeAI and improve your productivity and the quality of your work.",
+        "score": 0.9987356,
+        "raw_content": null
+      },
+      {
+        "url": "https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills",
+        "title": "Spring AI Agentic Patterns (Part 1): Agent Skills",
+        "content": "# Spring AI Agentic Patterns (Part 1): Agent Skills - Modular, Reusable Capabilities. Spring AI's implementation brings Agent Skills to the Java ecosystem, ensuring LLM portability—define your skills once and use them with OpenAI, Anthropic, Google Gemini, or any other supported model. ## Why Use Agent Skills in Spring AI. **Seamless Integration** - Add Agent Skills to your existing Spring AI application by simply registering a few tools—no architectural changes required. **Related Spring AI Tools:** Agent Skills work well with other Spring AI tool-based features like Dynamic Tool Discovery for efficient tool selection and Tool Argument Augmentation for capturing LLM reasoning during skill execution. Spring AI uses the tool-based integration approach, implementing tools that allow any LLM to trigger skills and access bundled assets. Ready to add Agent Skills to your Spring AI project? While the Spring AI Agent Skills implementation is powerful and flexible, there are some current limitations to be aware of:. Agent Skills bring modular, reusable capabilities to Spring AI applications without vendor lock-in.",
+        "score": 0.99620515,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.81,
+    "request_id": "f7571ff0-a689-4a92-bbac-3e04e893176f"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "iteration": 48,
+  "keyword": "Agent workflow optimization",
+  "timestamp": "16:31:07",
+  "result": {
+    "query": "Agent workflow optimization",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://co-r-e.com/method/agent-workflow-optimization",
+        "title": "Agent Workflow Optimization: How Meta-tools Can Cut Your LLM ...",
+        "content": "# Agent Workflow Optimization: How Meta-tools Can Cut Your LLM Agent Costs by 12%. Agent Workflow Optimization: How Meta-tools Can Cut Your LLM Agent Costs by 12%. The researchers behind this paper seem to have found a practical way to identify these patterns and bundle them into what they call \"meta-tools,\" which could potentially save you significant inference costs and reduce failure rates. | Title | Optimizing Agentic Workflows using Meta-tools |. The core idea is surprisingly intuitive: LLM agents often execute the same sequences of tool calls across different tasks, and these redundant patterns represent wasted computation. With the merged state graph in hand, AWO uses Algorithm 1 to extract meta-tools. ### Step 4: Updating the Tool Set. Finally, the identified meta-tools are added to the agent's available tools. When meta-tools were used, they reduced the average number of steps by 1.0 on VISUALWEBARENA and 2.63 on APPWORLD. The specific meta-tools identified reveal something about the nature of redundancy in agentic workflows.",
+        "score": 0.9999707,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.nice.com/info/agent-workflow-configuration-best-practices",
+        "title": "Top Agent Workflow Configuration Best Practices for Optimal Efficiency",
+        "content": "Tailored experiences can optimize workflows, ensuring that each team member can leverage tools that meet their specific needs and enhance overall productivity.**Agent workflow configuration** refers to the intentional design of interfaces, tools, data flows, and automation that shape how an agent handles interactions from start to finish. A well-configured workflow minimizes friction, automates the repetitive, and surfaces the most relevant information at the right time.This guide outlines best practices for configuring optimal agent workflows that reduce handle time, improve accuracy, and enable scalable, high-performance service delivery. Achieving improved business outcomes and designing effective workflows are crucial in agent workflow configuration, as they significantly enhance operational efficiency, decision-making speed, and overall return on investment. ### Agent Workflow Configuration – FAQs. It’s the process of designing how agents interact with systems, tools, and data to handle customer interactions efficiently and consistently. Optimized workflows reduce average handle time, improve agent experience, increase resolution accuracy, and create better customer outcomes.",
+        "score": 0.9999349,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1o5cinm/i_let_an_agent_optimize_its_own_task_flowthe/",
+        "title": "I Let an Agent Optimize Its Own Task Flow.The Results Were ...",
+        "content": "# I Let an Agent Optimize Its Own Task Flow.The Results Were Surprisingly Efficient! Skip to main contentI Let an Agent Optimize Its Own Task Flow.The Results Were Surprisingly Efficient! Open menu Open navigationGo to Reddit Home. Image 1 Go to AI_Agents. # I Let an Agent Optimize Its Own Task Flow.The Results Were Surprisingly Efficient! I recently experimented with a small agent prototype that could plan its own workflow for a set of tasks: gathering text, summarizing it, and producing a short report. Would you trust an agent to design its own workflow for repetitive tasks? 3. Could we eventually have multi-agent systems that optimize each other’s workflows? AI agent task flow optimization techniques. Best practices for AI agent design. AI agents for workflow automation. How AI agents assist operations teams. Benefits of AI agents in business. Create your account and connect with a world of communities. Anyone can view, post, and comment to this community.",
+        "score": 0.9998785,
+        "raw_content": null
+      },
+      {
+        "url": "https://blog.dailydoseofds.com/p/build-an-automated-agent-optimization",
+        "title": "Build an Automated Agent Optimization Workflow",
+        "content": "* 3 prompting techniques for reasoning in LLMs. Today, let’s learn how to use the **Opik Agent Optimizer** toolkit that lets you automatically optimize prompts for LLM apps. The idea is to start with an initial prompt and an evaluation dataset, and let an LLM iteratively improve the prompt based on evaluations. * `MetaPromptOptimizer` → An algorithm that uses a reasoning model to critique and iteratively refine your initial instruction prompt. Then it iterates through several different prompts (written by AI), evaluates them, and prints the most optimal prompt. Talking of prompting, let's see 3 techniques that induce reasoning in LLMs below. ### 3 prompting techniques for reasoning in LLMs. Here are three popular prompting techniques that help LLMs think more clearly before they answer. While Self-Consistency varies the final answer, Tree of Thoughts varies the steps of reasoning at each point and then picks the best path overall. * Learn 6 techniques with implementation to **compress ML models**.",
+        "score": 0.9996111,
+        "raw_content": null
+      },
+      {
+        "url": "https://arxiv.org/abs/2601.22037",
+        "title": "[2601.22037] Optimizing Agentic Workflows using Meta-tools - arXiv",
+        "content": "## quick links. # Computer Science > Artificial Intelligence. # Title:Optimizing Agentic Workflows using Meta-tools. | Subjects: | Artificial Intelligence (cs.AI); Machine Learning (cs.LG) |. | Cite as: | arXiv:2601.22037 [cs.AI] |. |  | (or  arXiv:2601.22037v2 [cs.AI] for this version) |. |  |  Focus to learn more  arXiv-issued DOI via DataCite |. ## Submission history. ## Access Paper:. ### References & Citations. ## BibTeX formatted citation. # Bibliographic and Citation Tools. # Code, Data and Media Associated with this Article. # Recommenders and Search Tools. # arXivLabs: experimental projects with community collaborators. arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community?",
+        "score": 0.99926203,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.69,
+    "request_id": "d67d9a1e-7dc2-49b5-ad75-69d7f12dddc5"
+  }
+}

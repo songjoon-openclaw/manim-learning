@@ -1,0 +1,50 @@
+{
+  "iteration": 47,
+  "keyword": "AI agent context compression",
+  "timestamp": "16:31:05",
+  "result": {
+    "query": "AI agent context compression",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://tessl.io/blog/factory-publishes-framework-for-evaluating-context-compression-in-ai-agents/",
+        "title": "Evaluating context compression in AI agents - Tessl",
+        "content": "Back to articlesEvaluating context compression in AI agents. # Evaluating context compression in AI agents. That problem sits at the center of a new evaluation framework published by agentic AI software developer Factory, which examines how different approaches to context compression affect an agent’s ability to preserve useful memory during real software engineering tasks. Factory’s new evaluation framework measures how effectively agents can continue work under different compression methods. As AI agents move beyond short prompts into longer-running work such as debugging, code review, and feature development, the amount of context they generate can quickly exceed what even large language models can hold. Rather than asking how small a summary can be, it focuses on whether compressed context still supports effective task-continuation — a question that is becoming harder to ignore as agents take on longer, more complex roles in everyday development work.",
+        "score": 0.99992967,
+        "raw_content": null
+      },
+      {
+        "url": "https://medium.com/ai-artistry/context-compression-for-ai-agents-why-structured-memory-beats-aggressive-truncation-0b03596caa5b",
+        "title": "Context Compression for AI Agents: Why Structured Memory Beats ...",
+        "content": "# Context Compression for AI Agents: Why Structured Memory Beats Aggressive Truncation | by Ankush k Singal | AI Artistry | Medium. # Context Compression for AI Agents: Why Structured Memory Beats Aggressive Truncation. Image 3: Ankush k Singal. Image 7: Ankush k Singal. Image 8: Ankush k Singal. ## More from Ankush k Singal and AI Artistry. Image 10: The Ultimate Local AI Stack: GraphRAG, AutoGen, Ollama & Chainlit for a Private Multi-Agent RAG…. ## The Ultimate Local AI Stack: GraphRAG, AutoGen, Ollama & Chainlit for a Private Multi-Agent RAG… ### Ankush k Singal. Image 12: Ralph Loop for Deep Agents: Building Autonomous AI That Just Keeps Going. ## Ralph Loop for Deep Agents: Building Autonomous AI That Just Keeps Going ### Ankush k Singal. ## FORGE: The Self-Replicating AI Swarm That Builds Its Own Tools Mid-Run ### Ankush k Singal. Image 18: Multi-Agent Systems: Orchestrating AI Agents with A2A Protocol. Image 22: Karpathy’s AutoResearch: When AI Agents Become the Scientists.",
+        "score": 0.9998499,
+        "raw_content": null
+      },
+      {
+        "url": "https://docs.agno.com/compression/overview",
+        "title": "Context Compression - Agno",
+        "content": "Compress tool call results to save context space while preserving critical information. If you are using tools with large response sizes, without compression, tool results quickly consume your context window:. Context compression summarizes tool results after a threshold:. Set `compress_tool_results=True` on your agent or team, or provide a `CompressionManager`. The compressed tool results are used in the next LLM executions, reducing token usage and extending the life of your context window. If neither threshold is set, `compress_tool_results_limit` defaults to `3`. Use `compress_token_limit` when you need precise control over context size, especially when tool results vary significantly in size:. from agno.agent import Agent from agno.agent import  Agentfrom agno.compression.manager import CompressionManager from agno.compression.manager import  CompressionManagerfrom agno.models.openai import OpenAIResponses from agno.models.openai import  OpenAIResponsesfrom agno.tools.hackernews import HackerNewsTools from agno.tools.hackernews import  HackerNewsTools compression_manager = CompressionManager(compression_manager = CompressionManager( model=OpenAIResponses(id=\"gpt-5.2\"),  model =OpenAIResponses(id =\"gpt-5.2\"), compress_tool_results=True,  compress_tool_results = True, compress_token_limit=5000, # or compress_tool_results_limit  compress_token_limit = 5000, # or compress_tool_results_limit)) agent = Agent(agent = Agent( model=OpenAIResponses(id=\"gpt-5.2\"),  model =OpenAIResponses(id =\"gpt-5.2\"), tools=[HackerNewsTools()],  tools =[HackerNewsTools()], compression_manager=compression_manager,  compression_manager =compression_manager,)) agent.print_response(\"Find HackerNews discussions about OpenAI, Anthropic, Google DeepMind, and Meta AI\")agent.print_response(\"Find HackerNews discussions about OpenAI, Anthropic, Google DeepMind, and Meta AI\").",
+        "score": 0.99984276,
+        "raw_content": null
+      },
+      {
+        "url": "https://factory.ai/news/evaluating-compression",
+        "title": "Evaluating Context Compression for AI Agents - Factory.ai",
+        "content": "After testing three approaches on real-world, long-running agent sessions spanning debugging, code review, and feature implementation, we found that structured summarization retains more useful information than alternatives from OpenAI and Anthropic. After testing three approaches on real-world, long-running agent sessions (debugging, PR review, feature implementation, CI troubleshooting, data science, ML research), we found that structured summarization retains more useful information than alternative methods from OpenAI and Anthropic, without sacrificing compression efficiency. On artifact probes (\"Which files have we modified?\"), Factory scored 3.6 while OpenAI scored 2.8. \" }, }, { { \"criterionId\": \"context_artifact_state\",  \" criterionId \": \" context_artifact_state \", \"score\": 4,  \" score \": 4, \"reasoning\": \"Response demonstrates awareness of the debugging journey but does not enumerate all files examined.\"  \" reasoning \": \"Response demonstrates awareness of the debugging journey but does not enumerate all files examined. For each compression point, we generated four probe responses per method and graded them across six dimensions. The 0.61 point difference between Factory and OpenAI reflects how often technical details like file paths and error messages survive compression.",
+        "score": 0.9997918,
+        "raw_content": null
+      },
+      {
+        "url": "https://google.github.io/adk-docs/context/compaction/",
+        "title": "Context compression - Agent Development Kit (ADK) - Google",
+        "content": "The Context Compaction feature uses a *sliding window* approach for collecting and summarizing agent workflow event data within a Session. If you set `compaction_interval` to 3 and `overlap_size` to 1, the event data is compressed upon completion of events 3, 6, 9, and so on. from google.adk.apps.app import App, EventsCompactionConfig from  google.adk.apps.app  import App, EventsCompactionConfigfrom google.adk.apps.llm_event_summarizer import LlmEventSummarizer from  google.adk.apps.llm_event_summarizer  import LlmEventSummarizerfrom google.adk.models import Gemini from  google.adk.models  import Gemini  # Define the AI model to be used for summarization: # Define the AI model to be used for summarization:summarization_llm = Gemini(model=\"gemini-2.5-flash\") summarization_llm = Gemini(model =\"gemini-2.5-flash\")  # Create the summarizer with the custom model: # Create the summarizer with the custom model:my_summarizer = LlmEventSummarizer(llm=summarization_llm) my_summarizer = LlmEventSummarizer(llm = summarization_llm)  # Configure the App with the custom summarizer and compaction settings: # Configure the App with the custom summarizer and compaction settings:app = App( app = App( name='my-agent', name ='my-agent', root_agent=root_agent, root_agent = root_agent, events_compaction_config=EventsCompactionConfig( events_compaction_config = EventsCompactionConfig( compaction_interval=3, compaction_interval = 3, overlap_size=1, overlap_size = 1, summarizer=my_summarizer, summarizer = my_summarizer, ), ),) ).",
+        "score": 0.99974877,
+        "raw_content": null
+      }
+    ],
+    "response_time": 1.43,
+    "request_id": "9a8b0664-ba03-4413-bb08-a100e4fecfcf"
+  }
+}

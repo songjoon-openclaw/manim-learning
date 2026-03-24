@@ -1,0 +1,50 @@
+{
+  "iteration": 40,
+  "keyword": "Agent behavioral pattern learning",
+  "timestamp": "16:30:57",
+  "result": {
+    "query": "Agent behavioral pattern learning",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://agentdb.ruv.io/demo/pattern-learning",
+        "title": "Pattern-Based Learning | AgentDB - rUv",
+        "content": "Automatically detect behavioral patterns and provide predictive assistance. Interactive beginner level example demonstrating standard with WebAssembly.",
+        "score": 0.9999751,
+        "raw_content": null
+      },
+      {
+        "url": "https://ieeexplore.ieee.org/document/10612079/",
+        "title": "Learning Agents' Behavioral Patterns in Agent-Based Modeling by ...",
+        "content": "This work focuses on using evolutionary algorithms (EAs) to learn agents' behavior through the definition of their micro-rules, aiming to accurately model them.",
+        "score": 0.99992514,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.researchgate.net/publication/382987299_Learning_Agents'_Behavioral_Patterns_in_Agent-Based_Modeling_by_Means_of_Evolutionary_Algorithms",
+        "title": "Learning Agents' Behavioral Patterns in Agent-Based Modeling by ...",
+        "content": "Here, we review a number of prominent agent-based models of social systems that employ evolutionary algorithms as a method. We comment on some theoretical",
+        "score": 0.99991846,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.nudgenow.com/blogs/behavior-agent-patterns-analysis",
+        "title": "Understanding Behavior Agent Patterns and Analysis - Nudge",
+        "content": "Behavior agent patterns define how automated agents process information, make decisions, and execute actions within an application. Whether it's",
+        "score": 0.99972624,
+        "raw_content": null
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s42113-024-00229-1",
+        "title": "Agent-Based Behavioral Modeling of Human Associative Learning ...",
+        "content": "Using an agent-based behavioral modeling approach, we implemented and validated an extensive set of control, heuristic, Rescorla-Wagner learning",
+        "score": 0.9996594,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.76,
+    "request_id": "a109bdd8-6dc9-4e5c-b26c-0e1321d4b12d"
+  }
+}

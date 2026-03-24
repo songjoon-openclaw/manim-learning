@@ -1,0 +1,50 @@
+{
+  "iteration": 12,
+  "keyword": "Agent skill management systems",
+  "timestamp": "16:30:21",
+  "result": {
+    "query": "Agent skill management systems",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://docs.talkdesk.com/docs/agent-skills-management-1",
+        "title": "Agent Skills Management - Talkdesk Developers",
+        "content": "Talkdesk DevelopersGuidesAPI EndpointsKnowledge BaseSupportTalkdesk WebsiteMarketplaceDiscussionsDevelopers BlogOpenAPI Specification Download. # Agent Skills Management. # Agent Skills Management. Manage agent competencies by retrieving current skill sets, overwriting entire skill profiles, or assigning new individual skills. ## Get Agent Skills. `GET /Advanced Dialer/api/agent/USERID/skills`. Returns a collection of skills currently assigned to an agent, including their ability ratings (0-100). curl --request GET \\ --url 'https://api.talkdeskapp.com/Advanced Dialer/api/agent/1001/skills' \\ --header 'Ocp-Apim-Subscription-Key: YOUR_API_KEY' \\ --header 'X-Api-Version: 2.0'. ## Update Agent Skills. `PUT /Advanced Dialer/api/agent/USERID/skills`. curl --request PUT \\ --url 'https://api.talkdeskapp.com/Advanced Dialer/api/agent/1001/skills' \\ --header 'Content-Type: application/json' \\ --header 'Ocp-Apim-Subscription-Key: YOUR_API_KEY' \\ --header 'X-Api-Version: 2.0' \\ --data '[ { \"skillId\": 1, \"name\": \"Customer Service\", \"ability\": 90 }, { \"skillId\": 5, \"name\": \"Product Knowledge\", \"ability\": 85 } ]'. `PATCH /Advanced Dialer/api/agent/USERID/skill`. Assigns a single skill to an agent. curl --request PATCH \\ --url 'https://api.talkdeskapp.com/Advanced Dialer/api/agent/1001/skill' \\ --header 'Content-Type: application/json' \\ --header 'Ocp-Apim-Subscription-Key: YOUR_API_KEY' \\ --header 'X-Api-Version: 2.0' \\ --data '{ \"skillId\": 6, \"name\": \"Conflict Resolution\", \"ability\": 80 }'.",
+        "score": 0.8386933,
+        "raw_content": null
+      },
+      {
+        "url": "https://agentskills.io/home",
+        "title": "Agent Skills: Overview",
+        "content": "*   [Why Agent Skills?](https://agentskills.io/home#why-agent-skills). [​](https://agentskills.io/home#why-agent-skills). [​](https://agentskills.io/home#what-can-agent-skills-enable). ![Image 131: VS Code](https://agentskills.io/images/logos/vscode/vscode.svg). ![Image 132: Claude](https://agentskills.io/images/logos/claude-ai/Claude-logo-Slate.svg). ![Image 133: Piebald](https://agentskills.io/images/logos/piebald/Piebald_wordmark_light.svg). ![Image 134: Autohand Code CLI](https://agentskills.io/images/logos/autohand/autohand-light.svg). ![Image 135: VS Code](https://agentskills.io/images/logos/vscode/vscode.svg). ![Image 136: Claude](https://agentskills.io/images/logos/claude-ai/Claude-logo-Slate.svg). ![Image 137: Piebald](https://agentskills.io/images/logos/piebald/Piebald_wordmark_light.svg). ![Image 138: Autohand Code CLI](https://agentskills.io/images/logos/autohand/autohand-light.svg). ![Image 141: Emdash](https://agentskills.io/images/logos/emdash/emdash-logo-light.svg). ![Image 142: pi](https://agentskills.io/images/logos/pi/pi-logo-light.svg). ![Image 143: Ona](https://agentskills.io/images/logos/ona/ona-wordmark-light.svg). ![Image 144: Gemini CLI](https://agentskills.io/images/logos/gemini-cli/gemini-cli-logo_light.svg). ![Image 145: Firebender](https://agentskills.io/images/logos/firebender/firebender-wordmark-light.svg). ![Image 149: Emdash](https://agentskills.io/images/logos/emdash/emdash-logo-light.svg). ![Image 150: pi](https://agentskills.io/images/logos/pi/pi-logo-light.svg). ![Image 151: Ona](https://agentskills.io/images/logos/ona/ona-wordmark-light.svg). ![Image 152: Gemini CLI](https://agentskills.io/images/logos/gemini-cli/gemini-cli-logo_light.svg). ![Image 153: Firebender](https://agentskills.io/images/logos/firebender/firebender-wordmark-light.svg). ![Image 156: Factory](https://agentskills.io/images/logos/factory/factory-logo-light.svg). ![Image 158: OpenCode](https://agentskills.io/images/logos/opencode/opencode-wordmark-light.svg). ![Image 160: Factory](https://agentskills.io/images/logos/factory/factory-logo-light.svg). ![Image 162: OpenCode](https://agentskills.io/images/logos/opencode/opencode-wordmark-light.svg). ![Image 163: Laravel Boost](https://agentskills.io/images/logos/laravel-boost/boost-light-mode.svg). ![Image 164: Cursor](https://agentskills.io/images/logos/cursor/LOCKUP_HORIZONTAL_2D_LIGHT.svg). ![Image 165: Agentman](https://agentskills.io/images/logos/agentman/agentman-wordmark-light.svg). ![Image 166: Spring AI](https://agentskills.io/images/logos/spring-ai/spring-ai-logo-light.svg). ![Image 167: Command Code](https://agentskills.io/images/logos/command-code/command-code-logo-for-light.svg). ![Image 169: OpenHands](https://agentskills.io/images/logos/openhands/openhands-logo-light.svg). ![Image 170: Laravel Boost](https://agentskills.io/images/logos/laravel-boost/boost-light-mode.svg). ![Image 171: Cursor](https://agentskills.io/images/logos/cursor/LOCKUP_HORIZONTAL_2D_LIGHT.svg). ![Image 172: Agentman](https://agentskills.io/images/logos/agentman/agentman-wordmark-light.svg). ![Image 173: Spring AI](https://agentskills.io/images/logos/spring-ai/spring-ai-logo-light.svg). ![Image 174: Command Code](https://agentskills.io/images/logos/command-code/command-code-logo-for-light.svg). ![Image 176: OpenHands](https://agentskills.io/images/logos/openhands/openhands-logo-light.svg). ![Image 178: VT Code](https://agentskills.io/images/logos/vtcode/vt_code_light.svg). ![Image 179: Snowflake](https://agentskills.io/images/logos/snowflake/snowflake-logo-light.svg). ![Image 180: Amp](https://agentskills.io/images/logos/amp/amp-logo-light.svg). ![Image 182: Mux](https://agentskills.io/images/logos/mux/mux-editor-light.svg). ![Image 183: Databricks](https://agentskills.io/images/logos/databricks/databricks-logo-light.svg). ![Image 185: VT Code](https://agentskills.io/images/logos/vtcode/vt_code_light.svg). ![Image 186: Snowflake](https://agentskills.io/images/logos/snowflake/snowflake-logo-light.svg). ![Image 187: Amp](https://agentskills.io/images/logos/amp/amp-logo-light.svg). ![Image 189: Mux](https://agentskills.io/images/logos/mux/mux-editor-light.svg). ![Image 190: Databricks](https://agentskills.io/images/logos/databricks/databricks-logo-light.svg). ![Image 191: GitHub](https://agentskills.io/images/logos/github/GitHub_Lockup_Dark.svg). ![Image 192: GitHub](https://agentskills.io/images/logos/github/GitHub_Lockup_Dark.svg).",
+        "score": 0.6721816,
+        "raw_content": null
+      },
+      {
+        "url": "https://agentskills.so/",
+        "title": "AgentSkills | Explore Agent Skills to empower Your AI Agents",
+        "content": "Give agents new capabilities with Agent Skills: creating presentations, building MCP servers, analyzing datasets, and more. A simple, open format for giving agents new capabilities and expertise - agents load skills on demand based on the task they're working on. ### Why Agent Skills? Agent Skills enable domain expertise, new capabilities, repeatable workflows, and interoperability. Package specialized knowledge, give agents new abilities like creating presentations or analyzing datasets, turn multi-step tasks into auditable workflows, and reuse the same skill across skills-compatible agent products. Agent Skills are supported by leading AI development tools including Claude, Claude Code, Cursor, VS Code, and GitHub. The format was originally developed by Anthropic and released as an open standard - view the specification and examples on GitHub. ### How do I create and use Agent Skills? Agent Skills use the SKILL.md format specification. Agent Skills can automate document processing, data analysis, code generation, report creation, file manipulation, API integrations, and more.",
+        "score": 0.63288915,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.useparagon.com/learn/what-are-agent-skills/",
+        "title": "What are Agent Skills? Your Guide to Skills | Learn from Paragon",
+        "content": "With Skills, agents can dynamically load context on how to work with Google Sheets, how your team reviews code, and how to best work with React. What makes Agent Skills different from tools, MCP, and slash commands is that Skills package **discovery, context, and code execution** together in an efficient vehicle, without bloating the context window (more on this later). With markdown for context and scripts for code execution, an Agent Skill can be structured like the example below and loaded into any agent that supports Skills (i.e. Claude Code, OpenCode, Cursor). Agent Skills are just markdown files and scripts wrapped in a harness that makes it easy for LLMs to **discover markdown files, load context from files dynamically, and run code from scripts.**. For certain MCP use cases, Agent Skills is an ergonomically better way to provide context and code for agents to run.",
+        "score": 0.572078,
+        "raw_content": null
+      },
+      {
+        "url": "https://medium.com/@nayakpplaban/agent-skills-standard-for-smarter-ai-bde76ea61c13",
+        "title": "Agent Skills :Standard for Smarter AI | by Plaban Nayak - Medium",
+        "content": "Agent Skills are modular folders containing instructions, scripts, and resources that an agent can discover and use on demand. Unlike a",
+        "score": 0.57035583,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.75,
+    "request_id": "050e4638-abd3-4594-961f-66bccacaac72"
+  }
+}

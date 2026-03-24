@@ -1,0 +1,50 @@
+{
+  "iteration": 33,
+  "keyword": "AI agent adaptive behavior",
+  "timestamp": "16:30:45",
+  "result": {
+    "query": "AI agent adaptive behavior",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1j6u5zt/how_can_ai_agents_adapt_improve_or_change_through/",
+        "title": "How can AI agents adapt, improve or change through interactions?",
+        "content": "I'm exploring the idea of an AI agent that learns from interactions with a user and evolves over time.",
+        "score": 0.99997354,
+        "raw_content": null
+      },
+      {
+        "url": "https://sparkco.ai/blog/exploring-adaptive-behavior-agents-the-future-of-ai-autonomy",
+        "title": "Exploring Adaptive Behavior Agents: The Future of AI Autonomy",
+        "content": "By 2025, adaptive behavior agents have transformed the landscape of AI, evolving from mere reactive tools to highly autonomous systems",
+        "score": 0.99992967,
+        "raw_content": null
+      },
+      {
+        "url": "https://vellum.ai/blog/levels-of-agentic-behavior",
+        "title": "The Six Levels of Agentic Behavior - Vellum AI",
+        "content": "Agentic behavior in AI refers to how autonomous and decision-capable a system is, ranging from simple task automation to fully autonomous agentic systems. This article explains each level of agentic behavior so you can identify where your AI systems are today and what it takes to evolve them into agents that act, learn, and improve on their own. AI agents follow the same pattern, with each level adding more complexity, reasoning, and independence. Most L3 agentic workflows today don’t reliably persist across sessions, adapt dynamically, or iterate beyond predefined loops. There’s a reason most production AI workflows are still human-in-the-loop—LLMs don’t handle edge cases well, and debugging an agent that went off the rails three steps ago is a nightmare. If AI agents are going to move up the stack, teams need better ways to test, evaluate, and refine their workflows. Agentic behavior describes how independently an AI system can reason, decide, and act toward goals without human input.",
+        "score": 0.9999001,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.linkedin.com/pulse/building-truly-adaptive-ai-agents-long-term-memory-rohit-sharma-xfw1c",
+        "title": "Building a Truly adaptive AI Agents with Long-Term Memory - LinkedIn",
+        "content": "It provides a crisp SDK for AI agents to manage their long-term memory. This allows them to recall, reflect and refine over time - just like humans do.",
+        "score": 0.99987066,
+        "raw_content": null
+      },
+      {
+        "url": "https://arxiv.org/html/2506.06366v2",
+        "title": "AI Agent Behavioral Science - arXiv.org",
+        "content": "Recent advances in large language models (LLMs) have enabled the development of AI agents that exhibit increasingly human-like behaviors, including planning, adaptation, and social dynamics across diverse, interactive, and open-ended scenarios. We systematize a growing body of research across individual agent, multi-agent, and human-agent interaction settings, and further demonstrate how this perspective informs responsible AI by treating fairness, safety, interpretability, accountability, and privacy as behavioral properties. Finally, it remains unclear whether AI agents exposed to humans over time develop shared norms, adapt to user values, or exhibit behavioral drift, which raises important questions about the long-term social alignment of AI in dynamic, multi-user environments. From the lens of AI agent behavioral science, interpretability is not merely a technical property, but a relational one, emerging through interaction and shaped by human cognitive expectations, social context, and the form of agent behavior. By leveraging adaptation along motivation, ability, and trigger dimensions, AI agents can exhibit more ethically aligned behaviors in both single-agent and multi-agent settings, as well as in human-agent interaction.",
+        "score": 0.99982053,
+        "raw_content": null
+      }
+    ],
+    "response_time": 1.0,
+    "request_id": "234c4735-cee3-4cd6-af19-e57ce07e33ee"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "iteration": 39,
+  "keyword": "AI agent self-optimization techniques",
+  "timestamp": "16:30:52",
+  "result": {
+    "query": "AI agent self-optimization techniques",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://ai.bythebay.io/talks/automatic-agent-optimization-and-the-rise-of-self-improving-agents",
+        "title": "Automatic Agent Optimization and the Rise of Self-Improving Agents | AI By the Bay",
+        "content": "# Automatic Agent Optimization and the Rise of Self-Improving Agents. Agentic AI, Context engineering, LLMOps. Prompt engineering was a fun phase, but it's over. As large language models evolve into multi-step agents with tools, memory, and retrieval, the real bottleneck isn't creativity it's context management. What agents see, remember, and decide now defines performance. In this talk, I introduce automatic agent optimization a new class of algorithms that let agents rewrite themselves. Using the Opik Agent Optimizer SDK, we'll compare optimizers from GEPA to our new Hierarchical Adaptive Prompt Optimizer (HAPO), showing how they dynamically balance cost, latency, and accuracy. You'll see why the next generation of agentic AI will learn from its own mistakes, and why the best teams won't be writing prompts they'll be designing optimizers and curating datasets. Find out how leading AI research teams are building the future of agentic systems. Vincent Koc is a globally recognized AI engineer, futurist, and currently works as a AI Research Engineer and Developer Relations Advocate at Comet.",
+        "score": 0.99984884,
+        "raw_content": null,
+        "domain": "bythebay.io",
+        "popularity_score": 0.0,
+        "main_topic": "academic research and science"
+      },
+      {
+        "url": "https://www.linkedin.com/pulse/benchmarking-agent-optimizers-path-self-optimization-sparkbeyond-a4rmf",
+        "title": "Benchmarking Agent Optimizers: A Path to Self-Optimization",
+        "content": "## Sign in to view more content. # Benchmarking Agent Optimizers: A Path to Self-Optimization. Following the launch of Agentune and Agentune-Simulate, we’re taking a deeper dive into a critical question for the future of AI: How do you evaluate and benchmark technologies that optimize AI agents? Today, we’re releasing Benchmark Curriculum v1.1 — a three-component package designed to advance the evaluation of insight-discovery tools used in optimizing agents:. We focus on operational AI agents — especially customer-facing ones — designed with clear KPIs in mind. We believe these agents should improve continuously, evolving faster than their human counterparts when equipped with the right GenAI optimization tools. When talking about agent optimization, there are two levels we care about:. 1. Evaluating the agent itself — How well is it performing against its KPIs? 2. Evaluating the optimizer — How effective is the technology improving those KPIs? ### 1️⃣ The Agent Optimization Cycle. To systematically improve any agent — whether a sales bot lifting conversion rates or a support bot reducing resolution times — we use a repeatable cycle:. * Evaluate: Measure KPIs for the current agent behavior. Static benchmarks or historical data won’t cut it for agents whose behavior changes dynamically with each customer interaction. ### 2️⃣ Evaluating the Optimizers. Just as we expect agents to get better over time, the technologies that optimize them must also improve. We apply the same optimization cycle to our own tools — iterating on both methodology and benchmarks. A Practical Guide on Building AI Agents. The two-iteration tool outperformed the single-step approach by ~10% — but performance varied by problem, reinforcing the value of multi-metric evaluation. ### 6️⃣ What’s Next — Towards Self-Improving Optimization. As we build Agentune into a self-improving platform for self-improving agents, we’ll:. * Expand evaluation to conversation-based agent KPIs. To view or add a comment, sign in. ### Introducing Agentune: Open-source AI agent optimization library. ### Comparing Gen-AI Architectures for Enterprise KPI Optimization. * ### Building Multiagent System with Google’s Agent Development Kit (ADK): Part 7 of my AI Agent Series of Blogs. * ### Why the Future of Software Belongs to AI Agents. * ### Taming the Wild West of Agentic AI.",
+        "score": 0.99950826,
+        "raw_content": null,
+        "domain": "linkedin.com",
+        "popularity_score": 13.152422852562271,
+        "main_topic": "academic research and science"
+      },
+      {
+        "url": "https://mlconference.ai/platform-engineering-summit/ai-agent-optimization-techniques",
+        "title": "Make Your Agents Perform: AI Agent Optimization Techniques",
+        "content": "Title: Make Your Agents Perform: AI Agent Optimization Techniques\nMake Your Agents Perform: AI Agent Optimization Techniques. **Only Until April 16: ✓ Save up to £395 ✓ 10% Team Discount ✓ Parallel Conferences for £250**. **Only Until April 16: ✓ Save up to £395 ✓ 10% Team Discount ✓ Parallel Conferences for £250**. **Only Until March 19: ✓**Save up to €415 **✓**4-Day Special**✓**10% Team Discount. **Only Until March 19: ✓**Save up to €415 **✓**4-Day Special**✓**10% Team Discount. **Only Until March 26:**✓****Save up to $590 **✓** 10% Team Discount **✓**Access to Parallel Conferences for $250. **Only Until March 26:**✓****Save up to $590 **✓** 10% Team Discount **✓**Access to Parallel Conferences for $250. **Only Until March 26:**✓ Save up to 455€ ✓ Free Gadget ✓ 10% Team Discount. **Only Until March 26:**✓ Save up to 455€ ✓ Free Gadget ✓ 10% Team Discount. **Only Until June 11:**✓ Save up to $960 ✓ Free Workshop Day ✓ 10% Team Discount. **Only Until June 11:**✓ Save up to $960 ✓ Free Workshop Day ✓ 10% Team Discount. **Thank you, Berlin MLcon community**✓ 2026 dates soon ✓ Join the community newsletter for exclusive content. **Thank you, Berlin MLcon community**✓ 2026 dates soon ✓ Join the community newsletter for exclusive content. ✓ Upgrade to Parallel Conferences for £250Book Now. ✓ Upgrade to Parallel Conferences for £250Book Now. Only Until March 19:**✓** Save up to €415. Only Until March 19:**✓** Save up to €415. ✓ Access to Parallel Conferences for $250. ✓ Access to Parallel Conferences for $250. We use cookies and technologies on our website and process technical information and personal data (e.g. IP address) to personalise content and ads, embed third-party media or analyse traffic to our website. We share this data with third parties that are listed in the privacy settings. By clicking on \"Accept all\", you also consent to the transfer of data to non-EU countries that do not have a level of data protection comparable to that of the EU. Under \"Customise settings\" you can reject individual or all optional cookies, but we may still transfer data to non-EU countries. You can find more information on the use of your data in our privacy policy.",
+        "score": 0.9993175,
+        "raw_content": null,
+        "domain": "mlconference.ai",
+        "popularity_score": 2.524839360123371,
+        "main_topic": "academic research and science"
+      },
+      {
+        "url": "https://acsilv.medium.com/speed-up-your-ai-agent-analysis-and-optimization-techniques-218f75702cc3",
+        "title": "Speed Up Your AI Agent: analysis and optimization techniques | by Ana Silva | Artificial Intelligence in Plain English",
+        "content": "Title: Speed Up Your AI Agent: analysis and optimization techniques | by Ana Silva | Artificial Intelligence in Plain English\nI chose to work specifically on the Tyre Agent because it has a simple structure, very similar to several other projects: an agent built in LangGraph that, upon receiving a question from the user (who could be another agent), uses an LLM to identify the intent and decide which tool should be triggered. @traceable(run_type=\"tool\")    async def predict_pace(self, llm_args: Dict[str, Any]) -> Dict[str, Any]:        mcp_payload = {            \"api_version\": \"1\",            \"trace_id\": \"tyre-agent-\" + str(uuid.uuid4()),            **llm_args        }        async with self.client as session:            result = await session.call_tool(                \"predict_pace_next_laps_tool\",                {\"payload\": mcp_payload}            )        return vars(result.data)    @traceable(run_type=\"tool\")    async def estimate_drop(self, llm_args: Dict[str, Any]) -> Dict[str, Any]:                mcp_payload = {            \"api_version\": \"1\",            \"trace_id\": \"tyre-agent-\" + str(uuid.uuid4()),            **llm_args        }        async with self.client as session:            result = await session.call_tool(                \"estimate_laps_to_drop_tool\",                {\"payload\": mcp_payload}            )                return vars(result.data)    # ... \"\"\" You are an F1 tire specialist.Your task is to translate the raw technical data from a tool into a clear, concise, and technical response for a race supervisor.Be direct and informative.The tool called was 'predict_pace_next_laps_tool' and the data returned was {  \"proj_lap_times_next_X\": [    82.883,    83.266,    83.649  ],  \"confidence\": 0.79,  \"api_version\": \"1\",  \"trace_id\": \"tyre-agent-c186a41b-c458-4348-9f8a-900e130724f2\"}.Do not invent data.\"\"\"# Translated from Portuguese\"\"\" You are an F1 tire specialist.Your task is to translate the raw technical data from a tool into a clear, concise, and technical response for a race supervisor.Be direct and informative.The tool called was 'predict_pace_next_laps_tool' and the data returned was {  \"proj_lap_times_next_X\": [    82.883,    83.266,    83.649  ],  \"confidence\": 0.79,  \"api_version\": \"1\",  \"trace_id\": \"tyre-agent-c186a41b-c458-4348-9f8a-900e130724f2\"}.Do not invent data.\"\"\". # Translated from Portuguese. \"\"\"You are an F1 tire specialist.Your task is to transform the raw technical data from the tool into a response of at most two sentences, clear, concise, and technical for a race supervisor.Be direct and informative.The tool called was 'predict_pace_next_laps_tool' and the data returned was {  \"proj_lap_times_next_X\": [    82.883,    83.266,    83.649  ],  \"confidence\": 0.79}.IMPORTANT RULES:1. For example, since the Tyre MCP that exposes the tools used by the agent has only 2 tools, one possibility would be to create two parallel nodes to query them, eliminating the need to use an initial LLM to identify the question’s intent and choose one of the available tools.",
+        "score": 0.9986436,
+        "raw_content": null,
+        "domain": "medium.com",
+        "popularity_score": 10.833492699319937,
+        "main_topic": "academic research and science"
+      },
+      {
+        "url": "https://ai.plainenglish.io/speed-up-your-ai-agent-analysis-and-optimization-techniques-218f75702cc3",
+        "title": "Speed Up Your AI Agent: analysis and optimization techniques | by Ana Silva | Artificial Intelligence in Plain English",
+        "content": "\"\"\" You are an F1 tire specialist.Your task is to translate the raw technical data from a tool into a clear, concise, and technical response for a race supervisor.Be direct and informative.The tool called was 'predict_pace_next_laps_tool' and the data returned was {  \"proj_lap_times_next_X\": [    82.883,    83.266,    83.649  ],  \"confidence\": 0.79,  \"api_version\": \"1\",  \"trace_id\": \"tyre-agent-c186a41b-c458-4348-9f8a-900e130724f2\"}.Do not invent data.\"\"\"# Translated from Portuguese\"\"\" You are an F1 tire specialist.Your task is to translate the raw technical data from a tool into a clear, concise, and technical response for a race supervisor.Be direct and informative.The tool called was 'predict_pace_next_laps_tool' and the data returned was {  \"proj_lap_times_next_X\": [    82.883,    83.266,    83.649  ],  \"confidence\": 0.79,  \"api_version\": \"1\",  \"trace_id\": \"tyre-agent-c186a41b-c458-4348-9f8a-900e130724f2\"}.Do not invent data.\"\"\". Do not invent data or offer strategic recommendations.\"\"\"# Translated from Portuguese\"\"\"You are an F1 tire specialist.Your task is to transform the raw technical data from the tool into a response of at most two sentences, clear, concise, and technical for a race supervisor.Be direct and informative.The tool called was 'predict_pace_next_laps_tool' and the data returned was {  \"proj_lap_times_next_X\": [    82.883,    83.266,    83.649  ],  \"confidence\": 0.79}.IMPORTANT RULES:1.",
+        "score": 0.99828595,
+        "raw_content": null,
+        "domain": "plainenglish.io",
+        "popularity_score": 2.8952978762322203,
+        "main_topic": "academic research and science"
+      }
+    ],
+    "response_time": 4.72,
+    "request_id": "041e49b4-a920-4f10-b72a-f67e681d930b"
+  }
+}

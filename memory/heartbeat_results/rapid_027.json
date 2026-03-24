@@ -1,0 +1,50 @@
+{
+  "iteration": 27,
+  "keyword": "AI agent personalization frameworks",
+  "timestamp": "16:30:38",
+  "result": {
+    "query": "AI agent personalization frameworks",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.aprimo.com/blog/how-ai-agents-streamline-content-personalization-processes",
+        "title": "How AI Agents Streamline Content Personalization Processes",
+        "content": "Professional marketer using AI agents to automate content personalization workflows across multiple digital channels. ## How Do AI Agents Automate Content Personalization Workflows? The successful implementation of AI agent workflows for content personalization requires careful planning, appropriate technology infrastructure, and change management strategies that align with organizational capabilities and objectives. Aprimo’s intelligent content operations platform combines advanced AI agents with comprehensive digital asset management to streamline your personalization processes and deliver exceptional customer experiences at scale. **What data do AI agents need to personalize content effectively?** AI agents require behavioral data (clicks, browsing patterns, engagement history), demographic information, contextual data (device, location, time), and content performance metrics. The timeline depends on data quality, content library size, and implementation complexity.**What are the main challenges in implementing AI agents for content personalization?** Key challenges include data integration complexity, ensuring privacy compliance, managing technology infrastructure requirements, training teams on AI capabilities, and maintaining human oversight while allowing autonomous operation.",
+        "score": 0.7355091,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.ai21.com/knowledge/ai-agent-frameworks/",
+        "title": "Top 12 AI Agent Frameworks for Enterprises in 2025 | AI21",
+        "content": "Enterprises may require a framework suitable for working with complex interactive agents and multi-agent systems – precisely the kinds of systems tackling tasks on the ‘harder’ side of Moravec’s paradox – or a simpler framework where integration takes precedence, potentially focusing on tasks computationally ‘easier’ for AI.”. It offers process frameworks to organize AI agents into steps that define their tasks, making it ideal for IT support AI-powered applications in task automation, such as email sorting, meeting summaries, and workflow management. Autogen, made by Microsoft,  is an open-source, low-code framework used to create multi-agent AI applications where specialized agents work together as a dynamic agent collaboration, meaning they communicate, delegate tasks, and adapt to workflows as one. AI agent frameworks are revolutionizing enterprises by automating workflows, enhancing decision-making, and enabling seamless multi-agent collaboration for complex tasks. For large enterprises wanting to use multi-agent AI collaboration, Autogen provides a modular, enterprise-grade system for real-time AI interaction, while for regulated industries needing structured decision-making and adherence to compliance, LangGraph offers stateful AI workflows with human-in-the-loop capabilities.",
+        "score": 0.71995544,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.ibm.com/think/insights/top-ai-agent-frameworks",
+        "title": "AI Agent Frameworks: Choosing the Right Foundation for Your ... - IBM",
+        "content": "# AI agent frameworks: Choosing the right foundation for your business. This is where AI agent frameworks come in. Agentic frameworks are the building blocks for developing, deploying and managing AI agents. ## Factors to consider when choosing an AI agent framework. Here are a few aspects to factor in when selecting an AI agent framework:. Appraise the performance of your chosen AI agent framework. ## Popular AI agent frameworks. As the technology behind AI agents evolves, so too will the frameworks underlying them. Here are some currently popular AI agent frameworks:. LangChain is another open-source framework for building LLM-powered applications, including chatbots such as ChatGPT and AI agents. LangChain is useful for developing simple AI agents with straightforward workflows. LlamaIndex is an open-source data orchestration framework for building generative AI (gen AI) and agentic AI solutions. The right agentic framework aligns with your enterprise needs and can help craft AI agents that automate workflows, leading to more efficient business processes.",
+        "score": 0.7043437,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1hzbl20/recommendations_for_ai_agent_frameworks_llms_for/",
+        "title": "Recommendations for AI Agent Frameworks & LLMs for Advanced ...",
+        "content": "I'm considering frameworks like: pydantic-ai, huggingface smolagents, storm, autogen. Are there other frameworks I should explore?",
+        "score": 0.6854659,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.mirantis.com/blog/agentic-ai-frameworks-building-custom-agents/",
+        "title": "Agentic AI Frameworks: Building Custom Agents - Mirantis",
+        "content": "# Agentic AI Frameworks: Building Custom Agents. - AI Agents, APIs, audit, compliance, deployment, governance, k0rdent, multi-cluster, multi-cluster Kubernetes, observability, orchestration, RAG, scale, security. That is where agentic AI frameworks come in. This guide defines what is agentic AI, shows how AI agent frameworks differ from quick builders, maps real use cases with measurable outcomes, compares top agentic AI frameworks, and lays out a clear plan to build custom AI agents across your environment. ## **What is agentic AI?**. ## **Agent builders vs agentic AI frameworks**. ### **Agentic AI frameworks**. An agentic AI framework is a platform built for enterprise adoption. | **Feature** | **Agent Builders** | **Agentic AI Frameworks** |. ## **Key components of an AI agent framework**. A strong agentic AI framework provides orchestration, compliance, monitoring, and scalability to overcome them. ## **Comparing top agentic AI frameworks**. ## **How to build custom AI agents for your enterprise**. Mirantis helps teams deploy agentic AI platforms that handle real workloads, governance, and compliance.",
+        "score": 0.6739866,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.78,
+    "request_id": "609d5adc-47b3-4707-b40c-9407c8abaf2e"
+  }
+}

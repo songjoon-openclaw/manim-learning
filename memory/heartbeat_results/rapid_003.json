@@ -1,0 +1,50 @@
+{
+  "iteration": 3,
+  "keyword": "AI agent memory management plugins",
+  "timestamp": "16:30:12",
+  "result": {
+    "query": "AI agent memory management plugins",
+    "response_time": 2.04,
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://ai-sdk.dev/docs/agents/memory",
+        "title": "Memory - Agents - AI SDK",
+        "content": "## Memory Providers. You can add memory to your agent with the AI SDK in three ways, each with different tradeoffs:. ### Anthropic Memory Tool. const memory = anthropic.tools.memory_20250818({. Another approach is to use a provider that has memory built in. These providers wrap an external memory service and expose it through the AI SDK's standard interface. Letta provides agents with persistent long-term memory. You create an agent on Letta's platform (cloud or self-hosted), configure its memory there, and use the AI SDK provider to interact with it. pnpm add @letta-ai/vercel-ai-sdk-provider`. import { lettaCloud } from '@letta-ai/vercel-ai-sdk-provider';. import { lettaCloud } from '@letta-ai/vercel-ai-sdk-provider';. Mem0 adds a memory layer on top of any supported LLM provider. It provides tools that handle saving and retrieving memories automatically through semantic search. Supermemory works with any AI SDK provider. Hindsight provides agents with persistent memory through five tools: `retain`, `recall`, `reflect`, `getMentalModel`, and `getDocument`. Hindsight works with any AI SDK provider.",
+        "score": 0.70287734,
+        "raw_content": null
+      },
+      {
+        "url": "https://medium.com/@jununhsu/6-open-source-ai-memory-tools-to-give-your-agents-long-term-memory-39992e6a3dc6",
+        "title": "6 Open-Source AI Memory Tools to Give Your Agents Long-Term ...",
+        "content": "# 6 Open-Source AI Memory Tools to Give Your Agents Long-Term Memory. This article breaks down **five AI memory frameworks developers should watch in 2025**, especially if you’re building long-term companion agents, evolving applications, or any system requiring persistent cognition. ## What Long-Term Memory Enables for AI Agents. If LLM capability determines an agent’s *IQ*, then memory determines its *personality*, *continuity*, and *ability to learn over time*. Long-term memory changes this entirely — allowing agents to maintain continuity across sessions and interactions. memU — A Precision Long-Term Memory Framework for AI Agents. memU is a new-generation memory framework designed explicitly for AI agents. ### Agent Memory. ### Memory in the Agent Stack. Letta — Stateful Agents with Self-Editing Memory. ## Using memU to Build Agents with Intelligent Long-Term Memory. ## Build Long-Term Memory Into Your Agent Today. Visit **memU** to equip your agent with self-evolving memory management, unlock persistent intelligence, and deliver dramatically improved user experience.",
+        "score": 0.67140645,
+        "raw_content": null
+      },
+      {
+        "url": "https://fast.io/resources/best-ai-agent-memory-solutions/",
+        "title": "Best AI Agent Memory Solutions: Top 7 Tools for 2026 - Fast.io",
+        "content": "This guide compares leading memory solutions, from vector databases and agent frameworks to file-based storage, so you can pick the right architecture for context-aware agents. * **Built-in RAG**: \"Intelligence Mode\" auto-indexes stored files (PDFs, code, docs), so agents can query their memory without a separate vector database. They might use Redis for immediate session state, Pinecone for semantic knowledge retrieval, and Fast.io for storing the actual artifacts the agent creates (like code files or reports). Here is a simplified workflow for giving an agent persistent file memory using Fast.io and MCP:. Long-term memory is stored in an external database or file system (like Fast.io or Pinecone) and persists indefinitely, allowing the agent to recall information from days or months ago. Can I use local files for AI agent memory? Cloud-based file memory solutions like Fast.io allow agents to run anywhere (cloud, local, or serverless) while maintaining access to the same persistent 'brain' of files and data. While vector databases are powerful for searching massive datasets, many agents function better with file-based memory.",
+        "score": 0.6439794,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/research/publication/plugmem-a-task-agnostic-plugin-memory-module-for-llm-agents/",
+        "title": "PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents",
+        "content": "# PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents. Long-term memory is essential for large language model (LLM) agents operating in complex environments, yet existing memory designs are either task-specific and non-transferable, or task-agnostic but less effective due to low task-relevance and context explosion from raw memory retrieval. We propose PlugMem, a task-agnostic plugin memory module that can be attached to arbitrary LLM agents without task-specific redesign. This representation enables efficient memory retrieval and reasoning over task-relevant knowledge, rather than verbose raw trajectories, and departs from other graph-based methods like GraphRAG by treating knowledge as the unit of memory access and organization instead of entities or text chunks. We evaluate PlugMem unchanged across three heterogeneous benchmarks (long-horizon conversational question answering, multi-hop knowledge retrieval, and web agent tasks). The results show that PlugMem consistently outperforms task-agnostic baselines and exceeds task-specific memory designs, while also achieving the highest information density under a unified information-theoretic analysis.",
+        "score": 0.6241337,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1lrmx95/ai_agent_memory_that_doesnt_suck_a_practical_guide/",
+        "title": "AI agent memory that doesn't suck - a practical guide - Reddit",
+        "content": "[Skip to main content](https://www.reddit.com/r/AI_Agents/comments/1lrmx95/ai_agent_memory_that_doesnt_suck_a_practical_guide/#main-content)AI agent memory that doesn't suck - a practical guide : r/AI_Agents. Open menu Open navigation[](https://www.reddit.com/)Go to Reddit Home. Get App Get the Reddit app [Log In](https://www.reddit.com/login/)Log in to Reddit. [![Image 1: r/AI_Agents icon](https://styles.redditmedia.com/t5_8b5cvj/styles/communityIcon_izy2luu72nee1.png?width=96&height=96&frame=1&auto=webp&crop=96%3A96%2Csmart&s=20cf99757a0ac0f6735e20e69bab9bb46f409207) Go to AI_Agents](https://www.reddit.com/r/AI_Agents/). [r/AI_Agents](https://www.reddit.com/r/AI_Agents/)•8mo ago. [Warm-Reaction-456](https://www.reddit.com/user/Warm-Reaction-456/). Long-term memory: Vector databases like Pinecone or Weaviate for finding similar past conversations, plus a regular database for storing user preferences and facts. [Practical guide for AI agent memory solutions](https://www.reddit.com/answers/9a1d122d-b5c8-444e-91d9-4c72ed95eea3/?q=Practical+guide+for+AI+agent+memory+solutions&source=PDP). [Best memory setups for AI agents](https://www.reddit.com/answers/33373bb3-d651-4735-8c5d-f86208a4c2a2/?q=Best+memory+setups+for+AI+agents&source=PDP). [Redis for AI agent memory](https://www.reddit.com/answers/0b5387ea-3333-4a30-80e4-5aaaf73e9ca1/?q=Redis+for+AI+agent+memory&source=PDP). [Open source local-first AI platforms](https://www.reddit.com/answers/a0da325d-d62c-43b6-bb8c-c4b45d6f1b49/?q=Open+source+local-first+AI+platforms&source=PDP). [Comparison of Letta and Mem0](https://www.reddit.com/answers/57c2d09e-e370-436d-adb5-8f51ad6a4097/?q=Comparison+of+Letta+and+Mem0&source=PDP). *   [Reddit reReddit: Top posts of July 4, 2025 * * *](https://www.reddit.com/posts/2025/july-4-1/global/). *   [Reddit reReddit: Top posts of July 2025 * * *](https://www.reddit.com/posts/2025/july/global/). *   [Reddit reReddit: Top posts of 2025 * * *](https://www.reddit.com/posts/2025/global/). [Reddit Rules](https://www.redditinc.com/policies/content-policy)[Privacy Policy](https://www.reddit.com/policies/privacy-policy)[User Agreement](https://www.redditinc.com/policies/user-agreement)[Your Privacy Choices](https://support.reddithelp.com/hc/articles/43980704794004)[Accessibility](https://support.reddithelp.com/hc/sections/38303584022676-Accessibility)[Reddit, Inc. All rights reserved.](https://redditinc.com/). *   [About Reddit](https://www.redditinc.com/). *   [Reddit Pro BETA](https://www.reddit.com/reddit-pro?utm_source=reddit&utm_medium=left_nav_resources). *   [Careers](https://www.redditinc.com/careers). *   [Press](https://www.redditinc.com/press). *   [Communities](https://www.reddit.com/best/communities/1/). *   [Best of Reddit](https://www.reddit.com/posts/2026/global/). *   [Reddit Rules](https://www.redditinc.com/policies/content-policy). *   [Privacy Policy](https://www.reddit.com/policies/privacy-policy). *   [User Agreement](https://www.redditinc.com/policies/user-agreement).",
+        "score": 0.6216563,
+        "raw_content": null
+      }
+    ],
+    "request_id": "81fcfb87-d79c-457a-85ba-66364ffc258a"
+  }
+}

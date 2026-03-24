@@ -1,0 +1,50 @@
+{
+  "iteration": 42,
+  "keyword": "OpenClaw performance tuning",
+  "timestamp": "16:31:00",
+  "result": {
+    "query": "OpenClaw performance tuning",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.tencentcloud.com/techpedia/140926",
+        "title": "OpenClaw Customer Service Performance Optimization Collection",
+        "content": "Technology Encyclopedia Home >OpenClaw Customer Service Performance Optimization Collection: Response Speed and Processing Efficiency. # OpenClaw Customer Service Performance Optimization Collection: Response Speed and Processing Efficiency. # OpenClaw Customer Service Performance Optimization Collection: Response Speed and Processing Efficiency. This guide dives deep into the practical techniques for squeezing maximum performance out of your **OpenClaw**-based customer service stack, covering everything from infrastructure-level tuning to prompt engineering strategies that reduce token overhead. The key insight is that **not every customer query needs full LLM inference** — many can be resolved with deterministic skill execution, which is orders of magnitude faster. The Tencent Cloud Lighthouse Special Offer provides a cost-effective entry point — the promotional pricing for OpenClaw-optimized instances makes it feasible to run a **high-performance customer service stack** without overcommitting on infrastructure spend. ## Wrapping Up. Performance optimization in customer service AI is about **systematic elimination of waste** at every layer — from infrastructure to prompt design to skill architecture.",
+        "score": 0.99995494,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.tencentcloud.com/techpedia/140969",
+        "title": "OpenClaw Briefing Performance Optimization: Generation Speed ...",
+        "content": "Ultimately, briefing performance optimization is an iterative process that balances speed, accuracy, and user experience. By systematically",
+        "score": 0.99992394,
+        "raw_content": null
+      },
+      {
+        "url": "https://eastondev.com/blog/en/posts/ai/20260205-openclaw-performance/",
+        "title": "OpenClaw Performance Optimization: Real-World Methods to Cut ...",
+        "content": "OpenClaw can read files, check logs, run commands. Each time you reset a session, OpenClaw clears accumulated context. I once needed OpenClaw to analyze a 300-line error log. Limiting too much has side effects: if your task genuinely needs large context (like analyzing entire project architecture), too small a window will make OpenClaw “forget” and lose the big picture. • docker stats openclaw-gateway (view real-time resource usage). • docker logs -f openclaw-gateway (view real-time logs, observe token consumption). • docker logs openclaw-gateway 2>&1 | grep -E \"ERROR|WARN|FATAL\" (filter error messages). • Method 1: openclaw \"reset session\" (command line). • Unlimited tool output storage: Log viewing and file reading outputs permanently saved in context. • Run docker stats openclaw-gateway to check memory usage. • Short-term: docker restart openclaw-gateway (restart container). • Always use \"lightweight\" OpenClaw, fast response and low cost.",
+        "score": 0.9998876,
+        "raw_content": null
+      },
+      {
+        "url": "https://medium.com/@creativeaininja/how-to-optimize-openclaw-memory-concurrency-and-context-that-actually-works-84690c2de3d7",
+        "title": "How to Optimize OpenClaw: Memory, Concurrency, and Context ...",
+        "content": "# How to Optimize OpenClaw: Memory, Concurrency, and Context That Actually Works | by Kristopher Dunham | Feb, 2026 | Medium. # How to Optimize OpenClaw: Memory, Concurrency, and Context That Actually Works. OpenClaw hit the developer world like a freight train, and for good reason: it turns any large language model into a local agent that actually controls your computer, reads your files, sends your messages, and runs your code. Image 9: Complete Beginner’s Guide to Claude Code: From Setup to Your First AI Coding Session. Image 11: Writing Claude Skills That Actually Work: A Guide to What Works (And What Doesn’t). Image 13: How to Actually Upload Claude Skills (Without Breaking Everything). Image 17: A Practical Guide to Securely Setting Up OpenClaw. Image 19: I Built An OpenClaw AI Agent To Do My Job For Me. Image 25: Claude Code Agent Skills 2.0: From Custom Instructions to Programmable Agents.",
+        "score": 0.99974483,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.tencentcloud.com/techpedia/140797",
+        "title": "OpenClaw Server Performance Optimization and Security ...",
+        "content": "Memory Optimization · 1. Limit active skills. Only enable skills you actively use. Each idle skill still occupies memory. · 2. Configure",
+        "score": 0.99959236,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.79,
+    "request_id": "4d5c6cbb-7b51-4af2-ba63-1a7c6c4ed978"
+  }
+}

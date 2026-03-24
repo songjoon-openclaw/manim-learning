@@ -1,0 +1,50 @@
+{
+  "iteration": 30,
+  "keyword": "OpenClaw integration capabilities",
+  "timestamp": "16:30:41",
+  "result": {
+    "query": "OpenClaw integration capabilities",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.knolli.ai/post/openclaw-integrations",
+        "title": "OpenClaw Integrations You Should Be Using for AI Automation",
+        "content": "These integrations allow OpenClaw to connect with chat apps, AI models, productivity tools, and automation systems, turning it into a centralized AI control layer for your workflows. * Chat Integrations – Control OpenClaw From Anywhere. OpenClaw integrations are connections between the AI agent and the tools, applications, and systems you already use—such as chat apps, AI models, browsers, files, and automation triggers. ## Chat Integrations – Control OpenClaw From Anywhere. By integrating with chat platforms, OpenClaw turns messaging into a universal interface for AI interaction and automation. OpenClaw integrations are connections between the AI agent and tools like chat apps, AI models, browsers, and productivity systems. These integrations allow OpenClaw to execute tasks, automate workflows, and interact with different platforms through a single interface. OpenClaw integrations allow you to perform tasks such as controlling apps through chat, managing files, sending emails, automating workflows, running code, and interacting with smart devices.",
+        "score": 0.8506799,
+        "raw_content": null
+      },
+      {
+        "url": "https://platform.moonshot.ai/blog/posts/what-is-openclaw",
+        "title": "All You Need to Know About OpenClaw and the OpenClaw API",
+        "content": "OpenClaw is an automation platform designed to help users manage digital tasks, integrate services, and build AI-driven workflows. Through OpenClaw's API integrations with AI models such as Kimi K2.5, users can connect tools, automate processes, and streamline complex operations across different environments. Getting your own local AI assistant up and running might seem complicated at first, but with OpenClaw powered by the Kimi API, the setup is quite manageable if you follow a structured approach. The OpenClaw API enables OpenClaw to connect with external AI services, applications, and automation tools. The external model processes the request and returns structured outputs, which OpenClaw then uses to execute commands, manage tasks, or automate multi-step workflows. OpenClaw brings together local execution and powerful automation in a flexible setup, which makes it a practical tool for developers and power users who want more control over their workflows. The platform works with existing models, such as Kimi K2.5, and helps manage tasks like automation, workflows, and chat integration.",
+        "score": 0.8377398,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.meta-intelligence.tech/en/insight-openclaw-integrations",
+        "title": "OpenClaw + Notion, Teams & Slack: Integration Setup Guide | MI",
+        "content": "OpenClaw integration architecture diagram with Notion, Teams, and Slack enterprise platforms. This guide takes a hands-on approach, fully breaking down the integration process for OpenClaw with Notion, Microsoft Teams, and Slack — three major enterprise platforms. Whether you want to build enterprise knowledge base automation with OpenClaw, deploy an intelligent Teams bot, or turn a Slack channel into an AI command center, this article provides the complete knowledge framework you need. OpenClaw's integration strategy addresses these three pain points: using Notion as the knowledge source and Teams/Slack as the AI assistant's entry points, letting AI access the latest knowledge in real time and automatically distill important conversations back into the knowledge base. Before OpenClaw, achieving this vision required developing extensive custom integration code: handling OAuth authentication, managing API rate limits, parsing platform-specific message formats (Teams' Adaptive Cards, Slack's Block Kit), maintaining Webhook servers... **Mode B: MCP Tool Mode** — OpenClaw connects to Notion, Teams, and Slack APIs via MCP (Model Context Protocol), giving the AI the ability to operate across these platforms.",
+        "score": 0.8286204,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.tencentcloud.com/techpedia/140957",
+        "title": "OpenClaw Application Integration: Deep Integration with Business ...",
+        "content": "Technology Encyclopedia Home >OpenClaw Application Integration: Deep Integration with Business Systems. # OpenClaw Application Integration: Deep Integration with Business Systems. # OpenClaw Application Integration: Deep Integration with Business Systems. **Deep integration** means OpenClaw becomes an invisible layer within your existing business systems, triggered by events and delivering results exactly where they are needed. **Level 1 — Notification Integration**: OpenClaw sends alerts or summaries to channels like Slack, Discord, or email. **Level 3 — Event-Driven Automation**: Business events (new lead, support ticket, deployment failure) automatically trigger OpenClaw workflows. For systems that do not support webhooks, OpenClaw can act as an **intelligent middleware layer** that periodically polls APIs, processes new data, and pushes results to downstream systems. When your business logic lives in a database, OpenClaw can connect directly for read and write operations:. Lead Sources → OpenClaw → CRM ↓ ↓ Website forms Lead scoring Social media Company research Referrals Talking point generation CRM field population ↓ Sales rep notification (Slack/Email/SMS). Deep integration means OpenClaw touches sensitive business data.",
+        "score": 0.82795376,
+        "raw_content": null
+      },
+      {
+        "url": "https://openclaw.ai/integrations",
+        "title": "Integrations - OpenClaw",
+        "content": "50+ integrations with the apps and services you already use. Chat from your phone, control from your desktop, automate everything. ## ⟩ Chat Providers. Message OpenClaw from any chat app — it responds right where you are. Workspace apps via Bolt### Signal. Zalo Bot API### Zalo Personal. ## ⟩ AI Models. Use any model you want — cloud or local. ## ⟩ Productivity. Notes, tasks, wikis, and code — OpenClaw works with your favorite tools. Native macOS/iOS notes### Apple Reminders. ## ⟩ Music & Audio. ## ⟩ Smart Home. Lights, thermostats, and IoT devices — all voice-controllable. ## ⟩ Tools & Automation. Browser control, scheduled tasks, email triggers, and more. ## ⟩ Media & Creative. ### Image Gen. AI image generation### GIF Search. ## ⟩ Social. ## ⟩ Platforms. Use companion apps for voice, camera, and native features. **Mobile access:** Chat via WhatsApp/Telegram from your phone — no app install needed. Menu bar app + Voice Wake### iOS. ## ⟩ Community Showcase.",
+        "score": 0.8003337,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.65,
+    "request_id": "0eac8c7f-e785-4aab-8cf7-08d12dec4ddf"
+  }
+}

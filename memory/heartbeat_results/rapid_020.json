@@ -1,0 +1,50 @@
+{
+  "iteration": 20,
+  "keyword": "Agent learning without forgetting",
+  "timestamp": "16:30:29",
+  "result": {
+    "query": "Agent learning without forgetting",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.tencentcloud.com/techpedia/126486",
+        "title": "What are the incremental learning methods for AI Agent?",
+        "content": "Focuses on learning multiple tasks sequentially without catastrophic forgetting (where the agent loses previously learned knowledge).",
+        "score": 0.7316155,
+        "raw_content": null
+      },
+      {
+        "url": "https://arxiv.org/html/2511.01093v1",
+        "title": "Continual Learning, Not Training: Online Adaptation for Agents - arXiv",
+        "content": "We introduce our Adaptive Teaching and Learning System (ATLAS), a dual-agent architecture that decouples reasoning (Teacher) from execution (Student) and incorporates a persistent learning memory that stores distilled guidance from experience. We formulate this as a system-centric paradigm for continual learning, where the objective is adaptive efficiency: maximizing task success while minimizing computational cost through inference-time orchestration rather than parameter updates (Kirkpatrick et al., 2017; Rolnick et al., 2019). ATLAS achieves gradient-free adaptation at inference-time through memory-guided orchestration, using aggregated learning history and rewards derived from Teacher-Student interactions to dynamically adjust its operational strategy. Our system-centric approach with ATLAS, offers a departure from this method by treating model parameters as static and moving adaptation from the training loop into the inference-time orchestration of agent interactions, enabling immediate learning without gradient computation or forgetting. By orchestrating Student and Teacher models around a persistent learning memory, ATLAS achieves gradient-free adaptation, bypassing the need for retraining, specialized hardware, or adaptation-specific datasets.",
+        "score": 0.6889923,
+        "raw_content": null
+      },
+      {
+        "url": "https://beam.ai/agentic-insights/what-is-continual-learning-(and-why-it-powers-self-learning-ai-agents)",
+        "title": "Continual Learning in AI: What It Is and Why It Matters",
+        "content": "# What Is Continual Learning? At Beam, this problem is central to our vision of **self-learning AI agents****,** agents that improve over time as workflows, data, and business rules evolve. ## What Is Continual Learning? Continual learning (also called lifelong learning or incremental learning) is when a model updates its knowledge step-by-step from new, changing data without retraining from scratch and without forgetting older skills. Nested Learning aligns with the direction Beam is moving: agents that update safely at multiple levels, from short-term workflow context to long-term procedural knowledge, without requiring full model resets. ## Meta’s Sparse Memory Fine-Tuning: Learn New Things by Updating Almost Nothing. Beam’s mission is to make **AI agents that learn from your workflows, safely and continuously.**. **What is continual learning in AI?**. Continual learning is a training paradigm where a model learns from new data over time without forgetting previously learned skills. Fine-tuning updates a model once; continual learning updates it repeatedly while actively preventing forgetting.",
+        "score": 0.64773196,
+        "raw_content": null
+      },
+      {
+        "url": "https://proceedings.mlr.press/v202/peng23a/peng23a.pdf",
+        "title": "[PDF] The Ideal Continual Learner: An Agent That Never Forgets",
+        "content": "However, as in many 3 The Ideal Continual Learner (ICL) continual learning papers, their formulation is dominated by computational considerations in the deep learning context, e.g., their ci is the loss of a sufficiently trained deep network for the i-th task over part of data samples; it is not neces-sarily a minimum value. • While our formulation of the continual learning problem is general (e.g., each task can have different losses), our examples of continual linear regression and continual matrix factorization (§3) are specific in the sense that each task has the same loss and it is just that data samples are different for every task.",
+        "score": 0.47154015,
+        "raw_content": null
+      },
+      {
+        "url": "https://venturebeat.com/ai/this-new-framework-lets-llm-agents-learn-from-experience-no-fine-tuning",
+        "title": "This new framework lets LLM agents learn from experience, no fine ...",
+        "content": "# This new framework lets LLM agents learn from experience, no fine-tuning required. A new learning paradigm developed by University College London (UCL) and Huawei Noah’s Ark Lab enables large language model (LLM) agents to dynamically adapt to their environment without fine-tuning the underlying language model. The researchers formalize their new approach as a Memory-augmented MDP (M-MDP), which enhances this framework by allowing the agent to consider not just its current state and potential actions, but also a rich memory of past events. The researchers implemented this paradigm in an agent called Memento, designed for deep research tasks that require agents to interact with their environment, use external tools, retrieve information, and process diverse data for dynamic reasoning. In the planning stage, the planner (powered by an LLM-driven CBR agent) receives a task and queries the case bank for relevant past experiences. This makes Memento's learning capability “orthogonal to the research on LLM itself.” In other words, the framework is not competing with advances in base models but is designed to leverage them.",
+        "score": 0.45246392,
+        "raw_content": null
+      }
+    ],
+    "response_time": 1.06,
+    "request_id": "d1fc6319-4703-43df-ae8e-df55931087a4"
+  }
+}

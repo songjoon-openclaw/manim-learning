@@ -1,0 +1,50 @@
+{
+  "iteration": 36,
+  "keyword": "Agent experience accumulation",
+  "timestamp": "16:30:49",
+  "result": {
+    "query": "Agent experience accumulation",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://arxiv.org/abs/2404.05569",
+        "title": "360$^\\circ$REA: Towards A Reusable Experience Accumulation ...",
+        "content": "In this paper, we propose Reusable Experience Accumulation with 360^\\circ Assessment (360^\\circREA), a hierarchical multi-agent framework",
+        "score": 0.5246632,
+        "raw_content": null
+      },
+      {
+        "url": "https://aclanthology.org/2024.findings-acl.778/",
+        "title": "360∘REA: Towards A Reusable Experience Accumulation with 360 ...",
+        "content": "360∘REA: Towards A Reusable Experience Accumulation with 360∘ Assessment for Multi-Agent System. In Findings of the Association for Computational",
+        "score": 0.51866865,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.tencentcloud.com/techpedia/126662",
+        "title": "How does AI Agent perform gradient accumulation and mixed ...",
+        "content": "Gradient accumulation is a technique used to simulate a larger batch size by accumulating gradients over multiple smaller mini-batches before",
+        "score": 0.5027105,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.emergentmind.com/topics/agent-experience-ax",
+        "title": "Agent Experience (AX) Overview - Emergent Mind",
+        "content": "* AX frameworks integrate hierarchical memory architectures, experience replay, and cross-agent knowledge sharing to optimize decision-making processes. * **Interpretability and structure**: Agent-facing context is presented as structured (tagged, hierarchical, or templated) memory objects: e.g., , indexed action–reasoning traces, experience fragments or skill libraries (Wang et al., 11 Dec 2025, Tang et al., 8 Jul 2025, Cai et al., 9 Nov 2025). * **Extensibility and retrieval**: AX frameworks are designed for plug-and-play integration with external tools (e.g., semantic indices, RAG modules, reasoning engines), facilitating collective agent intelligence and seamless cross-domain knowledge sharing (Tang et al., 8 Jul 2025). New experiences are captured, hierarchically merged, and transferred bidirectionally among agents, supporting population-level AX inheritance (Cai et al., 9 Nov 2025, Cao et al., 11 Dec 2025). * **360° assessment for multi-agent systems**: Frameworks like 360°REA combine self, peer, and supervisor feedback to generate dual-level experience pools, improving draft quality and generalizability through fine-grained evaluation (Gao et al., 2024).",
+        "score": 0.4450718,
+        "raw_content": null
+      },
+      {
+        "url": "https://aclanthology.org/2024.findings-acl.778.pdf",
+        "title": "[PDF] 360  REA: Towards A Reusable Experience Accumulation with 360 ...",
+        "content": "13151 360° Performance Assessment Global Experience Self-Level Leader Crew 1 Crew N Supervisory-Level Peer-Level T-turns Final Answer Summarize Overall Review Response Global-level Experience Construction Task Evaluator T-turns Local Experience Figure 1: Our proposed 360◦REA. We can find that 360◦REA shows superior performance in terms of all metrics compared to the state-of-the-art method SPP which is also a multi-agent hierarchical 2https://anonymous.4open.science/r/360-REA-0FBD 13154 Model Creative Writing Travel Plan Making M%(↑) E.E.(↑) Ins(↑) P.Co.(↑) P.N.(↑) P.Cu.(↑) GPT-4 (Brown et al., 2020) 77.1 63.2 66.3 83.1 70.2 93.3 Mistral (Jiang et al., 2023) 62.1 55.4 60.5 82.3 66.3 92.4 OKR (Zheng et al., 2023) 54.5 58.3 62.8 86.4 75.7 93.0 AgentVerse (Chen et al., 2023c) 75.8 58.6 54.7 85.6 75.9 94.1 SPP (Wang et al., 2023d) 83.8 54.2 57.0 88.8 74.4 92.6 360◦REA-G 87.0 66.1 72.8 89.6 80.2 94.2 360◦REA-M 71.2 59.6 65.1 84.9 70.4 94.0 360◦REA-G w/o ExpPool 83.1 63.1 66.2 88.0 76.8 93.7 360◦REA-G w/o 360◦F 84.1 63.9 67.1 88.6 76.6 93.9 Table 2: The overall performance of 360◦REA comparing with baselines and ablation studies on the two tasks.",
+        "score": 0.39019752,
+        "raw_content": null
+      }
+    ],
+    "response_time": 1.07,
+    "request_id": "cf8d81f1-4447-4df1-8f54-84deecac9cf1"
+  }
+}

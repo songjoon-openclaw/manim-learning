@@ -1,0 +1,50 @@
+{
+  "iteration": 17,
+  "keyword": "AI agent performance monitoring",
+  "timestamp": "16:30:25",
+  "result": {
+    "query": "AI agent performance monitoring",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://apiiro.com/glossary/ai-agent-monitoring/",
+        "title": "What Is AI Agent Monitoring? Key Metrics & Techniques - Apiiro",
+        "content": "+ AutoFix Agent for secure code. # AI Agent Monitoring. ## What is AI agent monitoring? AI agent monitoring is the continuous observation and analysis of autonomous or semi-autonomous agents to ensure they perform as intended, stay within policy, and operate safely in production environments. As AI systems evolve into multi-agent environments, monitoring becomes critical for security, reliability, and compliance. Monitoring an AI agent requires visibility across multiple layers: task execution, model reasoning, data movement, and security posture. Because AI agents often interact with production systems, combining monitoring data with runtime observability provides stronger oversight. Data streams can also be correlated with insights from the top continuous security monitoring tools, helping teams assess agent activity within the same security dashboard used for infrastructure and applications. Solutions that extend visibility from source to production, such as extending monitoring from code to runtime, enable teams to see how agent actions affect real systems. AI agent monitoring tracks reasoning, decisions, and outcomes to confirm alignment with expected behavior.",
+        "score": 0.9106172,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.splunk.com/en_us/blog/observability/monitor-llm-and-agent-performance-with-ai-agent-monitoring-in-splunk-observability-cloud.html",
+        "title": "Monitor LLM and agent performance with AI Agent ... - Splunk",
+        "content": "With AI Agent Monitoring, ITOps and engineering teams can pinpoint and correlate the root cause of unreliable or degraded AI agent and model",
+        "score": 0.8622012,
+        "raw_content": null
+      },
+      {
+        "url": "https://docs.oracle.com/en/cloud/saas/fusion-ai/aiaas/monitor-and-evaluate-ai-agents.html",
+        "title": "Monitor and Evaluate AI Agents - Oracle Help Center",
+        "content": "# Monitor and Evaluate AI Agents. | Metric | Description | Available to Evaluate | Available to Monitor |. | Session Count | Total number of conversations initiated with agents. | P99 Latency | The maximum wait time in milliseconds for 99% of users, revealing any areas where you should review and optimize the prompts or structure of the agent. You can view this metric in the details of the monitoring or evaluation results. | Total Tokens | Cumulative number of tokens used by all agents. | Session Count | The number of unique conversational sessions between a user and an AI agent. One session can include multiple messages or evaluation runs. Aggregate the metrics that are displayed on the Monitoring and Evaluation tab in AI. Run the Aggregate AI Agent Usage and Metrics scheduled. The process aggregates the metrics that are displayed in the Monitoring and. Evaluation tab of AI Agent Studio.",
+        "score": 0.8409005,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.datadoghq.com/blog/monitor-ai-agents/",
+        "title": "Monitor, troubleshoot, and improve AI agents with Datadog",
+        "content": "In this post, we’ll look at the challenges of monitoring agentic systems and how Datadog LLM Observability addresses these challenges with a new visualization approach alongside providing key health and performance telemetry. Even when agent behavior is fully instrumented, traditional observability tools often fall short in making that behavior understandable, because many agentic systems are fundamentally nonlinear. LLM Observability captures agentic operations and displays each step in a multi-agent workflow, including which tools agents used, handoffs between agents, retries, and errors, so you can quickly understand how outcomes were produced. Datadog LLM Observability provides deep visibility into how agentic systems perform and behave. To start using Datadog LLM Observability to gain visibility into your AI agent workflows, you can sign up for a 14-day free trial to get visibility into your agents built on LangGraph, OpenAI Agents SDK, or CrewAI—or sign up for a preview to visualize the execution flow of your agents today.",
+        "score": 0.80126834,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.rubrik.com/insights/ai-observability",
+        "title": "Agent Observability: How to Monitor AI Agents | Rubrik",
+        "content": "Explore the essential guide to AI Agent Observability. Learn how to monitor, audit, and optimize the performance of AI agents in real time using telemetry",
+        "score": 0.79369855,
+        "raw_content": null
+      }
+    ],
+    "response_time": 1.16,
+    "request_id": "7ea6e980-daaf-439b-8840-f71aa1bae9d0"
+  }
+}

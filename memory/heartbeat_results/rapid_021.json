@@ -1,0 +1,50 @@
+{
+  "iteration": 21,
+  "keyword": "AI agent knowledge distillation",
+  "timestamp": "16:30:31",
+  "result": {
+    "query": "AI agent knowledge distillation",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.lyzr.ai/glossaries/knowledge-distillation/",
+        "title": "Knowledge Distillation: The Secret to Faster AI Models - Lyzr",
+        "content": "# Knowledge Distillation: The Secret to Faster AI Models. **Knowledge Distillation** is a technique where a smaller AI model (the student) is trained to mimic the behavior and performance of a larger, more powerful model (the teacher), allowing for more efficient deployment while preserving most of the original capabilities. Knowledge distillation trains a *new, smaller model* from scratch, teaching it the wisdom of the larger one. ## How is knowledge distillation used in AI agent systems? ### Can knowledge distillation work across different model architectures? By learning from the smoother, softer output distributions of a teacher, the student model can develop smoother decision boundaries, which can make it more resistant to small, malicious perturbations in the input data. In online distillation, the teacher and student are trained simultaneously, with the teacher updating its knowledge as the student learns, creating a more dynamic and collaborative learning process. A large global model (teacher) can distill its knowledge into a smaller student model that gets sent to the local devices for training.",
+        "score": 0.92142147,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.tencentcloud.com/techpedia/126605",
+        "title": "How does AI Agent perform model distillation and knowledge transfer?",
+        "content": "An AI Agent performs model distillation and knowledge transfer by leveraging techniques that enable a smaller or more efficient model (the",
+        "score": 0.8724455,
+        "raw_content": null
+      },
+      {
+        "url": "https://innodata.com/what-is-knowledge-distillation-in-ai/",
+        "title": "What is Knowledge Distillation in AI? - Innodata",
+        "content": "# What is Knowledge Distillation in AI? By transferring knowledge from a larger, more complex model to a smaller, more efficient one, this technique enables the deployment of AI in resource-constrained environments. A notable application is the development of Small Language Models (SLMs), which are designed to be more efficient and compact than their larger counterparts, LLMs. SLMs created through knowledge distillation can perform tasks like text generation and translation while requiring significantly less computational power, making them ideal for deployment on devices with limited resources. Additionally, knowledge distillation enhances the explainability of AI models. By creating streamlined models that retain high performance, knowledge distillation supports the development of AI solutions that are both effective and transparent. While knowledge distillation offers significant advantages in creating efficient AI models, it is not without its challenges. Knowledge distillation is a transformative technique that enables the creation of smaller, more efficient AI models without sacrificing performance.",
+        "score": 0.8568246,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.skan.ai/blogs/why-distillation-is-your-ai-agents-competitive-moat",
+        "title": "Why Distillation is Your AI Agent's Competitive Moat - Skan.ai",
+        "content": "Contact Center Optimization Menu Icon. Security, Trust & Transparency Menu Icon. Before you can automate intelligently, before you can train agents that make good decisions, you need to understand what makes good decisions in the first place. We compress all this behavioral data into a model of how work actually flows—not how the stale process diagram or SOP document says it should. ## Why This Model Becomes Your Competitive Moat. It's not in your systems. They recognize when a case requires human escalation versus autonomous handling. Distilled process intelligence gives your AI agents this same foundation. They deploy agents trained on limited examples or generic industry data. The Skan AI Agents platform automatically converts this process intelligence into agent training data. They can only map what happens within integrated systems. We built the Skan AI Agents platform around distillation because we understood a fundamental truth: before you can execute work intelligently, you must understand it deeply.",
+        "score": 0.82492816,
+        "raw_content": null
+      },
+      {
+        "url": "https://arxiv.org/abs/2511.19947",
+        "title": "Knowledge Distillation for Mobile Agentic AI - arXiv",
+        "content": "## quick links. # Computer Science > Information Theory. # Title:Towards Edge General Intelligence: Knowledge Distillation for Mobile Agentic AI. | Subjects: | Information Theory (cs.IT); Signal Processing (eess.SP) |. | Cite as: | arXiv:2511.19947 [cs.IT] |. |  | (or  arXiv:2511.19947v1 [cs.IT] for this version) |. |  |  Focus to learn more  arXiv-issued DOI via DataCite |. ### References & Citations. ## BibTeX formatted citation. # Bibliographic and Citation Tools. # Code, Data and Media Associated with this Article. # Recommenders and Search Tools. # arXivLabs: experimental projects with community collaborators. arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community?",
+        "score": 0.81875163,
+        "raw_content": null
+      }
+    ],
+    "response_time": 1.76,
+    "request_id": "96662493-20fd-44a3-9148-37077b927396"
+  }
+}

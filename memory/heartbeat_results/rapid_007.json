@@ -1,0 +1,50 @@
+{
+  "iteration": 7,
+  "keyword": "Claude Code extensions marketplace",
+  "timestamp": "16:30:14",
+  "result": {
+    "query": "Claude Code extensions marketplace",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://claudemarketplaces.com/",
+        "title": "Claude Code Plugins | Skills, MCP Servers & Marketplace Directory",
+        "content": "# Curated plugins, skills, and MCP servers for Claude Code. A hand-picked directory of high-quality extensions with community voting and commenting (soon). Browse 2,300+ skills →MCP Servers. Model Context Protocol servers that extend your agent with additional tools, APIs, and integrations. Curated GitHub repositories containing collections of plugins, tools, and extensions for AI coding agents. ### What are Claude Code skills? Reusable instruction sets that teach your Claude Code agent how to perform specific tasks. We curate by install count, GitHub stars, and community votes. Browse and install any skills, MCP servers, or plugins at no cost. Model Context Protocol servers provide additional tools and capabilities to AI coding agents. ### How do I install a skill? Copy the install command from any skill page and run it in your terminal. Most skills can be installed with a single command and are ready to use immediately. GitHub repositories containing collections of plugins, skills, and tools curated by the community. Curated extensions, community-driven quality.",
+        "score": 0.999979,
+        "raw_content": null
+      },
+      {
+        "url": "https://github.com/ananddtyagi/cc-marketplace",
+        "title": "Marketplace repo for Claude Code Plugins · GitHub",
+        "content": "# Claude Code Marketplace. Community-driven marketplace for Claude Code commands and plugins. Add this marketplace to Claude Code:. /plugin marketplace add ananddtyagi/cc-marketplace. Then browse and install individual plugins (commands or agents):. /plugin install lyra@cc-marketplace. /plugin install accessibility-expert@cc-marketplace. * **Update Claude.md** - Automatically update CLAUDE.md file based on recent code changes (by @ananddtyagi). * **Ultrathink** - Use /ultrathink  to launch a Coordinator Agent that directs four specialist sub-agents—Architect, Research, Coder, and Tester—to analyze, design, implement, and validate your coding task. * **Code Review** - Perform a comprehensive code review of recent changes (by @ananddtyagi). * 📤 Submit your own commands and agents. Each plugin in this marketplace is **independently installable**:. * **Commands**: Add custom slash commands to your Claude Code workflow (e.g., `/lyra`, `/audit`, `/ultrathink`). * **Agents**: Add specialized AI agents with specific expertise (e.g., accessibility-expert, frontend-developer, devops-automator). This marketplace is automatically synced from the live database whenever commands are published or updated. Marketplace repo for Claude Code Plugins.",
+        "score": 0.999979,
+        "raw_content": null
+      },
+      {
+        "url": "https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code",
+        "title": "Claude Code for VS Code - Visual Studio Marketplace",
+        "content": "| Claude Code for VS Code | Claude Code for VS Code Anthropic  anthropic.com  |  6,650,872 installs  |  (619) | Free  Claude Code for VS Code: Harness the power of Claude Code without leaving your IDE  Installation  Launch VS Code Quick Open (`Ctrl+P`), paste the following command, and press enter. | Claude Code for VS Code Unleash Claude’s raw power directly in your terminal. Claude Code for VS Code. # Claude Code for VS Code. * **Powerful intelligence:** Use the latest Claude models using your Pro, Max, Team, or Enterprise subscription, or pay-as-you-go pricing * **Works alongside you:** Claude autonomously explores your codebase, reads and writes code, and runs Terminal commands with your permission. (These features work in the VS Code extension, but some can only be configured using the command-line interface)  New to Claude Code? Requirements  * VS Code 1.98.0 or higher  Docs See our documentation for more information on using the VS Code extension. # Claude Code for VS Code.",
+        "score": 0.9999453,
+        "raw_content": null
+      },
+      {
+        "url": "https://github.com/Dev-GOM/claude-code-marketplace",
+        "title": "Dev-GOM/claude-code-marketplace: Claude Code plugins ... - GitHub",
+        "content": "A collection of powerful productivity plugins for Claude Code to automate common development workflows. Claude Code Session Log. Included",
+        "score": 0.9998822,
+        "raw_content": null
+      },
+      {
+        "url": "https://code.claude.com/docs/en/plugin-marketplaces",
+        "title": "Create and distribute a plugin marketplace - Claude Code Docs",
+        "content": "# Create and distribute a plugin marketplace. `mkdir -p my-marketplace/.claude-plugin. `/plugin marketplace add ./my-marketplace. This is public-facing: users see it when installing plugins (for example, `/plugin install my-tool@your-marketplace`). `/plugin install my-tool@your-marketplace`. ## ​ Plugin entries. This is public-facing: users see it when installing (for example, `/plugin install my-plugin@marketplace`). `/plugin install my-plugin@marketplace`. ### ​ Optional plugin fields. ## ​ Plugin sources. `\"./my-plugin\"`) | none | Local directory within the marketplace repo. `<repo>/.claude-plugin/marketplace.json`. Subdirectory path within the repo containing the plugin (for example, `\"tools/claude-plugin\"`) |. ### ​ Advanced plugin entries. `/plugin marketplace add owner/repo`. `/plugin marketplace add https://gitlab.com/company/plugins.git`. `/plugin marketplace add ./my-local-marketplace. /plugin install test-plugin@my-local-marketplace`. \"url\": \"https://plugins.example.com/marketplace.json\". `/plugin marketplace add ./path/to/marketplace`. `/plugin install test-plugin@marketplace-name`. ### ​ Marketplace not loading. | `File not found: .claude-plugin/marketplace.json` | Missing manifest | Create `.claude-plugin/marketplace.json` with required fields |. `File not found: .claude-plugin/marketplace.json`. `Duplicate plugin name \"x\" found in marketplace`. `Marketplace has no plugins defined`. ### ​ Plugin installation failures. ### ​ Plugins with relative paths fail in URL-based marketplaces.",
+        "score": 0.9998191,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.77,
+    "request_id": "b904e9c0-4588-49f3-a8ed-78a6f249f6cd"
+  }
+}

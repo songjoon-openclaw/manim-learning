@@ -1,0 +1,50 @@
+{
+  "iteration": 13,
+  "keyword": "AI agent learning from feedback",
+  "timestamp": "16:30:21",
+  "result": {
+    "query": "AI agent learning from feedback",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.linkedin.com/pulse/teaching-your-ai-agent-learn-from-feedback-art-mohit-choudhary-a2jsc",
+        "title": "Teaching Your AI Agent to Learn from Feedback - LinkedIn",
+        "content": "The path to verifiable agents runs through Trust Management — a continuous feedback loop between what an agent does and what it should do.",
+        "score": 0.99997973,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.databricks.com/blog/agent-learning-human-feedback-alhf-databricks-knowledge-assistant-case-study",
+        "title": "Agent Learning from Human Feedback (ALHF) - Databricks",
+        "content": "In our case study, we look at Agent Bricks Knowledge Assistant (KA) - which continually improves its responses through expert feedback. In order to solve these challenges, we describe **Agent Learning from Human Feedback (ALHF)**, a learning paradigm where an agent adapts its behavior by incorporating a small amount of *natural language feedback* from experts. KA leverages ALHF to continuously learn expert expectations from natural language feedback and improve the quality of its responses. Experts can then leverage an ***Improve Quality*** mode to review responses and leave feedback, which KA incorporates through ALHF to refine future answers. By precisely routing the feedback to the appropriate retrieval and response generation components, ALHF ensures that the agent learns and generalizes effectively from expert feedback. **Agent Learning from Human Feedback (ALHF)** represents a major step forward in enabling AI agents to truly understand and adapt to expert expectations. Our case study with Knowledge Assistant demonstrates how ALHF can dramatically boost response quality and adherence to expert expectations, even with minimal feedback.",
+        "score": 0.9999274,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.tencentcloud.com/techpedia/126323",
+        "title": "How do intelligent agents learn interactively with human feedback?",
+        "content": "Intelligent agents learn interactively with human feedback through a process where human input guides the agent's learning in real-time or",
+        "score": 0.99984646,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.benchmarksixsigma.com/forum/topic/40794-how-should-your-ai-agent-learn-from-real-world-feedback/",
+        "title": "How Should Your AI Agent Learn From Real-World Feedback?",
+        "content": "A full-screen app on your home screen with push notifications, badges and more. 1. Tap the Share icon in Safari. 2. Scroll the menu and tap **Add to Home Screen**. To install this app on Android. 2. Tap **Add to Home screen** or **Install app**. 3. Confirm by tapping **Install**. **AI or Artificial Intelligence** is a self learning and/or self rewriting technology that mimics human mind, intelligence and decision making. The best answer was provided by Akkul Dhand on 11 August 2025. 3. Find **Notifications** and adjust your preference. 1. Ensure the site is installed via **Add to Home Screen**. 2. Open **Settings App → Notifications**. 3. Find your app name and adjust your preference. 1. Go to **Safari → Preferences**. 4. Find this website and adjust your preference. 3. Find **Notifications** and adjust your preference. 3. Find **Notifications** and adjust your preference. 3. Find this site in the list and adjust your preference. 3. Find this site in the list and adjust your preference.",
+        "score": 0.99979335,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.reddit.com/r/LLM/comments/1p6n3hg/llm_agents_that_learn_from_execution_feedback_i/",
+        "title": "LLM agents that learn from execution feedback - I open-sourced ...",
+        "content": "The framework makes agents learn from their own execution feedback through in-context learning instead of fine-tuning. How it works: Agent runs",
+        "score": 0.99977833,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.71,
+    "request_id": "13a5b98b-7a2f-4541-9629-be2e98a08625"
+  }
+}

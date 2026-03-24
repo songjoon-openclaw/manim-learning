@@ -1,0 +1,50 @@
+{
+  "iteration": 5,
+  "keyword": "AI agent self-improvement patterns",
+  "timestamp": "16:30:13",
+  "result": {
+    "query": "AI agent self-improvement patterns",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.ruh.ai/blogs/self-improving-ai-agents-rlhf-guide",
+        "title": "Self-Improving AI Agents & RLHF Guide: Complete Breakdown",
+        "content": "# How Self-Improving AI Agents Learn from Human Feedback: The Complete RLHF Guide. How Self-Improving AI Agents Learn from Human Feedback: The Complete RLHF Guide. Imagine an AI assistant that not only follows your instructions but actually learns what makes a \"good\" response versus a \"bad\" one without requiring anyone to write code defining \"good\" or \"bad.\" This is the revolutionary promise of self-improving AI agents powered by **Reinforcement Learning from Human Feedback (RLHF)**. **Self-improving AI agents** are artificial intelligence systems that autonomously enhance their performance by learning from feedback, without requiring explicit reprogramming for every new task. #### How does Agentic AI \"learn\" to make decisions without human input? AI agents enhance business decisions through five capabilities: speed and scale (analyzing millions of data points instantly), data-driven insights (identifying patterns and predicting outcomes), consistency (applying uniform criteria without emotional bias), continuous learning (improving from outcomes like Netflix refining content choices), and scenario modeling (simulating thousands of outcomes to optimize operations).",
+        "score": 0.99991035,
+        "raw_content": null
+      },
+      {
+        "url": "https://yoheinakajima.com/better-ways-to-build-self-improving-ai-agents/",
+        "title": "Better Ways to Build Self-Improving AI Agents - Yohei Nakajima",
+        "content": "We focus on research around NeurIPS 2025 (e.g., Self-Challenging Agents, SEAL, Self-Generated In-Context Examples, SiriuS, Self-Improving Embodied Foundation Models, STaSC), and situate them within a broader landscape of earlier foundational work (Reflexion, Self-Refine, RISE, STaR, SELF, Voyager, SICA, Gödel Agent, and others). **SiriuS – Self-Improving Multi-Agent Systems via Bootstrapped Reasoning** (Zhao et al., NeurIPS 2025) extends experience replay to **multi-agent dialogues** [4]:. * **Gödel Agent** (Yin et al., 2024) sketches a self-referential architecture inspired by Gödel Machines, where the agent can propose modifications to itself and accept them if they pass a specified improvement test [19]. ##### **5.2 SICA – Self-Improving Coding Agent**. * Successful skills are stored in a **skill library** and reused in future tasks, effectively acting as persistent self-improvement of the agent’s code-level abilities. **Self-Improving Embodied Foundation Models (EFMs)** (Ghasemipour et al., NeurIPS 2025) propose a **two-stage recipe** for robot policies [5]:. Zhao et al., **“SiriuS: Self-Improving Multi-Agent Systems via Bootstrapped Reasoning”**, NeurIPS 2025, OpenReview.",
+        "score": 0.99986017,
+        "raw_content": null
+      },
+      {
+        "url": "https://terralogic.com/self-learning-ai-agents-how-they-improve-over-time/",
+        "title": "Self-Learning AI Agents: How They Improve Over Time| Terralogic",
+        "content": "Self-learning agents continuously improve over time, adapt automatically to new patterns, learn from mistakes, and deliver compounding",
+        "score": 0.99984276,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1nq9gv5/selfimproving_ai_agent_is_a_myth/",
+        "title": "Self-improving AI agent is a myth : r/AI_Agents - Reddit",
+        "content": "# Self-improving AI agent is a myth. After building agentic AI products with solid use cases, Not a single one “improved” on its own. we did try to make them \"self-improving\", but the more autonomy we gave agents, the worse they got. The idea of agents that fix bugs, learn new APIs, and redeploy themselves while you sleep was alluring. The “self” in self-improvement was us. 3/ Code agents looked promising until tasks got messy. In tightly scoped, test-driven environments they improved. Agents didn’t learn new tools on their own, they stumbled, failed, and needed handholding. Every agent degraded over time. The agents that I've built consistently delivered business value which weren’t the ambitious, autonomous “researchers.” They were the small & scoped ones such as:. So the cold truth is, If you actually want agents that improve, stop chasing autonomy. Constrain them, supervise them, and make peace with the fact that the most useful agents today look nothing like the self-improving systems.",
+        "score": 0.99963164,
+        "raw_content": null
+      },
+      {
+        "url": "https://cs329a.stanford.edu/",
+        "title": "Stanford CS329A | Self-Improving AI Agents",
+        "content": "| 4 | Fri Oct 3 | Learning from feedback with tools/code | * ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al. | 5 | Mon Oct 6 | Multi-step Reasoning/Planning | * SWiRL: Synthetic Data Generation & Multi-Step RL for Reasoning & Tool Use * Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models (Zhou et al. | 8 | Fri Oct 17 | Self improvement with Search & Deep Research Agents | * Competition-Level Code Generation with AlphaCode * AlphaCode 2 Technical Report * Search-o1: Agentic Search-Enhanced Large Reasoning Models |. | 14 | Fri Nov 7 | Augmenting Agents with Memory  Guest Lecturer: Junchen Jiang (LMCache, UChicago) | * Cartridges: Lightweight and general-purpose long context representations via self-study * MemGPT: Towards LLMs as Operating Systems (Packer et al, 2023) * CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion |.",
+        "score": 0.99935883,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.58,
+    "request_id": "efdca5be-136c-4fe2-9659-9eb7000de1bc"
+  }
+}

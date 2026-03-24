@@ -1,0 +1,50 @@
+{
+  "iteration": 49,
+  "keyword": "AI agent tool creation",
+  "timestamp": "16:31:08",
+  "result": {
+    "query": "AI agent tool creation",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://discuss.huggingface.co/t/ai-agent-how-to-create/139767",
+        "title": "AI Agent - How to create - Models - Hugging Face Forums",
+        "content": "# AI Agent - How to create. How to create ai agent without any coding knowledge. Microsoft Copilot and n8n are both tools I use to create agents without or very minimal coding. One potential approach could be to explore visual programming interfaces (VPIs) or no-code platforms specifically designed for building Agentic workflows. I don’t think it is possible without coding you have to do a lot of coding to build an ai agent but there are many AI development companies that can develop AI agent and customize it as per your requirements! If by agent we mean a fully autonomous system with memory, tools, safeguards, and goals, then no-code alone isn’t enough — you still need architecture, constraints, and verification. But if we mean a useful, reliable agent that performs real work, then yes — it can be built without traditional coding by combining:. | N8n AI agents and workflow automation  Beginners | 0 | 178 | April 14, 2025 |.",
+        "score": 0.9999349,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1il8b1i/my_guide_on_what_tools_to_use_to_build_ai_agents/",
+        "title": "My guide on what tools to use to build AI agents (if you are a newb)",
+        "content": "# My guide on what tools to use to build AI agents (if you are a newb) : r/AI_Agents. Skip to main contentMy guide on what tools to use to build AI agents (if you are a newb) : r/AI_Agents. Image 1 Go to AI_Agents. # My guide on what tools to use to build AI agents (if you are a newb). WHAT DO I USE TO BUILD AI AGENTS! I design and build AI agents and I design AI automations. When you need to build an automation or an agent that can call on tools, use n8n. And my last bit of advice for all newbs to Agentic Ai. Its not magic, this agent stuff, I know it can seem like it. Try and think of agents quite simply as a few lines of code hosted on the internet that uses an LLM and can plugin to other tools. Best tools for creating AI agents. Popular AI agents and their uses. *   Reddit reReddit: Top posts of 2025 * * *.",
+        "score": 0.99983776,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.ibm.com/think/topics/how-to-build-an-ai-agent",
+        "title": "How to Build an AI Agent | IBM",
+        "content": "# How to build an AI agent. On the most fundamental level, a generative AI agent is just an LLM operating in an environment in which its natural language processing (NLP) ability is used to output text that can function as the input to external tools and data sources to which it has been connected. AI agent frameworks streamline the coding process through predefined building blocks while AI agent platforms provide an end-to-end solution for building and deploying agents. ### What are AI agents? ## Working with AI agent frameworks and platforms. ### AI agent frameworks. **IBM’s Guide to AI Agents** provides overviews, step-by-step guides and tutorials for a wide variety of open-source frameworks for building AI agents. **Autogen** is an open-source framework maintained by Microsoft designed for scalable multi-agent AI systems. ### AI agent platforms. **BeeAI** is the first open-source platform built on the Agent Communication Protocol (ACP), an open standard designed to enable smooth communication between AI agents built on any framework.",
+        "score": 0.99981767,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.salesforce.com/agentforce/agent-builder/how-to-build/",
+        "title": "How to Build an AI Agent - Salesforce",
+        "content": "Learn how to build and train an AI agent with this step-by-step guide including essential steps from data collection to deployment. Building and training an AI agent is becoming essential for growth, and by teaching an AI agent to understand human language, it can respond better, and perform more useful tasks than ever before. Building and training an AI agent involves teaching it to understand and respond to human language in a way that’s useful and relevant. When training an AI agent, machine learning algorithms use historical data (examples of human interactions) to find patterns and make decisions. To train your AI agent, you need to gather data that reflects the kind of interactions it will have with users. While pre-trained models are broadly knowledgeable, they might not be specialized in the specific tasks your AI agent needs to perform. And, if the AI agent isn't performing up to expectations, consider revisiting the training phase to adjust parameters, add more data, or even retrain the model.",
+        "score": 0.99974686,
+        "raw_content": null
+      },
+      {
+        "url": "https://n8n.io/ai-agents/",
+        "title": "Build Custom AI Agents With Logic & Control - N8N",
+        "content": "## Why build AI Agents with n8n? ### I Built the Ultimate Team of AI Agents in n8n With No Code (Free Template). ### How To Build a Startup Team of AI Agents (n8n, OpenAI, FeedHive). In just 25 minutes, you'll learn exactly what an AI agent is, how it differs from traditional automations, and how to build one from scratch using n8n — no coding required. ### AI agentic workflows: a practical guide for n8n automation. Explore 15 practical AI agent examples across industries and learn how businesses use AI agents to automate and scale workflows with n8n. Step-by-step guide to building AI agents with three practical approaches—coding from scratch for full control, leveraging powerful frameworks like LangChain or LlamaIndex for faster development, or using no-code tools like n8n for rapid prototyping and automation. ### What are AI Agents in n8n and how do they work? ### Do I need coding experience to use AI agents in n8n?",
+        "score": 0.9994887,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.79,
+    "request_id": "4ebb6628-9372-461c-aad8-133bb2dac570"
+  }
+}

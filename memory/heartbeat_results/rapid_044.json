@@ -1,0 +1,50 @@
+{
+  "iteration": 44,
+  "keyword": "Agent knowledge graph integration",
+  "timestamp": "16:31:02",
+  "result": {
+    "query": "Agent knowledge graph integration",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1r7ilng/were_you_able_to_integrate_knowledge_graph/",
+        "title": "Were you able to integrate knowledge graph correctly with your agent?",
+        "content": "Hi there! If your answer to the title is yes, could you please guide me on how to build a knowledge graph incrementally and correctly?",
+        "score": 0.9999329,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=3g_vsBSqfhw",
+        "title": "Build Your First Knowledge Graph AI Agent with Neo4j MCP",
+        "content": "... agent-building process: from setting up a knowledge graph, to integrating GraphRAG for multi-hop reasoning, and deploying an agent with",
+        "score": 0.9998859,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.linkedin.com/posts/andrewyng_build-better-rag-by-letting-a-team-of-agents-activity-7366497684976750592-ZEXU",
+        "title": "Learn how to build a knowledge graph with agents from Neo4j",
+        "content": "Our new short course, “Agentic Knowledge Graph Construction,” taught by Neo4j… | Andrew Ng | 133 comments Skills you’ll gain: - Build, store, and access knowledge graphs using the Neo4j graph database - Build multi-agent systems using Google’s Agent Development Kit (ADK) - Set up a loop of agentic workflows to propose and refine a graph schema through fact-checking - Connect agent-generated graphs of unstructured and structured data into a unified knowledge graph This course gets into the practicum of why knowledge graphs give more accurate information retrieval than vector search alone, especially for high-stakes applications where precision matters more than fuzzy similarity matching.",
+        "score": 0.9997713,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.stardog.com/agentic-ai-knowledge-graph/",
+        "title": "Powering Agentic AI with Knowledge Graphs - Stardog",
+        "content": "But to function safely and accurately, autonomous AI agents need more than data: they need a deep understanding of your business. ## Agentic AI has a data problem. ## Stardog Enterprise Knowledge Graphs solve Agentic AI's data problem. Explore why AI agents, like their human counterparts, need access to consistent, timely, and contextualized internal data. That data can then be integrated with LLMs to provide the basis for AI Agents. Stardog makes this possible by providing a trusted, contextualized knowledge graph that acts as a single source of truth for your AI agents. The Knowledge Graph allows Agentic AI to scale across the enterprise, providing unified, real-time access across cloud, on-prem, or legacy systems through our API and Model Context Protocol (MCP) capabilities, all while leaving data in its original location. Stardog Voicebox is the first EKG + LLM-powered AI data assistant, that provides fast, accurate, hallucination-free answers to solve enterprise problems.",
+        "score": 0.9997677,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.llamaindex.ai/blog/building-knowledge-graph-agents-with-llamaindex-workflows",
+        "title": "Building knowledge graph agents with LlamaIndex Workflows",
+        "content": "LlamaIndex is a simple, flexible framework for building knowledge assistants using LLMs connected to your enterprise data.",
+        "score": 0.9994887,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.77,
+    "request_id": "10f292ea-811b-44b1-b571-d600d4f00acb"
+  }
+}

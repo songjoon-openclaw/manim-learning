@@ -1,0 +1,50 @@
+{
+  "iteration": 22,
+  "keyword": "OpenClaw skill marketplace",
+  "timestamp": "16:30:33",
+  "result": {
+    "query": "OpenClaw skill marketplace",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.tencentcloud.com/techpedia/140807",
+        "title": "OpenClaw Application Marketplace - Pre-built Skills and Plugins ...",
+        "content": "Technology Encyclopedia Home >OpenClaw Application Marketplace - Pre-built Skills and Plugins Collection. # OpenClaw Application Marketplace - Pre-built Skills and Plugins Collection. # OpenClaw Application Marketplace: Pre-built Skills and Plugins Collection. That's precisely why the **OpenClaw Application Marketplace** exists: a curated library of pre-built skills and plugins that lets you skip the boilerplate and jump straight into building something useful. OpenClaw addresses this with a skill-based architecture where each skill is a self-contained capability you can install, configure, and chain together. * **Web Search Skill** — Augments your agent with live internet search capabilities. * **n8n Bridge Skill** — Connects OpenClaw to n8n workflows for complex multi-step automations. The skill installation process in OpenClaw is deliberately simple. Once built, custom skills behave identically to marketplace skills — they're hot-swappable, configurable via the dashboard, and composable with other skills. The Tencent Cloud Lighthouse Special Offer page currently has competitive pricing for instances that comfortably run OpenClaw with a dozen active skills.",
+        "score": 0.9999876,
+        "raw_content": null
+      },
+      {
+        "url": "https://openclawskill.ai/",
+        "title": "OpenClaw Skill - AI Skills Registry & Marketplace",
+        "content": "# OpenClaw Skill, the skill hub for intelligent agents. Create custom skills tailored to your workflow with simple SKILL.md files. Covers base identity injection, tool definitions, skill discovery, memory recall, and heartbeat systems. This Markdown file teaches the AI agent how to use your skill through natural language instructions rather than rigid API documentation. The metadata.openclaw YAML block configures how OpenClaw loads and manages your skill. ### Create SKILL.md. Write natural language instructions explaining what your skill does, when to use it, and how it works. Configure the metadata.openclaw block with emoji icons, dependencies (bins, env, config), and installation commands. Create skills for workflows that generic tools can't handle. Learn the basics of OpenClaw Skill and how to install your first skill bundle. Learn how to write natural language instructions that teach AI agents to use your skill effectively through plain English descriptions. Best practices for testing skills in isolation, verifying dependency installation, documenting configuration, and sharing with the community following guidelines.",
+        "score": 0.99997294,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=qIpDETL9rCE",
+        "title": "The OpenClaw Skills Marketplace Could Be Your Security Nightmare",
+        "content": "This week on The Context Window, Tracy Lee, Brandon Mathis, and Ben Lesh unpack the chaos around emerging agent tools like OpenClaw,",
+        "score": 0.9999641,
+        "raw_content": null
+      },
+      {
+        "url": "https://socket.dev/blog/openclaw-skill-marketplace-emerges-as-active-malware-vector",
+        "title": "OpenClaw Skill Marketplace Emerges as Active Malware Vector ...",
+        "content": "## Security researchers report widespread abuse of OpenClaw skills to deliver info-stealing malware, exposing a new supply chain risk as agent ecosystems scale. Over the past week, security researchers have documented a large-scale campaign abusing OpenClaw skills to distribute password stealers and other malware, turning the platform’s skill marketplace into an active delivery channel. VirusTotal reported that it analyzed 3,016 OpenClaw skills, finding that hundreds exhibited malicious characteristics, including staged downloads, execution of external payloads, and instructions designed to coerce unsafe behavior. Several of the reported cases illustrate a key limitation of file-based analysis: a skill can be clean at rest while still reliably instructing an agent or user to fetch and execute a malicious payload elsewhere, often through setup steps or external links embedded in documentation. VirusTotal and 1Password, which published an independent analysis of OpenClaw’s skill ecosystem, both noted that many skills exhibited dangerous behavior due to poor security practices, including unsafe command execution, hardcoded secrets, excessive permissions, and unvalidated user input.",
+        "score": 0.99992275,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.digitalocean.com/resources/articles/what-are-openclaw-skills",
+        "title": "What are OpenClaw Skills? A 2026 Developer's Guide | DigitalOcean",
+        "content": "# What are OpenClaw Skills? OpenClaw skills are designed to make working with OpenClaw’s AI agents more practical, modular, and powerful. OpenClaw skills are markdown files that contain instructional code to help agents perform specific tasks or refine workflow functionality. Any developer can create a skill and share it to use with OpenClaw. ## What are OpenClaw skills? OpenClaw skills are Markdown files that contain instructions for agents to complete specific tasks and use specific tools. If you’re deploying via DigitalOcean’s 1-Click Marketplace, either the OpenClaw Droplet or the App Platform, you’ll use `npx clawhub install <skill-slug>`. If you’re deploying via DigitalOcean’s 1-Click Marketplace, either the OpenClaw Droplet or the App Platform, you’ll use `npx clawhub install <skill-slug>`. Proactive-research is an OpenClaw Skills integration for coding workflows. **What can OpenClaw skills do?**. OpenClaw skills can help automate tasks and instruct agents to work in specific ways. **How do I find OpenClaw skills?**. **How do I install OpenClaw skills?**. ## Deploy your OpenClaw skills on DigitalOcean.",
+        "score": 0.9997131,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.63,
+    "request_id": "7d79d9ca-3737-4527-86f7-b354e7d452ee"
+  }
+}

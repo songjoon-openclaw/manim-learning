@@ -1,0 +1,50 @@
+{
+  "iteration": 41,
+  "keyword": "AI agent incremental skill learning",
+  "timestamp": "16:30:59",
+  "result": {
+    "query": "AI agent incremental skill learning",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.tencentcloud.com/techpedia/126486",
+        "title": "What are the incremental learning methods for AI Agent?",
+        "content": "Incremental learning methods for AI Agents refer to techniques that allow the agent to learn continuously from new data or experiences",
+        "score": 0.8638634,
+        "raw_content": null
+      },
+      {
+        "url": "https://neurips.cc/virtual/2025/136085",
+        "title": "Policy Compatible Skill Incremental Learning via Lazy ... - NeurIPS",
+        "content": "Skill Incremental Learning (SIL) is the process by which an embodied agent expands and refines its skill set over time by leveraging experience gained",
+        "score": 0.854509,
+        "raw_content": null
+      },
+      {
+        "url": "https://trainingindustry.com/articles/artificial-intelligence/how-language-learning-builds-inclusive-and-culturally-fluent-workplaces-2/",
+        "title": "AI Learning Agents for Behavior Change and Skill Growth",
+        "content": "# How AI Learning Agents Can Drive Real Behavior Change and Skill Growth. It’s about striving to apply what we’ve learned and developing the skills and behaviors that help us apply that knowledge more effectively and impactfully over time. Agentic AI helps to create an environment that prioritizes skills growth by identifying incremental improvements in the skills that support business success. AI agents can be tasked with creating an ongoing, skills-based program of learning, tailored to a clearly articulated strategy of what the business requires to grow. In this case, the AI agent can and will learn dynamically from the learner — how they prefer to be spoken to, when they’re most likely to be receptive to learning — and prompt them accordingly. AI agents can act as mentors to every individual while aligning skills to company success. Nelson Sivalingam is CEO and co-founder of HowNow — the AI-powered learning and skills platform.",
+        "score": 0.8482825,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.larksuite.com/en_us/topics/ai-glossary/incremental-learning-in-ai",
+        "title": "Incremental Learning in Ai - Lark",
+        "content": "Incremental learning in AI refers to the dynamic process through which AI systems acquire new knowledge, skills, and insights over time.",
+        "score": 0.80442166,
+        "raw_content": null
+      },
+      {
+        "url": "https://uplimit.com/blog/what-are-ai-learning-agents-meet-the-future-of-scalable-learning",
+        "title": "What are AI learning agents? Meet the future of scalable learning",
+        "content": "Skill-Building Agents: Deliver ... AI learning agents signal a fundamental shift, not just an incremental upgrade, in corporate learning.",
+        "score": 0.6729558,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.85,
+    "request_id": "1f7cd9a6-f189-4ced-a583-00e1cbb90bb0"
+  }
+}

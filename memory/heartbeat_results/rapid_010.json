@@ -1,0 +1,50 @@
+{
+  "iteration": 10,
+  "keyword": "Multi-agent orchestration frameworks",
+  "timestamp": "16:30:17",
+  "result": {
+    "query": "Multi-agent orchestration frameworks",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.talkdesk.com/blog/multi-agent-orchestration/",
+        "title": "What is Multi-Agent Orchestration? An Overview - Talkdesk",
+        "content": "Multi-agent orchestration is the process of coordinating multiple AI agents to work together in a structured, goal-oriented way. Rather than",
+        "score": 0.9999485,
+        "raw_content": null
+      },
+      {
+        "url": "https://devblogs.microsoft.com/agent-framework/unlocking-enterprise-ai-complexity-multi-agent-orchestration-with-the-microsoft-agent-framework/",
+        "title": "Unlocking Enterprise AI Complexity: Multi-Agent Orchestration with ...",
+        "content": "# Unlocking Enterprise AI Complexity: Multi-Agent Orchestration with the Microsoft Agent Framework. Much like a high-performing corporation relies on specialized departments, we must transition from a single-executor model to a **Collaborative Multi-Agent Network.**. The Workflow feature is the flagship capability of the Microsoft Agent Framework, elevating orchestration from simple linear flow to a dynamic collaboration graph. Crucially, Workflow definitions are not limited to Agent connections; they can integrate seamlessly with existing business logic and method executors, providing maximum flexibility for complex process integration. The Microsoft Agent Framework offers an exceptional developer experience through the built-in **DevUI**, providing real-time visualization, interaction tracking, and performance monitoring for your orchestration layer. When deploying multi-agent workflows to production or CI environments, robust tracing and monitoring are essential. Multi-Agent Orchestration represents the future of complex AI architecture. **Microsoft Agent Framework GitHub Repo:**. **Microsoft Agent Framework Workflow official sample:**. ### Build AI Agents with GitHub Copilot SDK and Microsoft Agent Framework.",
+        "score": 0.99990237,
+        "raw_content": null
+      },
+      {
+        "url": "https://getstream.io/blog/multiagent-ai-frameworks/",
+        "title": "Best 5 Frameworks To Build Multi-Agent AI Applications - GetStream.io",
+        "content": "## Why Use Multi-Agent AI Frameworks? However, agentic frameworks like Agno, OpenAI Swarm, LangGraph, Microsoft Autogen, CrewAI, Vertex AI, and Langflow provide tremendous benefits. ### Build a Basic AI Agent With Agno and OpenAI. ### Build an Advanced/Multi-AI Agent With Agno. The previous section showed you how to build a basic AI agent with Agno (Phidata) and OpenAI and using financial data from Yahoo Finance. Create a new Python file, `multi_ai_agent.py`, for your project and run the command below to add DucDucGo as a dependency. The following multi-agent example uses OpenAI's `gpt-4o-mini` model to build a basic two-team agent system supporting the handoff of tasks. Let's create our first multi-AI agent system with CrewAI by running this command:. LangGraph is a node-based and one of the most popular AI frameworks for building multi-agents to handle complex tasks.",
+        "score": 0.9997695,
+        "raw_content": null
+      },
+      {
+        "url": "https://aws.amazon.com/blogs/machine-learning/design-multi-agent-orchestration-with-reasoning-using-amazon-bedrock-and-open-source-frameworks/",
+        "title": "Design multi-agent orchestration with reasoning using Amazon ...",
+        "content": "This post provides step-by-step instructions for creating a collaborative multi-agent framework with reasoning capabilities to decouple business applications from FMs. It demonstrates how to combine Amazon Bedrock Agents with open source multi-agent frameworks, enabling collaborations and reasoning among agents to dynamically execute various tasks. AWS has introduced a multi-agent collaboration capability for Amazon Bedrock, enabling developers to build, deploy, and manage multiple AI agents working together on complex tasks. Multi-agent pipelines are orchestrated processes within AI systems that involve multiple specialized agents working together to accomplish complex tasks. from crewai import Agent, Task, Crew, Process # Create a blog writing multi-agent pipeline, which is comprised of a planner, a writer, and an editor agent # This code snippet shows only the planner agent, which calls web search tools # and Amazon Bedrock for the LLM class blogAgents(): def __init__(self, topic, model_id): self.topic = topic self.model_id = model_id def planner(self, topic, model_id): return Agent( role=\"Content Planner\", goal=f\"\"\"Plan engaging and factually accurate content on {topic}.\"\"\", backstory=f\"\"\"You're working on planning a blog article about the topic: {topic}.",
+        "score": 0.9997527,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1pgmiox/multiagent_orchestration_is_the_future_of_ai/",
+        "title": "Multi-agent orchestration is the future of AI coding. Here are ... - Reddit",
+        "content": "# Multi-agent orchestration is the future of AI coding. right now ppl use AI like this: prompt, get code, fix bugs, prompt again. that's the reason why we need multi-agent orchestration. instead of one agent working alone, u have multiple agents with smart context management. and honestly - context management IS the whole multi-agent game. **1.** [CodeMachine CLI](https://github.com/moazbuilds/CodeMachine-CLI) - orchestration engine that runs coordinated multi-agent workflows locally. **2.** [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) - structured workflows with specialized agents (product, architecture, testing). not truly multi-agent bc it depends on sessions, but the methodology is solid for any kind of planning/implementation. **3.** [Claude Flow](https://github.com/ruvnet/claude-flow) - agent orchestration platform for claude. multi-agent swarms and autonomous workflows. **4.** [Swarms](https://github.com/kyegomez/swarms) - enterprise-grade multi-agent infrastructure for production deployments. **spec-to-code tools heading the same direction:**. 1. [SpecKit](https://github.com/github/spec-kit) - toolkit for spec-driven development. 2. [OpenSpec](https://github.com/Fission-AI/OpenSpec/) - aligns humans and AI on what to build before any code is written. what tools are u using for complex projects?",
+        "score": 0.9995956,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.86,
+    "request_id": "add94925-c09e-44ce-9c1e-83d601506e73"
+  }
+}

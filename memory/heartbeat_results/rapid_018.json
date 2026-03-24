@@ -1,0 +1,50 @@
+{
+  "iteration": 18,
+  "keyword": "OpenClaw community plugins github",
+  "timestamp": "16:30:27",
+  "result": {
+    "query": "OpenClaw community plugins github",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://github.com/ClariSortAi/openclaw-manager-plugin",
+        "title": "OpenClaw Manager Plugin for Claude Code - GitHub",
+        "content": "This plugin turns Claude Code into your personal OpenClaw expert—handling installation, configuration, troubleshooting, and security hardening",
+        "score": 0.99990463,
+        "raw_content": null
+      },
+      {
+        "url": "https://docs.openclaw.ai/plugins/community",
+        "title": "Community Plugins - OpenClaw Docs",
+        "content": "##### Overview. ##### Plugins. ##### Skills. ##### Automation. ##### Tools. ##### Agent coordination. # Community Plugins. # ​ Community Plugins. `openclaw plugins install <package-name>`. ## ​ Listed plugins. ### ​ Codex App Server Bridge. `openclaw plugins install openclaw-codex-app-server`. ### ​ DingTalk. `openclaw plugins install @largezhou/ddingtalk`. ### ​ Lossless Claw (LCM). `openclaw plugins install @martian-engineering/lossless-claw`. ### ​ Opik. `openclaw plugins install @opik/opik-openclaw`. ### ​ QQbot. `openclaw plugins install @sliverp/qqbot`. ### ​ wecom. `openclaw plugins install @wecom/wecom-openclaw-plugin`. ## ​ Submit your plugin. Publish to ClawHub or npm. `openclaw plugins install \\<package-name\\>`. ## ​ Quality bar. | Published on ClawHub or npm | Users need `openclaw plugins install` to work |. | Public GitHub repo | Source review, issue tracking, transparency |. | Setup and usage docs | Users need to know how to configure it |. | Active maintenance | Recent updates or responsive issue handling |. ## ​ Related.",
+        "score": 0.99987173,
+        "raw_content": null
+      },
+      {
+        "url": "https://github.com/openclaw/openclaw/issues/17436",
+        "title": "Feature: Community Plugins directory in docs · Issue #17436 - GitHub",
+        "content": "OpenClaw has a plugin system ( openclaw plugins install <npm-spec> ) but there's no official directory or listing of community-built plugins.",
+        "score": 0.99979013,
+        "raw_content": null
+      },
+      {
+        "url": "https://github.com/vincentkoc/awesome-openclaw",
+        "title": "vincentkoc/awesome-openclaw: Curated awesome list for ... - GitHub",
+        "content": "Curated awesome list for OpenClaw (formerly Moltbot/Clawdbot): skills, plugins, memory systems, MCP tools, deployment stacks, ecosystem platforms,",
+        "score": 0.9997749,
+        "raw_content": null
+      },
+      {
+        "url": "https://github.com/openclaw",
+        "title": "OpenClaw - GitHub",
+        "content": "[openclaw](https://github.com/openclaw). *   [Actions Automate any workflow](https://github.com/features/actions). *   [Topics](https://github.com/topics). [Reload](https://github.com/openclaw) to refresh your session.You signed out in another tab or window. *   [Sponsor](https://github.com/sponsors). *   [17.1k followers](https://github.com/orgs/openclaw/followers). [Sponsor](https://github.com/sponsors/openclaw). *   [Overview](https://github.com/openclaw). *   [Repositories](https://github.com/orgs/openclaw/repositories). *   [Projects](https://github.com/orgs/openclaw/projects). *   [Packages](https://github.com/orgs/openclaw/packages). *   [People](https://github.com/orgs/openclaw/people). *   [Sponsoring 68](https://github.com/orgs/openclaw/sponsoring). *   [Overview](https://github.com/openclaw). *   [Repositories](https://github.com/orgs/openclaw/repositories). *   [Projects](https://github.com/orgs/openclaw/projects). *   [Packages](https://github.com/orgs/openclaw/packages). *   [People](https://github.com/orgs/openclaw/people). *   [Sponsoring](https://github.com/orgs/openclaw/sponsoring). 1.   [openclaw](https://github.com/openclaw/openclaw)openclaw Public. 2.   [clawhub](https://github.com/openclaw/clawhub)clawhub Public. 3.   [skills](https://github.com/openclaw/skills)skills Public. 4.   [acpx](https://github.com/openclaw/acpx)acpx Public. 5.   [lobster](https://github.com/openclaw/lobster)lobster Public. *   [openclaw](https://github.com/openclaw/openclaw) Public. *   [skills](https://github.com/openclaw/skills) Public. *   [clawhub](https://github.com/openclaw/clawhub) Public. *   [openclaw.ai](https://github.com/openclaw/openclaw.ai) Public. *   [acpx](https://github.com/openclaw/acpx) Public. *   [lobster](https://github.com/openclaw/lobster) Public. [View all repositories](https://github.com/orgs/openclaw/repositories?type=all). [#### People](https://github.com/orgs/openclaw/people). *   [![Image 20: @cuihuan](https://avatars.githubusercontent.com/u/4251372?s=70&v=4)](https://github.com/cuihuan). *   [![Image 21: @soowhy](https://avatars.githubusercontent.com/u/325506?s=70&v=4)](https://github.com/soowhy). *   [![Image 22: @crazyblog](https://avatars.githubusercontent.com/u/11154881?s=70&v=4)](https://github.com/crazyblog). *   [![Image 24: @dl980956](https://avatars.githubusercontent.com/u/270175823?s=70&v=4)](https://github.com/dl980956). *   [![Image 27: @jneless](https://avatars.githubusercontent.com/u/21362547?s=70&v=4)](https://github.com/jneless). *   [![Image 30: @thinkry](https://avatars.githubusercontent.com/u/4931441?s=70&v=4)](https://github.com/thinkry). [View all](https://github.com/sponsors/openclaw#sponsors). *   [![Image 33: @vincentkoc](https://avatars.githubusercontent.com/u/25068?s=70&v=4)](https://github.com/vincentkoc). *   [![Image 35: @yusukebe](https://avatars.githubusercontent.com/u/10682?s=70&v=4)](https://github.com/yusukebe). *   [![Image 37: @cure53](https://avatars.githubusercontent.com/u/6709482?s=70&v=4)](https://github.com/cure53). *   [![Image 38: @dcastil](https://avatars.githubusercontent.com/u/31006608?s=70&v=4)](https://github.com/dcastil). *   [![Image 39: @eemeli](https://avatars.githubusercontent.com/u/617000?s=70&v=4)](https://github.com/eemeli). *   [![Image 40: @tannerlinsley](https://avatars.githubusercontent.com/u/5580297?s=70&v=4)](https://github.com/tannerlinsley). *   [![Image 41: @porsager](https://avatars.githubusercontent.com/u/1288405?s=70&v=4)](https://github.com/porsager). *   [![Image 42: @rolldown](https://avatars.githubusercontent.com/u/94954945?s=70&v=4)](https://github.com/rolldown). *   [![Image 43: @KaTeX](https://avatars.githubusercontent.com/u/31191489?s=70&v=4)](https://github.com/KaTeX). *   [![Image 44: @abetomo](https://avatars.githubusercontent.com/u/846454?s=70&v=4)](https://github.com/abetomo). [View all](https://github.com/openclaw?tab=sponsoring). *   [Contact](https://support.github.com/?tags=dotcom-footer).",
+        "score": 0.99947256,
+        "raw_content": null
+      }
+    ],
+    "response_time": 0.69,
+    "request_id": "b85707b8-84fc-4037-8637-ff86d5ab4a6f"
+  }
+}
