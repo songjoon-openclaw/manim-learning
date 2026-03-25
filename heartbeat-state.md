@@ -1,31 +1,23 @@
 # Heartbeat State
 
 ## 마지막 실행
-- **시각**: 2026-03-25 01:51 UTC (Night Check #53)
-- **유형**: Light heartbeat (22:11 UTC 직후, 체크만)
-- **총 소요 시간**: ~20초 + Tavily 조사
+- **시각**: 2026-03-25 05:01 UTC (Night Check #55)
+- **유형**: Deep night heartbeat (05:01 UTC = 14:01 KST)
+- **총 소요 시간**: ~20초
 
 ## 완료된 작업
-- ✅ heartbeat-state.md 읽기 — 22:11 UTC 상태 확인
+- ✅ heartbeat-state.md 읽기 — 이전 상태 확인
 - ✅ Git 상태: clean ✅
-- ✅ Tavily API로 memory-lancedb 플러그인 생태계 조사
-- ✅ OpenClaw 플러그인 리스트 확인
-- ✅ .learnings/LEARNINGS.md 업데이트
-
-## 발견 사항
-- `memory-lancedb` 플러그인: **설치됨** (stock:memory-lancedb) but **disabled**
-- embedding API key 필요 → OpenAI 쿼터 초과 상태
-- Google Vertex AI embedding 사용 가능 여부 미검증
-- ClawHub.com: 아직 텅 비어있음
-- 검색 결과에 가짜 플러그인 URL 포함됨 (CortexReach 등)
+- ✅ 디스크: 64% 사용 ✅
 
 ## 현재 상태 요약
-- 디스크: 61% 사용 ✅
+- 디스크: 64% 사용 ✅
 - Git: clean ✅
 - memory-lancedb: installed but disabled (embedding key 필요)
-- ERRORS/Corrections: 없음 ✅
+- ERRORS: 없음 ✅
+- 심야 시간대 (05:01 UTC) — P0 아니면 침묵
 
 ## 다음 heartbeat
-- OpenAI Embeddings 쿼터 상태 확인
-- Google Vertex AI embedding 전환 가능성 검토
-- memory-lancedb 활성화하려면 `plugins.slots.memory` + `plugins.entries.memory-lancedb.config.embedding` 설정 필요
+- 08:00 UTC 이후 (KST 17:00) 정상 활동 재개
+- memory-lancedb embedding provider 해결이 P0
+- 다음 daily cron: 2026-03-26 03:00 UTC
