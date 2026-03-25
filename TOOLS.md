@@ -73,18 +73,6 @@ API Key: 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
 
 ---
 
-### 🤖 GitHub
-
-**GitHub PAT** ✅
-```
-Token: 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
-계정: songjoon
-용도: GitHub 레포지토리 생성, push, PR 등
-상태: 2026-03-25 등록 완료
-```
-
----
-
 ### 🤖 Google Cloud OAuth Setup (Gemini)
 
 **프로젝트 정보:**
